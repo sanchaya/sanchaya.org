@@ -22,7 +22,7 @@ jobs:
         run: |
           mkdir -p output/playwright
           npx --yes playwright screenshot --device="Desktop Chrome" --full-page http://127.0.0.1:4321 output/playwright/home-desktop.png
-          npx --yes playwright screenshot --device="iPhone 13" --full-page http://127.0.0.1:4321 output/playwright/home-mobile.png
+          npx --yes playwright screenshot --device="Pixel 7" --full-page http://127.0.0.1:4321 output/playwright/home-mobile.png
       - name: Lighthouse accessibility and performance
         run: npx --yes @lhci/cli autorun
       - name: Check internal links

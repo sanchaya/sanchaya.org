@@ -1,6 +1,13 @@
 name: Deploy to GitHub Pages
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        description: Deployment target
+        required: true
+        default: preview
+        type: choice
+        options: [preview, production]
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
@@ -22,6 +29,11 @@ jobs:
             echo "MIGRATION_SQL_URL is not configured; building without the legacy archive."
           fi
       - run: npm run build
+      - name: Prepare project-site preview paths
+        if: ${{ inputs.target == 'preview' }}
+        env:
+          PREVIEW_BASE: /sanchaya.org
+        run: node scripts/prefix_preview.mjs
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
