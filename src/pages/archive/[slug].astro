@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro'; import posts from '../../data/legacy-posts.json';
+export function getStaticPaths(){return posts.map(post=>({params:{slug:post.slug},props:{post}}))}; const {post}=Astro.props;
+---
+<Base title={`${post.title} — ಸಂಚಯ`} description={post.excerpt}><article class="prose"><p class="eyebrow">ಐತಿಹಾಸಿಕ ಪ್ರಕಟಣೆ · {post.date.slice(0,10)}</p><h1>{post.title}</h1><p>{post.excerpt}</p><div class="legacy-content" set:html={post.content}/><hr/><p><small>ಮೂಲ ಲೇಖಕ: {post.author} · ಮೂಲ WordPress ID: {post.id} · ಪರವಾನಗಿ: CC BY 4.0, ಬೇರೆ ರೀತಿಯಲ್ಲಿ ಗುರುತಿಸದ ಹೊರತು.</small></p><p><a href="/archive/">← ಎಲ್ಲ ಬರಹಗಳು</a></p></article></Base>

@@ -1,0 +1,37 @@
+name: Quality
+on:
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm install
+      - run: npm run check
+      - run: npm run build
+      - name: Serve static build
+        run: npx --yes serve dist -l 4321 & npx --yes wait-on http://127.0.0.1:4321
+      - uses: browser-actions/setup-chrome@v1
+      - name: Install browser
+        run: npx --yes playwright install --with-deps chromium
+      - name: Capture desktop and mobile baselines
+        run: |
+          mkdir -p output/playwright
+          npx --yes playwright screenshot --device="Desktop Chrome" --full-page http://127.0.0.1:4321 output/playwright/home-desktop.png
+          npx --yes playwright screenshot --device="iPhone 13" --full-page http://127.0.0.1:4321 output/playwright/home-mobile.png
+      - name: Lighthouse accessibility and performance
+        run: npx --yes @lhci/cli autorun
+      - name: Check internal links
+        run: npx --yes linkinator http://127.0.0.1:4321 --recurse --skip 'mailto:|https?://'
+      - name: Upload quality reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-reports
+          path: |
+            .lighthouseci
+            output/playwright

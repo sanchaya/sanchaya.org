@@ -1,0 +1,4 @@
+---
+import Base from '../layouts/Base.astro'; import posts from '../data/legacy-posts.json';
+---
+<Base title="ಐತಿಹಾಸಿಕ ಬರಹಗಳು — ಸಂಚಯ"><section class="page-hero wrap"><p class="eyebrow">FROM THE ARCHIVE</p><h1>ಬರಹಗಳು ಮತ್ತು<br/>ಪ್ರಕಟಣೆಗಳು.</h1><p>ಹಳೆಯ WordPress ತಾಣದಿಂದ ಸುರಕ್ಷಿತವಾಗಿ ಮರುಪಡೆಯಲಾದ ಸಾರ್ವಜನಿಕ ಬರಹಗಳು. ಮೂಲ ಪ್ರಕಟಣೆಯ ದಿನಾಂಕ ಮತ್ತು ಕೊಂಡಿ ಗುರುತನ್ನು ಉಳಿಸಲಾಗಿದೆ.</p></section><section class="wrap article-list">{posts.slice(0,80).map(p=><a class="article-row" href={`/archive/${p.slug}/`}><time>{p.date.slice(0,10)}</time><div><h2>{p.title}</h2><p>{p.excerpt}</p></div><span>→</span></a>)}</section></Base>

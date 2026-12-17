@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro'; import projects from '../../data/projects.json';
+export function getStaticPaths(){return projects.map(project=>({params:{slug:project.slug},props:{project}}))};
+const {project}=Astro.props;
+---
+<Base title={`${project.nameKn} — ಸಂಚಯ`} description={project.summaryKn}><article class="prose"><p class="eyebrow">{project.category} · {project.year}</p><h1>{project.nameKn}</h1><p style="font-size:1.25rem;color:var(--muted)">{project.nameEn}</p><p>{project.summaryKn}</p><h2>ಯೋಜನೆಯ ಕುರಿತು</h2><p>{project.summaryEn} This verified project is part of the Sanchaya digital ecosystem. Detailed credits, datasets and current status will remain linked to the live project, which is the authoritative source.</p><p><a class="button" href={project.url}>ಯೋಜನೆಗೆ ಭೇಟಿ ನೀಡಿ ↗</a></p><h2>ಪಾರದರ್ಶಕತೆ</h2><p>ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಕೊಡುಗೆದಾರರ ವಿವರಗಳನ್ನು ಮೂಲ ತಾಣದ ಆಧಾರದಲ್ಲಿ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ. ಸಂಚಿ ಫೌಂಡೇಶನ್ ಅಥವಾ ಇತರ ಪಾಲುದಾರರ ಸಾಂಸ್ಥಿಕ ಕೊಡುಗೆಗಳಿದ್ದಲ್ಲಿ ಅವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಗೌರವಿಸಲಾಗುತ್ತದೆ.</p><p><a href="/projects/">← ಎಲ್ಲ ಯೋಜನೆಗಳಿಗೆ</a></p></article></Base>
