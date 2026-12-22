@@ -19,4 +19,6 @@ npm run dev
 
 Heavy processing is intentionally assigned to GitHub Actions. Configure the protected `MIGRATION_SQL_URL` Actions secret with a short-lived URL to the SQL dump. The deployment runner downloads it to `$RUNNER_TEMP`, extracts only published posts/pages/projects, builds the static site, then discards the runner.
 
+The Actions build also runs `npm run sync-projects`, which reads the 119-entry public Sanchaya catalogue at Classical Kannada, imports each public explanation and screenshot, and generates one static showcase page per entry. Domain-based ownership labels prevent external partner resources from being misrepresented as Sanchaya-owned.
+
 The raw migration inputs must stay outside this repository.

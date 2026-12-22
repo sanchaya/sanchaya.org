@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm install
+      - name: Sync public project catalogue
+        run: npm run sync-projects
       - name: Migrate public WordPress content
         run: |
           if [ -n "$MIGRATION_SQL_URL" ]; then

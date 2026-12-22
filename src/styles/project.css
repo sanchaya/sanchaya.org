@@ -1,0 +1,27 @@
+.project-status {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: #fff3e8;
+  color: #7a3d00;
+}
+
+.project-domain { color: var(--muted); font: 500 1rem system-ui; }
+.project-intro { font-size: 1.3rem; }
+.project-shot { margin: 2.6rem 0; }
+.project-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  box-shadow: 0 1.5rem 4.5rem #2d358e14;
+}
+.project-note {
+  margin: 2.5rem 0;
+  padding: 1.5rem;
+  border-left: 4px solid var(--purple);
+  background: var(--wash);
+  line-height: 1.7;
+}

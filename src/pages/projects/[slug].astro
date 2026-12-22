@@ -1,6 +1,22 @@
 ---
-import Base from '../../layouts/Base.astro'; import projects from '../../data/projects.json';
-export function getStaticPaths(){return projects.map(project=>({params:{slug:project.slug},props:{project}}))};
-const {project}=Astro.props;
+import Base from '../../layouts/Base.astro';
+import curated from '../../data/projects.json';
+import importedCatalog from '../../data/project-catalog.json';
+import type { Project } from '../../types';
+export function getStaticPaths(){
+  const all = [...(importedCatalog as Project[]), ...(curated as Project[])];
+  return [...new Map(all.map(project=>[project.slug,project])).values()].map(project=>({params:{slug:project.slug},props:{project}}));
+};
+const {project}=Astro.props as {project: Project};
+const audience: Record<string,string> = {
+  tools:'ವಿದ್ಯಾರ್ಥಿಗಳು, ಸಂಶೋಧಕರು, ಲೇಖಕರು ಮತ್ತು ಕನ್ನಡದಲ್ಲಿ ಡಿಜಿಟಲ್ ಕೆಲಸ ಮಾಡುವ ಎಲ್ಲರಿಗೂ.',
+  lit:'ಕನ್ನಡ ಸಾಹಿತ್ಯದ ಓದುಗರು, ವಿದ್ಯಾರ್ಥಿಗಳು, ಅಧ್ಯಾಪಕರು ಮತ್ತು ಸಂಶೋಧಕರಿಗೆ.',
+  writers:'ಲೇಖಕರ ಕೃತಿಗಳನ್ನು ಒಂದೆಡೆ ಓದಲು ಬಯಸುವ ಓದುಗರು ಮತ್ತು ಸಾಹಿತ್ಯ ಸಂಶೋಧಕರಿಗೆ.',
+  mags:'ಕನ್ನಡ ಪತ್ರಿಕೋದ್ಯಮ, ಸಾಮಾಜಿಕ ಇತಿಹಾಸ ಮತ್ತು ನಿಯತಕಾಲಿಕೆಗಳ ಸಂಶೋಧಕರಿಗೆ.',
+  inst:'ಸಂಸ್ಥೆಗಳ ಪ್ರಕಟಣೆ ಮತ್ತು ವಿಶೇಷ ಸಂಗ್ರಹಗಳನ್ನು ಹುಡುಕುವ ಸಾರ್ವಜನಿಕರು ಹಾಗೂ ಸಂಶೋಧಕರಿಗೆ.',
+  langs:'ಕನ್ನಡದ ಜೊತೆಗೆ ಭಾರತದ ಭಾಷಾ ವೈವಿಧ್ಯವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಓದುಗರು ಮತ್ತು ಸಂಶೋಧಕರಿಗೆ.',
+  media:'ಕನ್ನಡದ ಸಮಕಾಲೀನ ಮಾಧ್ಯಮವನ್ನು ಒಂದೆಡೆ ಕಂಡು ಕೇಳಲು ಬಯಸುವ ಸಾರ್ವಜನಿಕರಿಗೆ.'
+};
+const status = project.ownership==='partner-resource' ? 'ಸಹಯೋಗ / ಬಾಹ್ಯ ಸಂಪನ್ಮೂಲ' : project.ownership==='verified-open-source-resource' ? 'ಸಂಚಯ open-source ಸಂಪನ್ಮೂಲ' : 'ಪರಿಶೀಲಿಸಿದ Sanchaya-domain ಯೋಜನೆ';
 ---
-<Base title={`${project.nameKn} — ಸಂಚಯ`} description={project.summaryKn}><article class="prose"><p class="eyebrow">{project.category} · {project.year}</p><h1>{project.nameKn}</h1><p style="font-size:1.25rem;color:var(--muted)">{project.nameEn}</p><p>{project.summaryKn}</p><h2>ಯೋಜನೆಯ ಕುರಿತು</h2><p>{project.summaryEn} This verified project is part of the Sanchaya digital ecosystem. Detailed credits, datasets and current status will remain linked to the live project, which is the authoritative source.</p><p><a class="button" href={project.url}>ಯೋಜನೆಗೆ ಭೇಟಿ ನೀಡಿ ↗</a></p><h2>ಪಾರದರ್ಶಕತೆ</h2><p>ಯೋಜನೆಯ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಕೊಡುಗೆದಾರರ ವಿವರಗಳನ್ನು ಮೂಲ ತಾಣದ ಆಧಾರದಲ್ಲಿ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ. ಸಂಚಿ ಫೌಂಡೇಶನ್ ಅಥವಾ ಇತರ ಪಾಲುದಾರರ ಸಾಂಸ್ಥಿಕ ಕೊಡುಗೆಗಳಿದ್ದಲ್ಲಿ ಅವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಗೌರವಿಸಲಾಗುತ್ತದೆ.</p><p><a href="/projects/">← ಎಲ್ಲ ಯೋಜನೆಗಳಿಗೆ</a></p></article></Base>
+<Base title={`${project.nameKn} — ಸಂಚಯ`} description={project.summaryKn} image={project.image}><article class="prose project-detail"><p class="eyebrow">{project.category}{project.year ? ` · ${project.year}` : ''}</p><h1>{project.nameKn}</h1><p class="project-domain">{project.nameEn}</p>{project.image&&<figure class="project-shot"><img src={project.image} alt={`${project.nameKn} ತಾಣದ ಮುನ್ನೋಟ`} loading="eager"/></figure>}<p class="project-intro">{project.summaryKn}</p><h2>ಈ ಯೋಜನೆ ಏನು ಮಾಡುತ್ತದೆ?</h2><p>{project.detailKn || project.summaryKn}</p><h2>ಯಾರಿಗೆ ಉಪಯುಕ್ತ?</h2><p>{audience[project.categoryKey || ''] || 'ಕನ್ನಡ ಭಾಷೆ, ಸಾಹಿತ್ಯ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಮುಕ್ತ ಜ್ಞಾನದಲ್ಲಿ ಆಸಕ್ತಿಯಿರುವ ಸಾರ್ವಜನಿಕರು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಸಂಶೋಧಕರಿಗೆ.'}</p><h2>ಹೇಗೆ ಬಳಸಬಹುದು?</h2><p>ಕೆಳಗಿನ ಮೂಲ ತಾಣವನ್ನು ತೆರೆಯಿರಿ. ಅಲ್ಲಿ ಲಭ್ಯವಿರುವ ಹುಡುಕು, ಓದು, ವೀಕ್ಷಣೆ ಅಥವಾ ಡೌನ್‌ಲೋಡ್ ಸೌಲಭ್ಯಗಳನ್ನು ಬಳಸಿ. ಸಂಗ್ರಹದ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಇತ್ತೀಚಿನ ಸ್ಥಿತಿಗೆ ಮೂಲ ತಾಣವೇ ಅಧಿಕೃತ ಉಲ್ಲೇಖ.</p><p><a class="button" href={project.url}>ಮೂಲ ಯೋಜನೆಯನ್ನು ತೆರೆಯಿರಿ ↗</a></p><aside class="project-note"><strong>ಸ್ಥಿತಿ:</strong> {status}. {project.ownership==='partner-resource' ? 'ಈ ಪುಟವು ಸಂಪನ್ಮೂಲವನ್ನು ಸಾರ್ವಜನಿಕರಿಗೆ ಪರಿಚಯಿಸುತ್ತದೆ; ಅದರ ಸ್ವಾಮ್ಯವನ್ನು ಸಂಚಯಕ್ಕೆ ಆರೋಪಿಸುವುದಿಲ್ಲ.' : 'ಯೋಜನೆಯ ಕೊಡುಗೆದಾರರು ಮತ್ತು ಪಾಲುದಾರರ ವಿವರಗಳಿಗೆ ಮೂಲ ತಾಣವನ್ನು ನೋಡಿ.'}</aside><h2>ಮೂಲ ಮತ್ತು ಪರವಾನಗಿ</h2><p>ಈ ಸಾರ್ವಜನಿಕ ಪರಿಚಯದ ಮೂಲ: <a href={project.sourceUrl || project.url}>ಅಭಿಜಾತ ಕನ್ನಡ ಸಂಚಯದ ಯೋಜನಾ ದಾಖಲೆ ↗</a>. ಮೂಲ ಪರಿಚಯ {project.sourceLicense || 'ತಾಣದಲ್ಲಿ ಸೂಚಿಸಿದ ಪರವಾನಗಿ'} ಅಡಿಯಲ್ಲಿ; ಯೋಜನೆಯ ಸ್ವಂತ ವಿಷಯ ಮತ್ತು ಮಾಧ್ಯಮಕ್ಕೆ ಅದರ ಮೂಲ ತಾಣದ ಷರತ್ತುಗಳು ಅನ್ವಯಿಸುತ್ತವೆ.</p><p><a href="/projects/">← ಎಲ್ಲ ಯೋಜನೆಗಳಿಗೆ</a></p></article></Base>

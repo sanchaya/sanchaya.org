@@ -4,6 +4,7 @@
 - [x] Add curated verified-project catalogue and review queue
 - [x] Add safe public-content migration pipeline
 - [x] Add search, SEO, RSS, sitemap and deployment automation
+- [x] Add public explanation pages for all 119 projects in the Classical Kannada Sanchaya index
 - [ ] Configure protected migration input in GitHub Actions
 - [ ] Review generated legacy content and URL registry
 - [ ] Verify remaining project ownership and live status

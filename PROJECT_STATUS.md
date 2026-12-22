@@ -8,9 +8,10 @@
 - SEO metadata, structured data, sitemap, RSS, canonical and `hreflang`
 - Public-only migration extractor and legacy URL registry generator
 - GitHub Actions quality gates for type checks, build, search indexing, Lighthouse and links
+- 119 public project explanation pages synced from the Classical Kannada Sanchaya catalogue, with source screenshots and ownership labels
 
 ## In progress / blocked
 
 - Historical content generation awaits protected Actions input configuration.
-- Media selection/optimisation and fresh verified project screenshots await project review.
+- Fresh direct desktop/mobile captures for priority projects await final editorial review.
 - Redirect activation, staging review and production cutover require human approval.
