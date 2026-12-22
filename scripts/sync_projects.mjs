@@ -5,6 +5,7 @@ const SOURCE = 'https://classicalkannada.org/sanchaya/';
 const ROOT = new URL('../', import.meta.url).pathname;
 const OUT = join(ROOT, 'src/data/project-catalog.json');
 const IMAGE_DIR = join(ROOT, 'public/project-images');
+const ECOSYSTEM_DIR = join(ROOT, 'public/ecosystem');
 
 const decode = (value = '') => value
   .replace(/<[^>]+>/g, ' ')
@@ -43,6 +44,7 @@ for (const section of indexHtml.matchAll(/<section class="wl sl" id="([^"]+)"[^>
 }
 
 await mkdir(IMAGE_DIR, { recursive: true });
+await mkdir(ECOSYSTEM_DIR, { recursive: true });
 let cursor = 0;
 const projects = new Array(seeds.length);
 async function worker() {
@@ -83,4 +85,7 @@ async function worker() {
 await Promise.all(Array.from({ length: 8 }, worker));
 if (projects.length < 110) throw new Error(`Expected at least 110 projects, found ${projects.length}`);
 await writeFile(OUT, JSON.stringify(projects, null, 2) + '\n');
+const manifest = { schemaVersion: '1.0', generatedAt: new Date().toISOString(), source: SOURCE, projects };
+await writeFile(join(ECOSYSTEM_DIR, 'projects.json'), JSON.stringify(manifest, null, 2) + '\n');
+await writeFile(join(ECOSYSTEM_DIR, 'projects.js'), `window.SanchayaEcosystem=Object.freeze(${JSON.stringify(manifest)});\n`);
 console.log(`Synced ${projects.length} public project explanations and screenshots from ${SOURCE}`);

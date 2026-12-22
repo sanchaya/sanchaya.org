@@ -9,6 +9,7 @@
 - Public-only migration extractor and legacy URL registry generator
 - GitHub Actions quality gates for type checks, build, search indexing, Lighthouse and links
 - 119 public project explanation pages synced from the Classical Kannada Sanchaya catalogue, with source screenshots and ownership labels
+- Federated ecosystem manifest and reusable cross-portal navigation component, following the Project Wall model
 
 ## In progress / blocked
 
