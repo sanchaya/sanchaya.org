@@ -1,0 +1,28 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "matches": 1,
+    "noMatches": 0,
+    "all": 117,
+    "language": "en",
+    "homeOverflow": false,
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "matches": 1,
+    "noMatches": 0,
+    "all": 117,
+    "language": "en",
+    "homeOverflow": false,
+    "overflow": false,
+    "errors": []
+  }
+]

@@ -1,1 +1,29 @@
-{"name":"sanchaya-org","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build && pagefind --site dist","preview":"astro preview","check":"astro check","migrate":"python3 scripts/migrate_wordpress.py","sync-projects":"node scripts/sync_projects.mjs","test":"npm run check && npm run build"},"dependencies":{"@astrojs/check":"^0.9.4","@astrojs/sitemap":"^3.6.0","astro":"^5.16.6","typescript":"^5.9.3"},"devDependencies":{"pagefind":"^1.4.0"}}
+{
+  "name": "sanchaya-org",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run prepare-data && astro build && pagefind --site dist && node scripts/prepare_legacy_redirects.mjs && python3 scripts/check_site.py",
+    "preview": "astro preview",
+    "check": "astro check",
+    "migrate": "python3 scripts/migrate_wordpress.py",
+    "sync-projects": "node scripts/sync_projects.mjs",
+    "test": "npm run validate && npm run check && npm run build",
+    "prepare-data": "node scripts/prepare_data.mjs",
+    "recover-public": "node scripts/recover_public.mjs",
+    "recover-media": "node scripts/recover_media.mjs",
+    "validate": "node scripts/test_catalog.mjs && python3 scripts/test_migration.py && node scripts/validate_registry.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/sitemap": "^3.6.0",
+    "astro": "^5.16.6",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "pagefind": "^1.4.0",
+    "playwright": "^1.66.1"
+  }
+}

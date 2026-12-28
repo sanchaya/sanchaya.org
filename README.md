@@ -22,3 +22,6 @@ Heavy processing is intentionally assigned to GitHub Actions. Configure the prot
 The Actions build also runs `npm run sync-projects`, which reads the 119-entry public Sanchaya catalogue at Classical Kannada, imports each public explanation and screenshot, and generates one static showcase page per entry. Domain-based ownership labels prevent external partner resources from being misrepresented as Sanchaya-owned.
 
 The raw migration inputs must stay outside this repository.
+
+## Milestone integration
+Run `npm ci && npm test` for locally reproducible builds with the checked-in catalogue and compressed public historical snapshot. `npm run sync-projects` refreshes the full catalogue; inspect output/project-review.json and source preview attribution. `npm run recover-public` recovers the public sitemap and published HTML, and `npm run recover-media` downloads same-origin image files for archive review. Never commit raw SQL or private backup data. Run `gzip -n -9 -c src/data/legacy-posts.json > snapshots/legacy-posts.json.gz` only after reviewing recovered public content. Direct capture and browser/Lighthouse reports are produced by CI. See PROGRESS.md and QA_REPORT.md.

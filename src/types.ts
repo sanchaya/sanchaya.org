@@ -7,6 +7,9 @@ export interface LegacyPost {
   author: string;
   excerpt: string;
   content: string;
+  sourceUrl?: string;
+  wpId?: number | null;
+  lang?: string;
 }
 
 export interface Project {
@@ -22,7 +25,15 @@ export interface Project {
   detailKn?: string;
   image?: string;
   sourceUrl?: string;
-  ownership?: 'verified-sanchaya-domain' | 'verified-open-source-resource' | 'partner-resource';
+  ownership?: 'verified-sanchaya-domain' | 'verified-open-source-resource' | 'partner-resource' | 'review-required';
   sourceLicense?: string;
   featured?: boolean;
+  aliases?: string[];
+  repository?: string | null;
+  status?: string;
+  liveStatus?: string;
+  lastChecked?: string;
+  imageSource?: string;
+  imageKind?: string;
 }
+

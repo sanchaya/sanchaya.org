@@ -1,16 +1,14 @@
 # Tasks
-
-- [x] Establish static Astro application and brand system
-- [x] Add curated verified-project catalogue and review queue
-- [x] Add safe public-content migration pipeline
-- [x] Add search, SEO, RSS, sitemap and deployment automation
-- [x] Add public explanation pages for all 119 projects in the Classical Kannada Sanchaya index
-- [x] Add shared ecosystem manifest, hub page and embeddable network navigation
-- [ ] Adopt the shared network component in independently maintained portals
-- [ ] Configure protected migration input in GitHub Actions
-- [ ] Review generated legacy content and URL registry
-- [ ] Verify remaining project ownership and live status
-- [ ] Capture approved desktop/mobile project screenshots
-- [ ] Review accessibility, Lighthouse and link-check artifacts
-- [ ] Stage Cloudflare 301 rules and run legacy URL sampling
-- [ ] Editorial approval and production cutover
+- [x] Audit repository and public sitemap
+- [x] Integrate new official logo and favicon files
+- [x] Discover 119 Classical Kannada catalogue entries and quarantine external domains
+- [x] Validate registry and generate shared Kannada / English project pages
+- [x] Import public archive snapshot (149 of 151 URLs)
+- [x] Build legacy mapping and image recovery tools
+- [x] Add independent preview and live audit workflows
+- [ ] Review four external ownership candidates, all institutional attribution and media licences
+- [ ] Complete translations and review English institutional summaries
+- [ ] Configure protected SQL input; recover two empty pages and material not in sitemap
+- [ ] Recover the remaining unaudited image and full historical media backup
+- [ ] Review actual desktop/mobile captures, Lighthouse and accessibility CI artifacts
+- [ ] Review Cloudflare 301s, test legacy URLs, approve cutover and rollback

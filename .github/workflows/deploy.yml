@@ -1,9 +1,9 @@
-name: Deploy to GitHub Pages
+name: Prepare or deploy to GitHub Pages
 on:
   workflow_dispatch:
     inputs:
       target:
-        description: Deployment target
+        description: Preview artifact or explicitly approved production deployment
         required: true
         default: preview
         type: choice
@@ -18,27 +18,31 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: npm install
-      - name: Sync public project catalogue
-        run: npm run sync-projects
-      - name: Migrate public WordPress content
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run sync-projects
+      - run: npm run prepare-data
+      - name: Import protected WordPress backup when available
         run: |
           if [ -n "$MIGRATION_SQL_URL" ]; then
             curl --fail --silent --show-error --location "$MIGRATION_SQL_URL" --output "$RUNNER_TEMP/sanchaya.sql"
             npm run migrate -- "$RUNNER_TEMP/sanchaya.sql"
-          else
-            echo "MIGRATION_SQL_URL is not configured; building without the legacy archive."
+            rm -f "$RUNNER_TEMP/sanchaya.sql"
+          elif [ "${{ inputs.target }}" = production ]; then
+            echo "Production requires protected migration input and review."
+            exit 1
           fi
-      - run: npm run build
-      - name: Prepare project-site preview paths
-        if: ${{ inputs.target == 'preview' }}
-        env:
-          PREVIEW_BASE: /sanchaya.org
-        run: node scripts/prefix_preview.mjs
+      - run: npm run recover-media
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with: { name: site-preview-and-audit, path: 'dist' }
+      - uses: actions/upload-artifact@v4
+        with: { name: migration-audit, path: output }
       - uses: actions/upload-pages-artifact@v3
+        if: inputs.target == 'production'
         with: { path: dist }
   deploy:
+    if: inputs.target == 'production'
     environment: { name: github-pages, url: '${{ steps.deployment.outputs.page_url }}' }
     runs-on: ubuntu-latest
     needs: build

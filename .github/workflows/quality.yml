@@ -9,31 +9,42 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
-      - run: npm install
-      - name: Sync public project catalogue
-        run: npm run sync-projects
-      - run: npm run check
-      - run: npm run build
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run prepare-data
+      - run: npm test
       - name: Serve static build
         run: npx --yes serve dist -l 4321 & npx --yes wait-on http://127.0.0.1:4321
-      - uses: browser-actions/setup-chrome@v1
       - name: Install browser
-        run: npx --yes playwright install --with-deps chromium
+        run: npx playwright install --with-deps chromium
       - name: Capture desktop and mobile baselines
         run: |
           mkdir -p output/playwright
-          npx --yes playwright screenshot --device="Desktop Chrome" --full-page http://127.0.0.1:4321 output/playwright/home-desktop.png
-          npx --yes playwright screenshot --device="Pixel 7" --full-page http://127.0.0.1:4321 output/playwright/home-mobile.png
+          npx playwright screenshot --device="Desktop Chrome" --full-page http://127.0.0.1:4321 output/playwright/home-desktop.png
+          npx playwright screenshot --device="Pixel 7" --full-page http://127.0.0.1:4321 output/playwright/home-mobile.png
       - name: Lighthouse accessibility and performance
         run: npx --yes @lhci/cli autorun
-      - name: Check internal links
-        run: npx --yes linkinator http://127.0.0.1:4321 --recurse --skip 'mailto:|https?://'
-      - name: Upload quality reports
+      - name: Upload preview and quality reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: quality-reports
+          name: quality-preview
           path: |
+            dist
             .lighthouseci
-            output/playwright
+            output
+  live-audit:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run sync-projects
+      - run: node scripts/check_live.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/capture_projects.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: live-audit, path: output}

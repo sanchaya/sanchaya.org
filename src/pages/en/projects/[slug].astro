@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';
+import {projectPaths} from '../../../data/registry';
+import type {Project} from '../../../types';
+export function getStaticPaths(){return projectPaths();}
+const {project}=Astro.props as {project:Project};
+---
+<Base lang="en" title={`${project.nameEn} — Sanchaya`} description={project.summaryEn||project.nameEn} image={project.image} alternatePath={`/projects/${project.slug}/`} canonicalPath={`/en/projects/${project.slug}/`}>
+<article class="prose"><h1>{project.nameEn}</h1><p lang="kn">{project.nameKn}</p>{project.image&&<figure class="project-shot"><img src={project.image} alt={`Catalogue preview of ${project.nameEn}`}/><figcaption>Preview from the source catalogue{project.imageSource&&<a href={project.imageSource}> · Image source</a>}</figcaption></figure>}
+{project.summaryEn?<p>{project.summaryEn}</p>:<p>English translation pending. The original Kannada description follows.</p>}<section lang="kn"><h2>ಯೋಜನೆಯ ಪರಿಚಯ</h2><p>{project.detailKn||project.summaryKn}</p></section><p><a class="button" href={project.url}>Open project ↗</a></p>{project.repository&&<p><a href={project.repository}>Source repository</a></p>}<p>Located on a Sanchaya domain. Current live status, detailed attribution and licensing must be checked at the source.</p><p><a href={project.sourceUrl||project.url}>Source record</a></p><p><a href="/en/projects/">All projects</a></p></article>
+</Base>

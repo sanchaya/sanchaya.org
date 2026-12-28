@@ -1,9 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import curated from '../../data/projects.json';
-import importedCatalog from '../../data/project-catalog.json';
-import type { Project } from '../../types';
-const catalog = importedCatalog as Project[];
-const projects = catalog.length ? catalog : curated as Project[];
+import ProjectDirectory from '../../components/ProjectDirectory.astro';
 ---
-<Base title="ಯೋಜನೆಗಳು — ಸಂಚಯ"><section class="page-hero wrap"><p class="eyebrow">119 PROJECTS · PUBLIC GUIDE</p><h1>ಕನ್ನಡದ ಮುಕ್ತ<br/>ಡಿಜಿಟಲ್ ಪರಿಸರ.</h1><p>ಪ್ರತಿ ಯೋಜನೆಗೂ ಅದರ ಉದ್ದೇಶ, ಒಳಗೊಂಡಿರುವ ವಿಷಯ, ಸಾರ್ವಜನಿಕರಿಗೆ ಉಪಯೋಗ ಮತ್ತು ಮೂಲ ತಾಣದ ಕೊಂಡಿಯೊಂದಿಗೆ ಪ್ರತ್ಯೇಕ ಪರಿಚಯ ಪುಟವಿದೆ. Sanchaya-domain ಯೋಜನೆಗಳು, open-source ಸಂಪನ್ಮೂಲಗಳು ಮತ್ತು ಪಾಲುದಾರ ತಾಣಗಳನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಲಾಗಿದೆ.</p></section><section class="wrap"><div class="filters" aria-label="ಯೋಜನೆ ವಿಂಗಡಣೆ"><button class="active" data-filter="all">ಎಲ್ಲವೂ</button>{[...new Set(projects.map(p=>p.category))].map(c=><button data-filter={c}>{c}</button>)}</div><div class="project-grid" id="grid">{projects.map((p,i)=><a class="card" data-category={p.category} href={`/projects/${p.slug}/`}><span class="number">{String(i+1).padStart(3,'0')} · {p.category}</span><span class="arrow">→</span><h3>{p.nameKn}</h3><small>{p.nameEn}</small><p>{p.summaryKn}</p>{p.ownership==='partner-resource'&&<small class="project-status">ಸಹಯೋಗ / ಬಾಹ್ಯ ಸಂಪನ್ಮೂಲ</small>}</a>)}</div></section><script is:inline>document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('[data-category]').forEach(c=>c.hidden=b.dataset.filter!=='all'&&c.dataset.category!==b.dataset.filter)}));</script></Base>
+<Base title="ಯೋಜನೆಗಳು — ಸಂಚಯ"><section class="page-hero wrap"><h1>ಕನ್ನಡದ ಮುಕ್ತ ಡಿಜಿಟಲ್ ಪರಿಸರ.</h1><p>ಸಂಚಯದ ತಾಣಗಳು, ಸಾಹಿತ್ಯ ಸಂಗ್ರಹಗಳು, ಭಾಷಾ ಸಾಧನಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಪರಂಪರೆ. ಮೂಲ ತಾಣದ ಕೊಂಡಿ ಮತ್ತು ಪರಿಚಯವನ್ನು ಅನ್ವೇಷಿಸಿ.</p></section><ProjectDirectory/></Base>
