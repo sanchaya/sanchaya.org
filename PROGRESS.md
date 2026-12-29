@@ -1,0 +1,11 @@
+# Progress — 2026-12-28
+- M1: audited baseline and inventoried 151 sitemap-listed content URLs.
+- M2: official new logo and icon assets integrated.
+- M3: 119 source entries evaluated; 117 unique scoped project records including curated additions; 4 external candidates held for review. 116 reachable by HEAD; 1 unconfirmed. Domain evidence is not a licence/ownership audit.
+- M4: shared registry, project search/category filter, profile routes, 114 catalogue-sourced previews; direct screenshot automation added, browser download blocked locally.
+- M5: preserved existing institutional pages, linked joint report as evidence; historical content recovered from sitemap.
+- M6: EN core routes and all project profile routes; 13 curated English descriptions, others clearly flagged as Kannada pending translation. Full editorial translation is incomplete.
+- M7: public recovery 149/151; protected SQL input remains required for full migration and review. Media preservation and redirects not activated in production.
+- M8: type checks and static tests/build locally; CI browser/Lighthouse and deployment review pending.
+- Public media attempt recovered 107 of 108 same-origin referenced image URLs; one unconfirmed. Images are fetched into deployment output, not stored in Git; review the media report before cutover.
+- Desktop/mobile browser smoke tests passed using a temporary Chromium binary; external browser capture requests failed, so source previews remain the showcase images until CI captures are reviewed.

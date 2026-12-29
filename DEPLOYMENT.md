@@ -1,10 +1,7 @@
 # Deployment
-
-1. Store a short-lived, read-only SQL download URL in the protected GitHub Actions secret `MIGRATION_SQL_URL`.
-2. Enable GitHub Pages with “GitHub Actions” as the source.
-3. Run the Quality workflow and review Lighthouse/link artifacts.
-4. Manually run Deploy with target `preview`. Review `https://sanchaya.github.io/sanchaya.org/`; this build removes `CNAME` and prefixes internal paths.
-5. After approval, run target `production` only when DNS cutover is authorised.
-6. Load reviewed 301 mappings into Cloudflare and validate them before DNS cutover.
-
-Production DNS and the WordPress origin are explicitly out of scope until approved. Retain the old origin and backups through the rollback window.
+1. Open the milestone integration pull request and review the Quality preview artifact.
+2. Run the manual live-audit workflow to refresh the source catalogue and capture browser views.
+3. Configure the protected short-lived read-only MIGRATION_SQL_URL; compare the full public extraction with the sitemap snapshot and preserve media.
+4. Review audit artifacts, translated copy, project ownership, media and redirect mapping. Configure Cloudflare server-side 301s including query URLs and paths colliding with new content.
+5. Only after explicit approval run the production workflow and perform DNS cutover. Preview mode creates an artifact and cannot overwrite GitHub Pages.
+6. Retain the old WordPress origin, DNS rollback values and a complete secure backup until acceptance.

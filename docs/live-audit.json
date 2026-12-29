@@ -1,0 +1,939 @@
+{
+  "checkedAt": "2026-12-28T17:37:34.231Z",
+  "results": [
+    {
+      "slug": "vachana-sanchaya",
+      "url": "https://vachana.sanchaya.net/",
+      "finalUrl": "https://vachana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "daasa-sanchaya",
+      "url": "https://daasa.sanchaya.net/",
+      "finalUrl": "https://daasa.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "pustaka-sanchaya",
+      "url": "https://pustaka.sanchaya.net/",
+      "finalUrl": "https://pustaka.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "fonts-sanchaya",
+      "url": "https://fonts.sanchaya.net/",
+      "finalUrl": "https://fonts.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "digital-sanchaya",
+      "url": "https://digital.sanchaya.net/",
+      "finalUrl": "https://digital.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "patrike-sanchaya",
+      "url": "https://patrike.sanchaya.net",
+      "finalUrl": "https://patrike.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "archives-sanchaya",
+      "url": "https://archives.sanchaya.org",
+      "finalUrl": "https://archives.sanchaya.org/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "bhasha-sanchaya",
+      "url": "https://bhasha.sanchaya.net/",
+      "finalUrl": "https://bhasha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "radio-sanchaya",
+      "url": "https://radio.sanchaya.net/",
+      "finalUrl": "https://radio.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "tv-sanchaya",
+      "url": "https://tv.sanchaya.net/",
+      "finalUrl": "https://tv.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "panchama-sanchaya",
+      "url": "https://panchama.sanchaya.net/",
+      "finalUrl": "https://panchama.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "pada-sanchaya",
+      "url": "https://pada.sanchaya.net/",
+      "finalUrl": "https://pada.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "karnata-sanchaya",
+      "url": "https://karnata.sanchaya.net/",
+      "finalUrl": "https://karnata.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kagga-sanchaya-net",
+      "url": "https://kagga.sanchaya.net/",
+      "finalUrl": "https://kagga.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kittel-sanchaya-net",
+      "url": "https://kittel.sanchaya.net/",
+      "finalUrl": "https://kittel.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "converter-sanchaya-net",
+      "url": "https://converter.sanchaya.net/",
+      "finalUrl": "https://converter.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "dani-sanchaya-net",
+      "url": "https://dani.sanchaya.net/",
+      "finalUrl": "https://dani.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "chandassu-sanchaya-net",
+      "url": "https://chandassu.sanchaya.net/",
+      "finalUrl": "https://chandassu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "vyakarana-sanchaya-net",
+      "url": "https://vyakarana.sanchaya.net/",
+      "finalUrl": "https://vyakarana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kaibaraha-sanchaya-net",
+      "url": "https://kaibaraha.sanchaya.net/",
+      "finalUrl": "https://kaibaraha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "transcribe-sanchaya-net",
+      "url": "https://transcribe.sanchaya.net/",
+      "result": "unconfirmed",
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "slug": "typekannada-sanchaya-net",
+      "url": "https://typekannada.sanchaya.net/",
+      "finalUrl": "https://typekannada.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "typetest-sanchaya-net",
+      "url": "https://typetest.sanchaya.net/",
+      "finalUrl": "https://typetest.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ocr-sanchaya-net",
+      "url": "https://ocr.sanchaya.net/",
+      "finalUrl": "https://ocr.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "trainocr-sanchaya-net",
+      "url": "https://trainocr.sanchaya.net/",
+      "finalUrl": "https://trainocr.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "shaili-sanchaya-net",
+      "url": "https://shaili.sanchaya.net/",
+      "finalUrl": "https://shaili.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "grantha-sanchaya-net",
+      "url": "https://grantha.sanchaya.net/",
+      "finalUrl": "https://grantha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "isbn-sanchaya-net",
+      "url": "https://isbn.sanchaya.net/",
+      "finalUrl": "https://isbn.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "prashasti-sanchaya-net",
+      "url": "https://prashasti.sanchaya.net/",
+      "finalUrl": "https://prashasti.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "samooha-sanchaya-net",
+      "url": "https://samooha.sanchaya.net/",
+      "finalUrl": "https://samooha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "gandhi-sanchaya-net",
+      "url": "https://gandhi.sanchaya.net/",
+      "finalUrl": "https://gandhi.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "yakshagana-sanchaya-net",
+      "url": "https://yakshagana.sanchaya.net/",
+      "finalUrl": "https://yakshagana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "janna-sanchaya-net",
+      "url": "https://janna.sanchaya.net/",
+      "finalUrl": "https://janna.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ranna-sanchaya-net",
+      "url": "https://ranna.sanchaya.net/",
+      "finalUrl": "https://ranna.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kaviraja-sanchaya-net",
+      "url": "https://kaviraja.sanchaya.net/",
+      "finalUrl": "https://kaviraja.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "sarvajna-sanchaya-net",
+      "url": "https://sarvajna.sanchaya.net/",
+      "finalUrl": "https://sarvajna.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "vaddaradhane-sanchaya-net",
+      "url": "https://vaddaradhane.sanchaya.net/",
+      "finalUrl": "https://vaddaradhane.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "apmalathi-sanchaya-net",
+      "url": "https://apmalathi.sanchaya.net/",
+      "finalUrl": "https://apmalathi.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "basavarajaswamy-sanchaya-net",
+      "url": "https://basavarajaswamy.sanchaya.net/",
+      "finalUrl": "https://basavarajaswamy.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "bhshridhar-sanchaya-net",
+      "url": "https://bhshridhar.sanchaya.net/",
+      "finalUrl": "https://bhshridhar.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "cpnagaraj-sanchaya-net",
+      "url": "https://cpnagaraj.sanchaya.net/",
+      "finalUrl": "https://cpnagaraj.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "dsn-sanchaya-net",
+      "url": "https://dsn.sanchaya.net/",
+      "finalUrl": "https://dsn.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "galaganatha-sanchaya-net",
+      "url": "https://galaganatha.sanchaya.net/",
+      "finalUrl": "https://galaganatha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "gamakashankara-sanchaya-net",
+      "url": "https://gamakashankara.sanchaya.net/",
+      "finalUrl": "https://gamakashankara.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "gkrishnappa-sanchaya-net",
+      "url": "https://gkrishnappa.sanchaya.net/",
+      "finalUrl": "https://gkrishnappa.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "gtn-sanchaya-net",
+      "url": "https://gtn.sanchaya.net/",
+      "finalUrl": "https://gtn.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "havanur-sanchaya-net",
+      "url": "https://havanur.sanchaya.net/",
+      "finalUrl": "https://havanur.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "hdc-sanchaya-net",
+      "url": "https://hdc.sanchaya.net/",
+      "finalUrl": "https://hdc.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kadanakuppe-sanchaya-net",
+      "url": "https://kadanakuppe.sanchaya.net/",
+      "finalUrl": "https://kadanakuppe.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kaikini-sanchaya-net",
+      "url": "https://kaikini.sanchaya.net/",
+      "finalUrl": "https://kaikini.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kamat-sanchaya-net",
+      "url": "https://kamat.sanchaya.net/",
+      "finalUrl": "https://kamat.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kanavi-sanchaya-net",
+      "url": "https://kanavi.sanchaya.net/",
+      "finalUrl": "https://kanavi.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ksk-sanchaya-net",
+      "url": "https://ksk.sanchaya.net/",
+      "finalUrl": "https://ksk.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kvn-sanchaya-net",
+      "url": "https://kvn.sanchaya.net/",
+      "finalUrl": "https://kvn.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kvsubbanna-sanchaya-net",
+      "url": "https://kvsubbanna.sanchaya.net/",
+      "finalUrl": "https://kvsubbanna.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "marakini-sanchaya-net",
+      "url": "https://marakini.sanchaya.net/",
+      "finalUrl": "https://marakini.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "mvenkataswamy-sanchaya-net",
+      "url": "https://mvenkataswamy.sanchaya.net/",
+      "finalUrl": "https://mvenkataswamy.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "niranjana-sanchaya-net",
+      "url": "https://niranjana.sanchaya.net/",
+      "finalUrl": "https://niranjana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "oln-sanchaya-net",
+      "url": "https://oln.sanchaya.net/",
+      "finalUrl": "https://oln.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "padmashreedhar-sanchaya-net",
+      "url": "https://padmashreedhar.sanchaya.net/",
+      "finalUrl": "https://padmashreedhar.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "pavem-sanchaya-net",
+      "url": "https://pavem.sanchaya.net/",
+      "finalUrl": "https://pavem.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "pvn-sanchaya-net",
+      "url": "https://pvn.sanchaya.net/",
+      "finalUrl": "https://pvn.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ramjandarga-sanchaya-net",
+      "url": "https://ramjandarga.sanchaya.net/",
+      "finalUrl": "https://ramjandarga.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "rlakshminarayana-sanchaya-net",
+      "url": "https://rlakshminarayana.sanchaya.net/",
+      "finalUrl": "https://rlakshminarayana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "rvbhandari-sanchaya-net",
+      "url": "https://rvbhandari.sanchaya.net/",
+      "finalUrl": "https://rvbhandari.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "savitha-sanchaya-net",
+      "url": "https://savitha.sanchaya.net/",
+      "finalUrl": "https://savitha.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "shantanaik-sanchaya-net",
+      "url": "https://shantanaik.sanchaya.net/",
+      "finalUrl": "https://shantanaik.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "shirahatti-sanchaya-net",
+      "url": "https://shirahatti.sanchaya.net/",
+      "finalUrl": "https://shirahatti.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "tranantharamu-sanchaya-net",
+      "url": "https://tranantharamu.sanchaya.net/",
+      "finalUrl": "https://tranantharamu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "vijayasubbaraj-sanchaya-net",
+      "url": "https://vijayasubbaraj.sanchaya.net/",
+      "finalUrl": "https://vijayasubbaraj.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "woodeypkrishna-sanchaya-net",
+      "url": "https://woodeypkrishna.sanchaya.net/",
+      "finalUrl": "https://woodeypkrishna.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "jayashrisukale-sanchaya-net",
+      "url": "https://jayashrisukale.sanchaya.net/",
+      "finalUrl": "https://jayashrisukale.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "achala-sanchaya-net",
+      "url": "https://achala.sanchaya.net/",
+      "finalUrl": "https://achala.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "antaranga-sanchaya-net",
+      "url": "https://antaranga.sanchaya.net/",
+      "finalUrl": "https://antaranga.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "arthamag-sanchaya-net",
+      "url": "https://arthamag.sanchaya.net/",
+      "finalUrl": "https://arthamag.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "bhavana-sanchaya-net",
+      "url": "https://bhavana.sanchaya.net/",
+      "finalUrl": "https://bhavana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "bisilabadhuku-sanchaya-net",
+      "url": "https://bisilabadhuku.sanchaya.net/",
+      "finalUrl": "https://bisilabadhuku.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "deevatige-sanchaya-net",
+      "url": "https://deevatige.sanchaya.net/",
+      "finalUrl": "https://deevatige.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "gaurilankesh-sanchaya-net",
+      "url": "https://gaurilankesh.sanchaya.net/",
+      "finalUrl": "https://gaurilankesh.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "honganasu-sanchaya-net",
+      "url": "https://honganasu.sanchaya.net/",
+      "finalUrl": "https://honganasu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "hosamanushya-sanchaya-net",
+      "url": "https://hosamanushya.sanchaya.net/",
+      "finalUrl": "https://hosamanushya.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "hosatu-sanchaya-net",
+      "url": "https://hosatu.sanchaya.net/",
+      "finalUrl": "https://hosatu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "janapadavichara-sanchaya-net",
+      "url": "https://janapadavichara.sanchaya.net/",
+      "finalUrl": "https://janapadavichara.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kaanana-sanchaya-net",
+      "url": "https://kaanana.sanchaya.net/",
+      "finalUrl": "https://kaanana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kanaka-sanchaya-net",
+      "url": "https://kanaka.sanchaya.net/",
+      "finalUrl": "https://kanaka.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "karmaveera-sanchaya-net",
+      "url": "https://karmaveera.sanchaya.net/",
+      "finalUrl": "https://karmaveera.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kasturi-sanchaya-net",
+      "url": "https://kasturi.sanchaya.net/",
+      "finalUrl": "https://kasturi.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kutuhali-sanchaya-net",
+      "url": "https://kutuhali.sanchaya.net/",
+      "finalUrl": "https://kutuhali.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "lochana-sanchaya-net",
+      "url": "https://lochana.sanchaya.net/",
+      "finalUrl": "https://lochana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "maathukathe-sanchaya-net",
+      "url": "https://maathukathe.sanchaya.net/",
+      "finalUrl": "https://maathukathe.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "mungaru-sanchaya-net",
+      "url": "https://mungaru.sanchaya.net/",
+      "finalUrl": "https://mungaru.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "munjavu-sanchaya-net",
+      "url": "https://munjavu.sanchaya.net/",
+      "finalUrl": "https://munjavu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "naguvananda-sanchaya-net",
+      "url": "https://naguvananda.sanchaya.net/",
+      "finalUrl": "https://naguvananda.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "nammamanasa-sanchaya-net",
+      "url": "https://nammamanasa.sanchaya.net/",
+      "finalUrl": "https://nammamanasa.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "samvaada-sanchaya-net",
+      "url": "https://samvaada.sanchaya.net/",
+      "finalUrl": "https://samvaada.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "sankula-sanchaya-net",
+      "url": "https://sankula.sanchaya.net/",
+      "finalUrl": "https://sankula.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "siddhaganga-sanchaya-net",
+      "url": "https://siddhaganga.sanchaya.net/",
+      "finalUrl": "https://siddhaganga.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "sutra-sanchaya-net",
+      "url": "https://sutra.sanchaya.net/",
+      "finalUrl": "https://sutra.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "archaeology-sanchaya-net",
+      "url": "https://archaeology.sanchaya.net/",
+      "finalUrl": "https://archaeology.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ithihasadarshana-sanchaya-net",
+      "url": "https://ithihasadarshana.sanchaya.net/",
+      "finalUrl": "https://ithihasadarshana.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kuh-sanchaya-net",
+      "url": "https://kuh.sanchaya.net/",
+      "finalUrl": "https://kuh.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "lalitakale-sanchaya-net",
+      "url": "https://lalitakale.sanchaya.net/",
+      "finalUrl": "https://lalitakale.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "shilpakale-sanchaya-net",
+      "url": "https://shilpakale.sanchaya.net/",
+      "finalUrl": "https://shilpakale.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "arebashe-sanchaya-net",
+      "url": "https://arebashe.sanchaya.net/",
+      "finalUrl": "https://arebashe.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ondanemaale-sanchaya-net",
+      "url": "https://ondanemaale.sanchaya.net/",
+      "finalUrl": "https://ondanemaale.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "kannadasahityaranga-sanchaya-net",
+      "url": "https://kannadasahityaranga.sanchaya.net/",
+      "finalUrl": "https://kannadasahityaranga.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "dharmathadka-sanchaya-net",
+      "url": "https://dharmathadka.sanchaya.net/",
+      "finalUrl": "https://dharmathadka.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "ssacc-sanchaya-net",
+      "url": "https://ssacc.sanchaya.net/",
+      "finalUrl": "https://ssacc.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "cftri-sanchaya-net",
+      "url": "https://cftri.sanchaya.net/",
+      "finalUrl": "https://cftri.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "sochara-sanchaya-net",
+      "url": "https://sochara.sanchaya.net/",
+      "finalUrl": "https://sochara.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "konkani-sanchaya-net",
+      "url": "https://konkani.sanchaya.net/",
+      "finalUrl": "https://konkani.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "tulu-sanchaya-net",
+      "url": "https://tulu.sanchaya.net/",
+      "finalUrl": "https://tulu.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "odia-sanchaya-net",
+      "url": "https://odia.sanchaya.net/",
+      "finalUrl": "https://odia.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "sindhi-sanchaya-net",
+      "url": "https://sindhi.sanchaya.net/",
+      "finalUrl": "https://sindhi.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "podcast-sanchaya-net",
+      "url": "https://podcast.sanchaya.net/",
+      "finalUrl": "https://podcast.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "cinema-sanchaya-net",
+      "url": "https://cinema.sanchaya.net/",
+      "finalUrl": "https://cinema.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    },
+    {
+      "slug": "news-sanchaya-net",
+      "url": "https://news.sanchaya.net/",
+      "finalUrl": "https://news.sanchaya.net/",
+      "httpStatus": 200,
+      "classification": "verified-sanchaya-domain",
+      "result": "reachable"
+    }
+  ]
+}

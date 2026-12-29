@@ -1,0 +1,63 @@
+{
+  "source": "https://classicalkannada.org/sanchaya/",
+  "sourceCount": 119,
+  "review": [
+    {
+      "slug": "sanchaya-github-io-karnata-keyboard",
+      "nameKn": "ಕನ್ನಡ ಕೀಲಿಮಣೆ",
+      "nameEn": "sanchaya.github.io/karnata-keyboard",
+      "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
+      "categoryKey": "tools",
+      "url": "https://sanchaya.github.io/karnata-keyboard/",
+      "summaryKn": "ಪದ ಸಲಹೆಗಳೊಂದಿಗೆ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ",
+      "detailKn": "ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ ಯೂನಿಕೋಡ್ ಪಠ್ಯ ಪಡೆಯಿರಿ. ಟ್ಯಾಬ್ ಅಥವಾ ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಆರಿಸಬಹುದಾದ ಪದ ಸಲಹೆಗಳಿವೆ.",
+      "imageSource": "https://classicalkannada.org/img/sp/sanchaya-github-io-karnata-keyboard.webp",
+      "status": "unverified-live-status",
+      "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-karnata-keyboard/",
+      "ownership": "review-required"
+    },
+    {
+      "slug": "sanchaya-github-io-font-quality-inspector",
+      "nameKn": "ಅಕ್ಷರರೂಪ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷಕ",
+      "nameEn": "sanchaya.github.io/font-quality-inspector",
+      "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
+      "categoryKey": "tools",
+      "url": "https://sanchaya.github.io/font-quality-inspector/",
+      "summaryKn": "ಕನ್ನಡ ಅಕ್ಷರರೂಪಗಳ ಯೂನಿಕೋಡ್ ವ್ಯಾಪ್ತಿ ಮತ್ತು ನಿಯಮಗಳ ಪರಿಶೀಲನೆ",
+      "detailKn": "ಕನ್ನಡ ಅಕ್ಷರರೂಪದ ಯೂನಿಕೋಡ್ ವ್ಯಾಪ್ತಿ, ಓಪನ್‌ಟೈಪ್ ಜೋಡಣೆ ನಿಯಮಗಳು (GSUB, GPOS), ಅಳತೆಗಳು ಮತ್ತು ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+      "imageSource": "https://classicalkannada.org/img/sp/sanchaya-github-io-font-quality-inspector.webp",
+      "status": "unverified-live-status",
+      "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-font-quality-inspector/",
+      "ownership": "review-required"
+    },
+    {
+      "slug": "sanchaya-github-io-gandhisanchaya",
+      "nameKn": "ಗಾಂಧಿ ಸಂಚಯ (ಸಂಪನ್ಮೂಲ ತಾಣ)",
+      "nameEn": "sanchaya.github.io/gandhisanchaya",
+      "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
+      "categoryKey": "lit",
+      "url": "https://sanchaya.github.io/gandhisanchaya/",
+      "summaryKn": "ಗಾಂಧಿ ಕುರಿತ ಪುಸ್ತಕಗಳು, ಪತ್ರಗಳು, ಧ್ವನಿ, ಚಲನಚಿತ್ರ, ಚಿತ್ರಗಳು ಮತ್ತು ಅಂಚೆಚೀಟಿಗಳು, ಒಂದೇ ಕಡೆ",
+      "detailKn": "ಗಾಂಧಿ ಕುರಿತ ಪುಸ್ತಕಗಳು, ಪತ್ರಗಳು, ಧ್ವನಿ, ಚಲನಚಿತ್ರ, ಚಿತ್ರಗಳು ಮತ್ತು ಅಂಚೆಚೀಟಿಗಳು ಒಂದೇ ಕಡೆ: ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್, ವಿಕಿಪೀಡಿಯ, ವಿಕಿಸೋರ್ಸ್, ವಿಕಿಮೀಡಿಯ ಕಾಮನ್ಸ್ ಮತ್ತು ಗಾಂಧಿ ಸಂಸ್ಥೆಗಳಿಂದ.",
+      "imageSource": "https://sanchaya.github.io/gandhisanchaya/img/og.png",
+      "status": "unverified-live-status",
+      "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-gandhisanchaya/",
+      "ownership": "review-required"
+    },
+    {
+      "slug": "digital-kaananamag-in",
+      "nameKn": "ಕಾನನ (ಪತ್ರಿಕೆಯ ತಾಣ)",
+      "nameEn": "digital.kaananamag.in",
+      "category": "ಪತ್ರಿಕೆಗಳು",
+      "categoryKey": "mags",
+      "url": "https://digital.kaananamag.in/",
+      "summaryKn": "ವನ್ಯವಿಜ್ಞಾನದ ಇ-ಮಾಸಪತ್ರಿಕೆ",
+      "detailKn": "ಕಾನನ ಪತ್ರಿಕೆಯ ತನ್ನದೇ ತಾಣ, ಪತ್ರಿಕೆಯ ಡಿಜಿಟಲ್ ಸಂಚಿಕೆಗಳೊಂದಿಗೆ. ಪ್ರಕೃತಿ, ವನ್ಯಜೀವಿ ಮತ್ತು ಪರಿಸರ ಕುರಿತ ಕನ್ನಡದ ಏಕೈಕ ವನ್ಯವಿಜ್ಞಾನ ಇ-ಮಾಸಪತ್ರಿಕೆ.",
+      "imageSource": "https://archive.org/services/img/kaanana_Apr2011",
+      "status": "unverified-live-status",
+      "sourceUrl": "https://classicalkannada.org/sanchaya/digital-kaananamag-in/",
+      "ownership": "review-required"
+    }
+  ],
+  "publishedCount": 117
+}

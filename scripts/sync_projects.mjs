@@ -1,5 +1,7 @@
-import { mkdir, writeFile } from 'node:fs/promises';
-import { basename, join } from 'node:path';
+import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+import { classify, mergeCatalog } from './catalog_rules.mjs';
 
 const SOURCE = 'https://classicalkannada.org/sanchaya/';
 const ROOT = new URL('../', import.meta.url).pathname;
@@ -16,7 +18,7 @@ const pick = (html, pattern) => decode(html.match(pattern)?.[1] || '');
 const absolute = (href, base = SOURCE) => new URL(href, base).href;
 
 async function get(url) {
-  const response = await fetch(url, { headers: { 'user-agent': 'Sanchaya.org migration/1.0' } });
+  const response = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Sanchaya.org migration/1.0' } });
   if (!response.ok) throw new Error(`${response.status} ${url}`);
   return response;
 }
@@ -53,17 +55,20 @@ async function worker() {
     const seed = seeds[index];
     const html = await (await get(seed.sourceUrl)).text();
     const liveUrl = html.match(/<p class="pgo">[\s\S]*?<a[^>]+href="([^"]+)"/)?.[1] || `https://${seed.displayUrl}`;
-    const hostname = new URL(liveUrl).hostname;
-    const ownership = /(^|\.)sanchaya\.(net|org)$/.test(hostname)
-      ? 'verified-sanchaya-domain'
-      : hostname === 'sanchaya.github.io' ? 'verified-open-source-resource' : 'partner-resource';
-    const imageSource = absolute(html.match(/<figure class="pfig">[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] || seed.sourceImage, seed.sourceUrl);
-    const imageName = `${seed.slug}.webp`;
-    try {
-      const image = await get(imageSource);
-      await writeFile(join(IMAGE_DIR, imageName), Buffer.from(await image.arrayBuffer()));
-    } catch (error) {
-      console.warn(`Image skipped for ${seed.slug}: ${error.message}`);
+    const ownership = classify(liveUrl);
+    const imageHref = html.match(/<figure class="pfig">[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] || seed.sourceImage;
+    let imagePath;
+    const imageSource = imageHref ? absolute(imageHref, seed.sourceUrl) : undefined;
+    if (imageSource && ownership === 'verified-sanchaya-domain') {
+      try {
+        const image = await get(imageSource);
+        const type = image.headers.get('content-type')?.split(';')[0];
+        const ext = {'image/webp':'webp','image/png':'png','image/jpeg':'jpg','image/avif':'avif'}[type];
+        if (!ext) throw new Error('Unsupported image type: ' + type);
+        const imageName = `${seed.slug}.${ext}`;
+        await writeFile(join(IMAGE_DIR, imageName), Buffer.from(await image.arrayBuffer()));
+        imagePath = `/project-images/${imageName}`;
+      } catch (error) { console.warn(`Image skipped for ${seed.slug}: ${error.message}`); }
     }
     projects[index] = {
       slug: seed.slug,
@@ -74,18 +79,26 @@ async function worker() {
       url: liveUrl,
       summaryKn: pick(html, /<p class="tagline">([\s\S]*?)<\/p>/) || seed.summaryKn,
       detailKn: pick(html, /<p class="pintro">([\s\S]*?)<\/p>/) || seed.summaryKn,
-      image: `/project-images/${imageName}`,
+      image: imagePath,
+      imageSource,
+      imageKind: imagePath ? 'catalogue-source' : undefined,
+      status: 'unverified-live-status',
       sourceUrl: seed.sourceUrl,
       ownership,
-      sourceLicense: 'CC BY-SA 4.0'
+      sourceLicense: undefined
     };
   }
 }
 
 await Promise.all(Array.from({ length: 8 }, worker));
-if (projects.length < 110) throw new Error(`Expected at least 110 projects, found ${projects.length}`);
-await writeFile(OUT, JSON.stringify(projects, null, 2) + '\n');
-const manifest = { schemaVersion: '1.0', generatedAt: new Date().toISOString(), source: SOURCE, projects };
+if (projects.length < 119) throw new Error(`Expected at least 119 source entries, found ${projects.length}`);
+const curated = JSON.parse(await readFile(join(ROOT, 'src/data/projects.json'), 'utf8'));
+const result = mergeCatalog(curated, projects);
+const reviewDir = join(ROOT, 'output');
+await mkdir(reviewDir, {recursive: true});
+await writeFile(join(reviewDir, 'project-review.json'), JSON.stringify({source:SOURCE, sourceCount:projects.length, review:result.review, publishedCount:result.projects.length}, null, 2) + '\n');
+await writeFile(OUT, JSON.stringify(result.projects, null, 2) + '\n');
+const manifest = { schemaVersion: '1.1', generatedAt: new Date().toISOString(), source: SOURCE, sourceCount: projects.length, projects: result.projects };
 await writeFile(join(ECOSYSTEM_DIR, 'projects.json'), JSON.stringify(manifest, null, 2) + '\n');
 await writeFile(join(ECOSYSTEM_DIR, 'projects.js'), `window.SanchayaEcosystem=Object.freeze(${JSON.stringify(manifest)});\n`);
-console.log(`Synced ${projects.length} public project explanations and screenshots from ${SOURCE}`);
+console.log(`Evaluated ${projects.length} catalogue entries; ${result.projects.length} domain-scoped projects, ${result.review.length} require review.`);
