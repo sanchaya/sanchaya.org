@@ -13,7 +13,7 @@ const categories=[...new Set(projects.map(p=>p.category))].sort();
   <p id="project-count" aria-live="polite">{projects.length} {en?'projects':'ಯೋಜನೆಗಳು'}</p>
   <div class="project-grid" id="project-grid">
     {projects.map(p=><a class="card" data-category={p.category} data-status={p.liveStatus==="reachable"?"reachable":"unconfirmed"} data-search={[p.nameKn,p.nameEn,p.url,p.summaryKn,p.summaryEn].join(' ')} href={`${en?'/en':''}/projects/${p.slug}/`}>
-      {p.image&&<img class="card-image" src={p.image} alt="" loading="lazy" decoding="async"/>}
+      {(p.desktopImage||p.image)&&<img class="card-image" src={p.desktopImage||p.image} alt="" loading="lazy" decoding="async"/>}
       <div class="card-body"><small lang="kn">{p.category}</small><h3 lang={en?'en':'kn'}>{en?p.nameEn:p.nameKn}</h3><small lang={en?'kn':'en'}>{en?p.nameKn:p.nameEn}</small><p lang={en&&p.summaryEn?'en':'kn'}>{en&&p.summaryEn?p.summaryEn:p.summaryKn}</p>{en&&!p.summaryEn&&<small>Kannada description; English translation pending.</small>}</div>
     </a>)}
   </div>

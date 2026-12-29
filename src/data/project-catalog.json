@@ -21,7 +21,11 @@
     "imageKind": "catalogue-source",
     "sourceUrl": "https://classicalkannada.org/sanchaya/vachana-sanchaya-net/",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/vachana-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/vachana-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:40.478Z",
+    "captureSource": "https://vachana.sanchaya.net/"
   },
   {
     "slug": "daasa-sanchaya",
@@ -45,7 +49,11 @@
     "imageKind": "catalogue-source",
     "sourceUrl": "https://classicalkannada.org/sanchaya/daasa-sanchaya-net/",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/daasa-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/daasa-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:45.835Z",
+    "captureSource": "https://daasa.sanchaya.net/"
   },
   {
     "slug": "pustaka-sanchaya",
@@ -69,7 +77,11 @@
     "imageKind": "catalogue-source",
     "sourceUrl": "https://classicalkannada.org/sanchaya/pustaka-sanchaya-net/",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/pustaka-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/pustaka-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:51.417Z",
+    "captureSource": "https://pustaka.sanchaya.net/"
   },
   {
     "slug": "fonts-sanchaya",
@@ -94,7 +106,11 @@
     "imageKind": "catalogue-source",
     "sourceUrl": "https://classicalkannada.org/sanchaya/fonts-sanchaya-net/",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/fonts-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/fonts-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:58.190Z",
+    "captureSource": "https://fonts.sanchaya.net/"
   },
   {
     "slug": "digital-sanchaya",
@@ -118,7 +134,11 @@
     "imageKind": "catalogue-source",
     "sourceUrl": "https://classicalkannada.org/sanchaya/digital-sanchaya-net/",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/digital-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/digital-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:08.961Z",
+    "captureSource": "https://digital.sanchaya.net/"
   },
   {
     "slug": "patrike-sanchaya",
@@ -174,7 +194,11 @@
     "imageSource": "https://bhasha.sanchaya.net/img/og.png",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/bhasha-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/bhasha-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:18.441Z",
+    "captureSource": "https://bhasha.sanchaya.net/"
   },
   {
     "slug": "radio-sanchaya",
@@ -270,7 +294,11 @@
     "imageSource": "https://classicalkannada.org/img/sp/pada-sanchaya-net.webp",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "desktopImage": "/project-captures/pada-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/pada-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:24.238Z",
+    "captureSource": "https://pada.sanchaya.net/"
   },
   {
     "slug": "karnata-sanchaya",

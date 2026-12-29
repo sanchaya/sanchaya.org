@@ -9,3 +9,4 @@
 - M8: type checks and static tests/build locally; CI browser/Lighthouse and deployment review pending.
 - Public media attempt recovered 107 of 108 same-origin referenced image URLs; one unconfirmed. Images are fetched into deployment output, not stored in Git; review the media report before cutover.
 - Desktop/mobile browser smoke tests passed using a temporary Chromium binary; external browser capture requests failed, so source previews remain the showcase images until CI captures are reviewed.
+- PR #1 merged into the flagship branch. All three GitHub Actions jobs passed. Reviewed 14 fresh featured-portal captures and integrated desktop/mobile previews in a follow-up change. Subsequent Lighthouse reports will be retained in the downloadable quality artifact instead of temporary public storage.
