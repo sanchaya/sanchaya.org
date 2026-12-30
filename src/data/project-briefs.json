@@ -2,6 +2,11 @@
  "vachana-sanchaya": {
   "facts": [
    {
+    "label": "period",
+    "en": "Started in 2013",
+    "kn": "ಆರಂಭ ೨೦೧೩"
+   },
+   {
     "label": "works",
     "en": "More than 20,929 vachanas",
     "kn": "೨೦,೯೨೯ಕ್ಕೂ ಹೆಚ್ಚು ವಚನಗಳು"
@@ -38,6 +43,10 @@
    {
     "title": "Vachana Sanchaya",
     "url": "https://vachana.sanchaya.net/"
+   },
+   {
+    "title": "First commit, 16 July 2013",
+    "url": "https://github.com/sanchaya/vachanasanchaya/commit/c8a6dca99532ae57ea8349313d95de1b58216f46"
    }
   ]
  },
