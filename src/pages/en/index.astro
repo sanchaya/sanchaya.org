@@ -1,10 +1,11 @@
 ---
 import Base from '../../layouts/Base.astro';
-import {projects} from '../../data/registry';
-const featured=projects.filter(p=>p.featured).slice(0,6);
+import ProjectWall from '../../components/ProjectWall.astro';
+import WallViewer from '../../components/WallViewer.astro';
 ---
 <Base lang="en" title="Sanchaya — Open knowledge for Kannada" description="Open digital infrastructure for Kannada literature, language and cultural heritage.">
-<section class="hero"><div class="hero-inner"><h1>Kannada's heritage.<br/><span>Tomorrow's technology.</span></h1><p class="lead">Since 2010, Sanchaya has built digital tools and open resources for Kannada language, literature and culture.</p><div class="buttons"><a class="button" href="/en/projects/">Explore projects</a><a class="button secondary" href="/en/story/">Our story</a></div></div></section>
-<section class="wrap"><div class="section-head"><div><h2>Explore our work</h2><p>Literature, language tools, digital archives and type heritage.</p></div><a href="/en/projects/">All projects →</a></div><div class="project-grid">{featured.map(p=><a class="card" href={`/en/projects/${p.slug}/`}>{(p.desktopImage||p.image)&&<img class="card-image" src={p.desktopImage||p.image} alt="" loading="lazy"/>}<div class="card-body"><h3>{p.nameEn}</h3><small lang="kn">{p.nameKn}</small><p lang={p.summaryEn?'en':'kn'}>{p.summaryEn||p.summaryKn}</p></div></a>)}</div></section>
+<section class="hero wall-hero"><div class="hero-inner"><h1>Kannada's heritage.<br/><span>Tomorrow's technology.</span></h1><p class="lead">Since 2010, Sanchaya has built digital tools and open resources for Kannada language, literature and culture.</p><div class="buttons"><a class="button" href="#wall">Explore projects</a><a class="button secondary" href="/en/story/">Our story</a></div></div></section>
+<ProjectWall lang="en"/>
 <section class="wrap"><h2>Our collective impact</h2><p>Explore the documented work of Sanchaya and sister organisation Sanchi Foundation in the <a href="https://reports.sanchifoundation.org/">2022–2025 joint report</a>.</p><p><a href="/en/impact/">Impact and sources →</a></p><h2>Join us</h2><p>Contribute to open knowledge through software, transcription, research or partnerships.</p><a class="button" href="/en/contribute/">Contribute</a></section>
+<WallViewer lang="en" slot="overlay"/>
 </Base>

@@ -9,6 +9,12 @@ export function classify(value) {
   if (/(^|\.)sanchaya\.(org|net)$/.test(url.hostname)) return 'verified-sanchaya-domain';
   return 'review-required';
 }
+// May a page on https://sanchaya.org show this site in a frame? frame-ancestors, when sent, overrides X-Frame-Options.
+export function canEmbed(headers) {
+  const ancestors = (headers.get('content-security-policy') || '').split(/[;,]/).map(d => d.trim().toLowerCase()).filter(d => d.startsWith('frame-ancestors'));
+  if (ancestors.length) return ancestors.every(d => d.split(/\s+/).slice(1).some(s => ['*', 'https:', 'sanchaya.org', 'https://sanchaya.org'].includes(s)));
+  return !/\b(deny|sameorigin)\b/i.test(headers.get('x-frame-options') || '');
+}
 export function mergeCatalog(curated, discovered) {
   const merged = new Map();
   const review = [];

@@ -37,6 +37,8 @@ export interface Project {
   status?: string;
   liveStatus?: string;
   lastChecked?: string;
+  /** Whether the site's headers let sanchaya.org open it in a frame; set by scripts/check_live.mjs. */
+  embeddable?: boolean;
   imageSource?: string;
   imageKind?: string;
 }

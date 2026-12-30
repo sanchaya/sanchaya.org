@@ -17,6 +17,7 @@ jobs:
         run: npx --yes serve dist -l 4321 & npx --yes wait-on http://127.0.0.1:4321
       - name: Install browser
         run: npx playwright install --with-deps chromium
+      - run: node scripts/test_wall.mjs
       - name: Capture desktop and mobile baselines
         run: |
           mkdir -p output/playwright
