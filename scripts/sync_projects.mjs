@@ -106,6 +106,12 @@ await Promise.all(Array.from({ length: 8 }, worker));
 if (projects.length < 119) throw new Error(`Expected at least 119 source entries, found ${projects.length}`);
 const curated = JSON.parse(await readFile(join(ROOT, 'src/data/projects.json'), 'utf8'));
 const result = mergeCatalog(curated, projects);
+// Verified screenshots live only in the published catalogue, so a refresh must carry them over.
+const previous = new Map(JSON.parse(await readFile(OUT, 'utf8')).map(p => [p.slug, p]));
+for (const p of result.projects) if (!p.desktopImage) {
+  const { desktopImage, mobileImage, capturedAt, captureSource } = previous.get(p.slug) || {};
+  Object.assign(p, { desktopImage, mobileImage, capturedAt, captureSource });
+}
 const reviewDir = join(ROOT, 'output');
 await mkdir(reviewDir, {recursive: true});
 await writeFile(join(reviewDir, 'project-review.json'), JSON.stringify({source:SOURCE, sourceCount:projects.length, review:result.review, publishedCount:result.projects.length}, null, 2) + '\n');
