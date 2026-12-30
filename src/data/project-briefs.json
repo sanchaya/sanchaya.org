@@ -142,8 +142,13 @@
    },
    {
     "label": "scope",
-    "en": "Sanchaya Type Foundry revivals, including Karnata F Kittel and Karnata German Mission Press",
-    "kn": "ಕರ್ನಾಟ ಎಫ್ ಕಿಟೆಲ್, ಕರ್ನಾಟ ಜರ್ಮನ್ ಮಿಷನ್ ಪ್ರೆಸ್ ಸೇರಿದಂತೆ ಸಂಚಯ ಟೈಪ್ ಫೌಂಡ್ರಿಯ ಅಕ್ಷರರೂಪಗಳು"
+    "en": "Sanchaya’s own Karnata typefaces: F Kittel, German Mission Press, Wesleyan Mission Press, GTN and Bandipur",
+    "kn": "ಸಂಚಯದ ಕರ್ನಾಟ ಅಕ್ಷರರೂಪಗಳು: ಎಫ್ ಕಿಟೆಲ್, ಜರ್ಮನ್ ಮಿಷನ್ ಪ್ರೆಸ್, ವೆಸ್ಲಿಯನ್ ಮಿಷನ್ ಪ್ರೆಸ್, ಜಿಟಿಎನ್ ಮತ್ತು ಬಂಡೀಪುರ"
+   },
+   {
+    "label": "tools",
+    "en": "A font CDN, cdnfonts.sanchaya.net, serves 26 open families to websites",
+    "kn": "cdnfonts.sanchaya.net ಫಾಂಟ್ ಸಿಡಿಎನ್ ೨೬ ಮುಕ್ತ ಕುಟುಂಬಗಳನ್ನು ಜಾಲತಾಣಗಳಿಗೆ ಒದಗಿಸುತ್ತದೆ"
    }
   ],
   "uses": [
@@ -167,6 +172,10 @@
    {
     "title": "Fonts Sanchaya",
     "url": "https://fonts.sanchaya.net/"
+   },
+   {
+    "title": "Sanchaya Font CDN",
+    "url": "https://cdnfonts.sanchaya.net/"
    }
   ]
  },
@@ -2416,6 +2425,305 @@
     "who": "diaspora",
     "en": "Keep up with Karnataka from abroad.",
     "kn": "ಹೊರನಾಡಿನಿಂದಲೂ ಕರ್ನಾಟಕದ ಸುದ್ದಿ ತಿಳಿಯಿರಿ."
+   }
+  ]
+ },
+ "classical-kannada-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "196 records, 30 works to read on the site, 123+ poets",
+    "kn": "೧೯೬ ದಾಖಲೆಗಳು, ಅಲ್ಲೇ ಓದಬಹುದಾದ ೩೦ ಕೃತಿಗಳು, ೧೨೩+ ಕವಿಗಳು"
+   },
+   {
+    "label": "period",
+    "en": "5th century to 1800",
+    "kn": "೫ನೇ ಶತಮಾನದಿಂದ ೧೮೦೦ರವರೆಗೆ"
+   },
+   {
+    "label": "tools",
+    "en": "Search, timeline, map of 24 places, a line and a work for the day",
+    "kn": "ಹುಡುಕಾಟ, ಕಾಲರೇಖೆ, ೨೪ ಸ್ಥಳಗಳ ನಕ್ಷೆ, ಕಾವ್ಯದ ಸಾಲು ಮತ್ತು ಇಂದಿನ ಕೃತಿ"
+   },
+   {
+    "label": "licence",
+    "en": "CC BY-SA 4.0",
+    "kn": "CC BY-SA 4.0"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Follow the timeline to see which poet and work belongs to which age.",
+    "kn": "ಯಾವ ಕವಿ, ಯಾವ ಕೃತಿ ಯಾವ ಕಾಲದ್ದು ಎಂದು ಕಾಲರೇಖೆಯಲ್ಲಿ ತಿಳಿಯಿರಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Open a class with the day’s line: hear it, then look at its metre and word meanings.",
+    "kn": "ಕಾವ್ಯದ ಸಾಲನ್ನು ಕೇಳಿಸಿ, ಛಂದಸ್ಸು ಮತ್ತು ಪದಾರ್ಥ ತೋರಿಸಿ ಪಾಠ ಆರಂಭಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Check which works can be read, and which are known only by name.",
+    "kn": "ಯಾವ ಕೃತಿ ಓದಲು ಲಭ್ಯವಿದೆ, ಯಾವುದು ಹೆಸರಿನಿಂದ ಮಾತ್ರ ತಿಳಿದಿದೆ ಎಂದು ನೋಡಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Classical Kannada Sanchaya",
+    "url": "https://classicalkannada.org/"
+   }
+  ]
+ },
+ "ekikarana-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "27 booklets",
+    "kn": "೨೭ ಪುಸ್ತಿಕೆಗಳು"
+   },
+   {
+    "label": "people",
+    "en": "Alur Venkatarao, Patil Puttappa, Kayyar Kinhanna Rai, Jayadevitai Ligade and others",
+    "kn": "ಆಲೂರ ವೆಂಕಟರಾವ್, ಪಾಟೀಲ ಪುಟ್ಟಪ್ಪ, ಕಯ್ಯಾರ ಕಿಞ್ಞಣ್ಣ ರೈ, ಜಯದೇವಿತಾಯಿ ಲಿಗಾಡೆ ಮುಂತಾದವರು"
+   },
+   {
+    "label": "partner",
+    "en": "Alur Venkatarao National Memorial Trust; Servants of Knowledge",
+    "kn": "ಆಲೂರ ವೆಂಕಟರಾವ ರಾಷ್ಟ್ರೀಯ ಸ್ಮಾರಕ ಟ್ರಸ್ಟ್; ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Prepare a Rajyotsava talk or project on one of the activists.",
+    "kn": "ರಾಜ್ಯೋತ್ಸವದ ಭಾಷಣ ಅಥವಾ ಯೋಜನೆಗೆ ಒಬ್ಬ ಹೋರಾಟಗಾರರ ಕುರಿತು ಓದಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Give each group of students a different booklet, and build a picture of the movement together.",
+    "kn": "ವಿದ್ಯಾರ್ಥಿಗಳ ಪ್ರತಿ ಗುಂಪಿಗೆ ಒಂದೊಂದು ಪುಸ್ತಿಕೆ ಕೊಟ್ಟು, ಚಳವಳಿಯ ಚಿತ್ರಣವನ್ನು ಒಟ್ಟಾಗಿ ಕಟ್ಟಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Find names and background for an article on how Karnataka was unified.",
+    "kn": "ಕರ್ನಾಟಕ ಏಕೀಕರಣದ ಕುರಿತ ಲೇಖನಕ್ಕೆ ವ್ಯಕ್ತಿಗಳ ಪರಿಚಯ ಮತ್ತು ಹಿನ್ನೆಲೆ ಪಡೆಯಿರಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Ekikarana Sanchaya",
+    "url": "https://ekikarana.sanchaya.net/"
+   }
+  ]
+ },
+ "tulu-sahitya-academy-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "266 publications, including the magazine Madipu",
+    "kn": "‘ಮದಿಪು’ ಪತ್ರಿಕೆ ಸೇರಿದಂತೆ ೨೬೬ ಪ್ರಕಟಣೆಗಳು"
+   },
+   {
+    "label": "publisher",
+    "en": "Karnataka Tulu Sahitya Academy, Mangaluru, set up by the state government in 1994",
+    "kn": "ಕರ್ನಾಟಕ ತುಳು ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ, ಮಂಗಳೂರು; ರಾಜ್ಯ ಸರ್ಕಾರ ೧೯೯೪ರಲ್ಲಿ ಸ್ಥಾಪಿಸಿದ್ದು"
+   },
+   {
+    "label": "partner",
+    "en": "Servants of Knowledge",
+    "kn": "ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read Tulu stories, poems and life sketches published by the Academy.",
+    "kn": "ಅಕಾಡೆಮಿ ಪ್ರಕಟಿಸಿದ ತುಳು ಕಥೆ, ಕವಿತೆ ಮತ್ತು ವ್ಯಕ್ತಿಚಿತ್ರಗಳನ್ನು ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study Tulu language and folklore from books and back issues of Madipu.",
+    "kn": "ಪುಸ್ತಕಗಳು ಮತ್ತು ‘ಮದಿಪು’ ಸಂಚಿಕೆಗಳಿಂದ ತುಳು ಭಾಷೆ ಮತ್ತು ಜಾನಪದವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Find reading material for Tulu lessons.",
+    "kn": "ತುಳು ಪಾಠಗಳಿಗೆ ಓದುವ ಸಾಮಗ್ರಿ ಹುಡುಕಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Karnataka Tulu Sahitya Sanchaya",
+    "url": "https://tulusahityaacademy.sanchaya.net/"
+   }
+  ]
+ },
+ "kannada-oduga": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Printed Kannada, and Sanskrit, Tulu and Konkani in Kannada script; handwriting, palm leaves and inscriptions are experimental",
+    "kn": "ಮುದ್ರಿತ ಕನ್ನಡ; ಕನ್ನಡ ಲಿಪಿಯ ಸಂಸ್ಕೃತ, ತುಳು, ಕೊಂಕಣಿ. ಕೈಬರಹ, ತಾಳೆಗರಿ, ಶಾಸನ ಪ್ರಯೋಗದ ಹಂತದಲ್ಲಿವೆ"
+   },
+   {
+    "label": "state",
+    "en": "1.93% of characters read wrong on 16 test pages, against 4.75% for Tesseract 5 (the project’s own test, 28 December 2026)",
+    "kn": "೧೬ ಪರೀಕ್ಷಾ ಪುಟಗಳಲ್ಲಿ ೧.೯೩% ಅಕ್ಷರ ತಪ್ಪು, ಟೆಸರಾಕ್ಟ್ ೫ರಲ್ಲಿ ೪.೭೫% (ಯೋಜನೆಯದೇ ಪರೀಕ್ಷೆ, ೨೮ ಡಿಸೆಂಬರ್ ೨೦೨೬)"
+   },
+   {
+    "label": "privacy",
+    "en": "Pages stay on your device; no account needed",
+    "kn": "ಪುಟಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತವೆ; ಖಾತೆ ಬೇಡ"
+   },
+   {
+    "label": "licence",
+    "en": "GNU AGPL v3, code and model",
+    "kn": "ಕೋಡ್ ಮತ್ತು ಮಾದರಿ GNU AGPL v3"
+   }
+  ],
+  "uses": [
+   {
+    "who": "library",
+    "en": "Make scanned Kannada books searchable without sending them to a paid service.",
+    "kn": "ಹಣ ಕೊಡುವ ಸೇವೆಗೆ ಕಳುಹಿಸದೆ, ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ಹುಡುಕುವಂತೆ ಮಾಡಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Copy a passage from an old printed page instead of typing it out.",
+    "kn": "ಹಳೆಯ ಮುದ್ರಿತ ಪುಟದ ಭಾಗವನ್ನು ಟೈಪ್ ಮಾಡದೆ ನಕಲಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Reuse or retrain the model; its browser version is only 2.3 MB.",
+    "kn": "ಮಾದರಿಯನ್ನು ಬಳಸಿ ಅಥವಾ ಮರುತರಬೇತಿ ನೀಡಿ; ಬ್ರೌಸರ್ ಆವೃತ್ತಿ ಕೇವಲ ೨.೩ ಎಂಬಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kannada Oduga",
+    "url": "https://sanchaya.github.io/kannada-line-ocr/"
+   }
+  ]
+ },
+ "moju-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "Five games: find the word, word kinds, word scramble, ottakshara puzzle, word chain",
+    "kn": "ಐದು ಆಟಗಳು: ಪದ ಪತ್ತೆ, ಪದದ ಬಗೆ, ಪದ ಜೋಡಣೆ, ಒತ್ತಕ್ಷರ ಆಟ, ಪದ ಸರಪಳಿ"
+   },
+   {
+    "label": "privacy",
+    "en": "Asks for no name or email",
+    "kn": "ಹೆಸರು, ಇಮೇಲ್ ಕೇಳುವುದಿಲ್ಲ"
+   },
+   {
+    "label": "licence",
+    "en": "Words collected are released under CC BY-SA 4.0",
+    "kn": "ಸಂಗ್ರಹವಾದ ಪದಗಳು CC BY-SA 4.0 ಪರವಾನಗಿಯಲ್ಲಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Practise spelling, ottaksharas and vocabulary in short rounds.",
+    "kn": "ಕಾಗುಣಿತ, ಒತ್ತಕ್ಷರ ಮತ್ತು ಪದಸಂಪತ್ತನ್ನು ಚಿಕ್ಕ ಆಟಗಳಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Play a round of word chain or word scramble with the whole class.",
+    "kn": "ಇಡೀ ತರಗತಿಯೊಂದಿಗೆ ಪದ ಸರಪಳಿ ಅಥವಾ ಪದ ಜೋಡಣೆ ಆಡಿ."
+   },
+   {
+    "who": "volunteer",
+    "en": "Help Kannada computing by saying which words are real and which were misread.",
+    "kn": "ಯಾವುದು ನಿಜವಾದ ಪದ, ಯಾವುದು ತಪ್ಪಾಗಿ ಓದಿದ್ದು ಎಂದು ಹೇಳಿ ಕನ್ನಡ ತಂತ್ರಜ್ಞಾನಕ್ಕೆ ನೆರವಾಗಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Moju Sanchaya",
+    "url": "https://sanchaya.github.io/moju-sanchaya/"
+   }
+  ]
+ },
+ "kannada-keyboard": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "Type in English letters, get Kannada; word suggestions as you type",
+    "kn": "ಇಂಗ್ಲಿಷ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದರೆ ಕನ್ನಡ; ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಂತೆ ಪದ ಸಲಹೆ"
+   },
+   {
+    "label": "formats",
+    "en": "Unicode text",
+    "kn": "ಯೂನಿಕೋಡ್ ಪಠ್ಯ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Write a Kannada message on a computer that has no Kannada keyboard.",
+    "kn": "ಕನ್ನಡ ಕೀಲಿಮಣೆ ಇಲ್ಲದ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲೂ ಕನ್ನಡ ಸಂದೇಶ ಬರೆಯಿರಿ."
+   },
+   {
+    "who": "diaspora",
+    "en": "Type Kannada by sound if you know the language but not the key layout.",
+    "kn": "ಕೀಲಿಗಳ ವಿನ್ಯಾಸ ತಿಳಿಯದಿದ್ದರೂ ಉಚ್ಚಾರದಂತೆ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kannada Keyboard",
+    "url": "https://sanchaya.github.io/karnata-keyboard/"
+   }
+  ]
+ },
+ "font-quality-inspector": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "88 Kannada Unicode characters and 21 shaping features",
+    "kn": "ಕನ್ನಡದ ೮೮ ಯೂನಿಕೋಡ್ ಅಕ್ಷರಗಳು ಮತ್ತು ೨೧ ಜೋಡಣೆ ಸೌಲಭ್ಯಗಳು"
+   },
+   {
+    "label": "tools",
+    "en": "Score out of 100, side-by-side comparison, a view of all Sanchaya fonts, command line version",
+    "kn": "೧೦೦ಕ್ಕೆ ಅಂಕ, ಅಕ್ಕಪಕ್ಕದ ಹೋಲಿಕೆ, ಸಂಚಯದ ಎಲ್ಲ ಫಾಂಟ್‌ಗಳ ನೋಟ, ಕಮಾಂಡ್ ಲೈನ್ ಆವೃತ್ತಿ"
+   },
+   {
+    "label": "formats",
+    "en": "TTF and OTF",
+    "kn": "TTF ಮತ್ತು OTF"
+   },
+   {
+    "label": "licence",
+    "en": "MIT",
+    "kn": "MIT"
+   }
+  ],
+  "uses": [
+   {
+    "who": "designer",
+    "en": "Drop in a font you are drawing, and see which characters and joining rules are missing.",
+    "kn": "ನೀವು ರೂಪಿಸುತ್ತಿರುವ ಫಾಂಟ್ ಹಾಕಿ, ಯಾವ ಅಕ್ಷರ ಮತ್ತು ಜೋಡಣೆ ನಿಯಮ ಬಿಟ್ಟುಹೋಗಿದೆ ಎಂದು ನೋಡಿ."
+   },
+   {
+    "who": "publisher",
+    "en": "Check a font’s characters and joining rules before setting a book in it.",
+    "kn": "ಪುಸ್ತಕಕ್ಕೆ ಬಳಸುವ ಮುನ್ನ ಫಾಂಟ್‌ನ ಅಕ್ಷರಗಳು ಮತ್ತು ಜೋಡಣೆ ನಿಯಮಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Run the command line version on a folder of fonts and compare releases.",
+    "kn": "ಕಮಾಂಡ್ ಲೈನ್ ಆವೃತ್ತಿಯಿಂದ ಫಾಂಟ್‌ಗಳ ಫೋಲ್ಡರ್ ಪರೀಕ್ಷಿಸಿ, ಆವೃತ್ತಿಗಳನ್ನು ಹೋಲಿಸಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Font Quality Inspector",
+    "url": "https://sanchaya.github.io/font-quality-inspector/"
    }
   ]
  }

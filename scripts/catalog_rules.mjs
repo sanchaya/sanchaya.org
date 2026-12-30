@@ -3,10 +3,12 @@ export const key = (value) => {
   if (url.protocol !== 'https:' && url.protocol !== 'http:') throw new Error('Non-web URL');
   return url.hostname.toLowerCase() + url.pathname.replace(/\/+$/, '');
 };
+// Sanchaya projects whose address is not on sanchaya.org or sanchaya.net, each opened and confirmed as finished and Sanchaya's own.
+const reviewed = ['classicalkannada.org', 'sanchaya.github.io/kannada-line-ocr', 'sanchaya.github.io/moju-sanchaya', 'sanchaya.github.io/karnata-keyboard', 'sanchaya.github.io/font-quality-inspector'];
 export function classify(value) {
   const url = new URL(value);
   if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password || url.port) return 'review-required';
-  if (/(^|\.)sanchaya\.(org|net)$/.test(url.hostname)) return 'verified-sanchaya-domain';
+  if (/(^|\.)sanchaya\.(org|net)$/.test(url.hostname) || reviewed.includes(key(value))) return 'verified-sanchaya-domain';
   return 'review-required';
 }
 // May a page on https://sanchaya.org show this site in a frame? frame-ancestors, when sent, overrides X-Frame-Options.
