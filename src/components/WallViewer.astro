@@ -41,7 +41,8 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
 
   const setDock = (open: boolean) => {
     $('dock').classList.toggle('open', open); panel.inert = !open; tab.setAttribute('aria-expanded', String(open));
-    if (open) search.focus(); else if (panel.contains(document.activeElement)) tab.focus();
+    if (open) (matchMedia('(hover:hover)').matches ? search : $('dock-close')).focus();  // on touch, focusing the search raises the keyboard over the list
+    else if (panel.contains(document.activeElement)) tab.focus();
   };
 
   function show(tile: HTMLAnchorElement) {
