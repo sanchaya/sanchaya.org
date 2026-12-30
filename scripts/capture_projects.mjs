@@ -20,9 +20,11 @@ await Promise.all(Array.from({ length: 4 }, async () => {
       if (!response?.ok()) throw Error('HTTP ' + response?.status());
       if (classify(page.url()) !== 'verified-sanchaya-domain') throw Error('Redirected to ' + page.url());
       await page.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});  // some portals stream forever
-      await page.waitForTimeout(1500);
+      // Collections draw their covers late; without this they come out as black boxes.
+      await page.waitForFunction(() => [...document.images].every(i => i.complete || i.getBoundingClientRect().top > innerHeight), null, { timeout: 20000 }).catch(() => {});
+      await page.waitForTimeout(5000);
       const text = (await page.evaluate(() => document.body.innerText)).replace(/\s+/g, ' ').trim();
-      if (text.length < 60 || /^(404|not found|just a moment|welcome to nginx)/i.test(text)) throw Error('No real content: ' + text.slice(0, 80));
+      if (text.length < 60 || /^(404|not found|just a moment|welcome to nginx|fatal error|warning:)/i.test(text)) throw Error('No real content: ' + text.slice(0, 80));
       await sharp(await page.screenshot()).webp({ quality: 80 }).toFile(`${out}/${p.slug}-${device}.webp`);
       Object.assign(entry, { url: page.url(), title: await page.title(), text: text.slice(0, 160), checkedAt: new Date().toISOString() });
     } catch (e) { entry.error = e.message.split('\n')[0]; }

@@ -165,7 +165,11 @@
     "aliases": [],
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "desktopImage": "/project-captures/patrike-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/patrike-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:05.393Z",
+    "captureSource": "https://patrike.sanchaya.net/"
   },
   {
     "slug": "archives-sanchaya",
@@ -238,7 +242,11 @@
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
-    "detailEn": "Listen to Kannada and Karnataka radio stations in your browser."
+    "detailEn": "Listen to Kannada and Karnataka radio stations in your browser.",
+    "desktopImage": "/project-captures/radio-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/radio-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:03.607Z",
+    "captureSource": "https://radio.sanchaya.net/"
   },
   {
     "slug": "tv-sanchaya",
@@ -264,7 +272,11 @@
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
-    "detailEn": "Watch free Kannada TV channels live, then channels from India and the world."
+    "detailEn": "Watch free Kannada TV channels live, then channels from India and the world.",
+    "desktopImage": "/project-captures/tv-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/tv-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:07.259Z",
+    "captureSource": "https://tv.sanchaya.net/"
   },
   {
     "slug": "panchama-sanchaya",
@@ -292,7 +304,11 @@
     "embeddable": true,
     "detailEn": "Digital issues of Panchama, a Kannada journal of the Karnataka Sahitya Academy, gathered so they are easy to find and read online. It is the journal of the Karnataka Sahitya Academy, digitised with the Academy. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
     "sizeEn": "104 issues",
-    "sizeKn": "೧೦೪ ಸಂಚಿಕೆಗಳು"
+    "sizeKn": "೧೦೪ ಸಂಚಿಕೆಗಳು",
+    "desktopImage": "/project-captures/panchama-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/panchama-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:22.470Z",
+    "captureSource": "https://panchama.sanchaya.net/"
   },
   {
     "slug": "pada-sanchaya",
@@ -348,7 +364,11 @@
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
-    "detailEn": "A Kannada-first, bilingual atlas of Karnataka's history: maps, timelines, kingdoms, people, inscriptions, literature, heritage and districts, with games for learning."
+    "detailEn": "A Kannada-first, bilingual atlas of Karnataka's history: maps, timelines, kingdoms, people, inscriptions, literature, heritage and districts, with games for learning.",
+    "desktopImage": "/project-captures/karnata-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/karnata-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:14.770Z",
+    "captureSource": "https://karnata.sanchaya.net/"
   },
   {
     "slug": "kagga-sanchaya-net",
@@ -371,7 +391,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Verses of the Mankutimmana Kagga, one for each day",
-    "detailEn": "D. V. Gundappa's Mankutimmana Kagga with a verse for each day, the poems in sections, keyword research and a glossary."
+    "detailEn": "D. V. Gundappa's Mankutimmana Kagga with a verse for each day, the poems in sections, keyword research and a glossary.",
+    "desktopImage": "/project-captures/kagga-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kagga-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:18.463Z",
+    "captureSource": "https://kagga.sanchaya.net/"
   },
   {
     "slug": "kittel-sanchaya-net",
@@ -394,7 +418,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "The life and works of Ferdinand Kittel",
-    "detailEn": "The life and work of Ferdinand Kittel (1832–1903), the missionary who worked in Mangaluru, Madikeri and Dharwad and made the 1894 Kannada–English dictionary of about 70,000 entries. It also lists his publications."
+    "detailEn": "The life and work of Ferdinand Kittel (1832–1903), the missionary who worked in Mangaluru, Madikeri and Dharwad and made the 1894 Kannada–English dictionary of about 70,000 entries. It also lists his publications.",
+    "desktopImage": "/project-captures/kittel-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kittel-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:24.258Z",
+    "captureSource": "https://kittel.sanchaya.net/"
   },
   {
     "slug": "converter-sanchaya-net",
@@ -417,7 +445,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Turns text in Nudi, ShreeLipi and other old fonts into Unicode",
-    "detailEn": "Converts text in Nudi, Baraha, ShreeLipi, Prakashak, Akruti and other legacy fonts to Unicode and back. It runs in your browser."
+    "detailEn": "Converts text in Nudi, Baraha, ShreeLipi, Prakashak, Akruti and other legacy fonts to Unicode and back. It runs in your browser.",
+    "desktopImage": "/project-captures/converter-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/converter-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:26.664Z",
+    "captureSource": "https://converter.sanchaya.net/"
   },
   {
     "slug": "dani-sanchaya-net",
@@ -440,7 +472,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Speak Kannada and get Unicode text, in the browser",
-    "detailEn": "Speak Kannada and get Unicode text. Made by Sanchaya and Sanchi Foundation, free and open source."
+    "detailEn": "Speak Kannada and get Unicode text. Made by Sanchaya and Sanchi Foundation, free and open source.",
+    "desktopImage": "/project-captures/dani-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/dani-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:26.643Z",
+    "captureSource": "https://dani.sanchaya.net/"
   },
   {
     "slug": "chandassu-sanchaya-net",
@@ -463,7 +499,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Finds the metre of a Kannada verse",
-    "detailEn": "Marks a Kannada verse in laghu and guru and names its metre, with word meanings and examples from the Sanchaya corpus."
+    "detailEn": "Marks a Kannada verse in laghu and guru and names its metre, with word meanings and examples from the Sanchaya corpus.",
+    "desktopImage": "/project-captures/chandassu-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/chandassu-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:32.302Z",
+    "captureSource": "https://chandassu.sanchaya.net/"
   },
   {
     "slug": "vyakarana-sanchaya-net",
@@ -486,7 +526,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Grammar lessons with examples and exercises",
-    "detailEn": "Eighteen Kannada grammar lessons, each with examples and exercises."
+    "detailEn": "Eighteen Kannada grammar lessons, each with examples and exercises.",
+    "desktopImage": "/project-captures/vyakarana-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/vyakarana-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:29.695Z",
+    "captureSource": "https://vyakarana.sanchaya.net/"
   },
   {
     "slug": "kaibaraha-sanchaya-net",
@@ -509,7 +553,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Write by hand and get Unicode text",
-    "detailEn": "Write Kannada by hand and get Unicode text. The picture of your writing stays in your browser."
+    "detailEn": "Write Kannada by hand and get Unicode text. The picture of your writing stays in your browser.",
+    "desktopImage": "/project-captures/kaibaraha-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kaibaraha-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:32.751Z",
+    "captureSource": "https://kaibaraha.sanchaya.net/"
   },
   {
     "slug": "transcribe-sanchaya-net",
@@ -532,7 +580,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Volunteers transcribe old handwritten documents together",
-    "detailEn": "Volunteers read old handwritten documents and type them out together. It is built on FromThePage."
+    "detailEn": "Volunteers read old handwritten documents and type them out together. It is built on FromThePage.",
+    "desktopImage": "/project-captures/transcribe-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/transcribe-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:35.852Z",
+    "captureSource": "https://transcribe.sanchaya.net/"
   },
   {
     "slug": "typekannada-sanchaya-net",
@@ -555,7 +607,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Free Kannada typing lessons",
-    "detailEn": "A free typing tutor for four Kannada keyboard layouts."
+    "detailEn": "A free typing tutor for four Kannada keyboard layouts.",
+    "desktopImage": "/project-captures/typekannada-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/typekannada-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:35.782Z",
+    "captureSource": "https://typekannada.sanchaya.net/"
   },
   {
     "slug": "typetest-sanchaya-net",
@@ -578,7 +634,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Try Kannada fonts side by side with your own text",
-    "detailEn": "Upload a TTF, OTF or WOFF font and try it on Kannada text across 25 test tabs."
+    "detailEn": "Upload a TTF, OTF or WOFF font and try it on Kannada text across 25 test tabs.",
+    "desktopImage": "/project-captures/typetest-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/typetest-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:39.267Z",
+    "captureSource": "https://typetest.sanchaya.net/#font=Ganga"
   },
   {
     "slug": "ocr-sanchaya-net",
@@ -601,7 +661,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Text from images, with an editor to proofread it; Kannada, other Indian languages and English",
-    "detailEn": "Turns pictures of pages into text in Kannada, other Indian languages and English, with an editor to proofread the result."
+    "detailEn": "Turns pictures of pages into text in Kannada, other Indian languages and English, with an editor to proofread the result.",
+    "desktopImage": "/project-captures/ocr-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/ocr-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:39.432Z",
+    "captureSource": "https://ocr.sanchaya.net/"
   },
   {
     "slug": "trainocr-sanchaya-net",
@@ -624,7 +688,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Trains a Tesseract OCR model to read old printed Kannada",
-    "detailEn": "Trains a Tesseract OCR model, kan_hist, to read historical printed Kannada. Released under the Apache 2.0 licence."
+    "detailEn": "Trains a Tesseract OCR model, kan_hist, to read historical printed Kannada. Released under the Apache 2.0 licence.",
+    "desktopImage": "/project-captures/trainocr-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/trainocr-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:43.683Z",
+    "captureSource": "https://trainocr.sanchaya.net/"
   },
   {
     "slug": "shaili-sanchaya-net",
@@ -647,7 +715,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Historical Kannada print letter styles from old books, and revival fonts made from them",
-    "detailEn": "Pulls letter specimens out of historical printed Kannada books, to study old type and make revival fonts. Released under the AGPL licence."
+    "detailEn": "Pulls letter specimens out of historical printed Kannada books, to study old type and make revival fonts. Released under the AGPL licence.",
+    "desktopImage": "/project-captures/shaili-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/shaili-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:44.425Z",
+    "captureSource": "https://shaili.sanchaya.net/"
   },
   {
     "slug": "grantha-sanchaya-net",
@@ -693,7 +765,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "ISBN search for Kannada books",
-    "detailEn": "Search for Kannada books by their ISBN."
+    "detailEn": "Search for Kannada books by their ISBN.",
+    "desktopImage": "/project-captures/isbn-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/isbn-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:49.816Z",
+    "captureSource": "https://isbn.sanchaya.net/"
   },
   {
     "slug": "prashasti-sanchaya-net",
@@ -716,7 +792,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Karnataka state award recipients, searchable",
-    "detailEn": "More than 2,675 recipients of 23 Karnataka state awards, in Kannada and English, cross-checked and with sources cited."
+    "detailEn": "More than 2,675 recipients of 23 Karnataka state awards, in Kannada and English, cross-checked and with sources cited.",
+    "desktopImage": "/project-captures/prashasti-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/prashasti-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:49.835Z",
+    "captureSource": "https://prashasti.sanchaya.net/"
   },
   {
     "slug": "samooha-sanchaya-net",
@@ -739,7 +819,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "A crowdsourcing platform for Kannada language technology",
-    "detailEn": "A crowdsourcing platform for Kannada language technology. It gathers the Kannada names of books, authors and publishers from the Osmania University and Digital Library of India collections, and links to Pustaka Sanchaya."
+    "detailEn": "A crowdsourcing platform for Kannada language technology. It gathers the Kannada names of books, authors and publishers from the Osmania University and Digital Library of India collections, and links to Pustaka Sanchaya.",
+    "desktopImage": "/project-captures/samooha-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/samooha-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:54.413Z",
+    "captureSource": "https://samooha.sanchaya.net/"
   },
   {
     "slug": "gandhi-sanchaya-net",
@@ -787,7 +871,11 @@
     "summaryEn": "129 books",
     "detailEn": "129 Yakshagana prasangas, the texts of Yakshagana plays, to read online.",
     "sizeEn": "129 books",
-    "sizeKn": "೧೨೯ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೨೯ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/yakshagana-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/yakshagana-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:06.950Z",
+    "captureSource": "https://yakshagana.sanchaya.net/"
   },
   {
     "slug": "janna-sanchaya-net",
@@ -810,7 +898,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Janna's poetry, with research on it",
-    "detailEn": "The poetry of Janna, with research by keyword and a glossary. The site is marked as an early version."
+    "detailEn": "The poetry of Janna, with research by keyword and a glossary. The site is marked as an early version.",
+    "desktopImage": "/project-captures/janna-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/janna-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:29:59.137Z",
+    "captureSource": "https://janna.sanchaya.net/"
   },
   {
     "slug": "ranna-sanchaya-net",
@@ -856,7 +948,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Verses of the Kavirajamarga, with keywords",
-    "detailEn": "Passages of Srivijaya's Kavirajamarga, with a portion for each day, sections by part, research by keyword and a glossary."
+    "detailEn": "Passages of Srivijaya's Kavirajamarga, with a portion for each day, sections by part, research by keyword and a glossary.",
+    "desktopImage": "/project-captures/kaviraja-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kaviraja-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:08.269Z",
+    "captureSource": "https://kaviraja.sanchaya.net/"
   },
   {
     "slug": "sarvajna-sanchaya-net",
@@ -879,7 +975,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Sarvajna's verses, with research on them",
-    "detailEn": "Sarvajna's vachanas, with one for each day."
+    "detailEn": "Sarvajna's vachanas, with one for each day.",
+    "desktopImage": "/project-captures/sarvajna-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/sarvajna-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:11.748Z",
+    "captureSource": "https://sarvajna.sanchaya.net/"
   },
   {
     "slug": "vaddaradhane-sanchaya-net",
@@ -902,7 +1002,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Stories of Vaddaradhane, the earliest Kannada prose work",
-    "detailEn": "The stories of Vaddaradhane, the earliest Kannada prose work, about great figures of the Jain tradition, starting with the story of Sukumaraswamy."
+    "detailEn": "The stories of Vaddaradhane, the earliest Kannada prose work, about great figures of the Jain tradition, starting with the story of Sukumaraswamy.",
+    "desktopImage": "/project-captures/vaddaradhane-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/vaddaradhane-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:12.451Z",
+    "captureSource": "https://vaddaradhane.sanchaya.net/"
   },
   {
     "slug": "apmalathi-sanchaya-net",
@@ -1200,7 +1304,11 @@
     "summaryEn": "13 books",
     "detailEn": "Shivaramu Kadanakuppe's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
     "sizeEn": "13 books",
-    "sizeKn": "೧೩ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೩ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/kadanakuppe-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kadanakuppe-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:16.378Z",
+    "captureSource": "https://kadanakuppe.sanchaya.net/"
   },
   {
     "slug": "kaikini-sanchaya-net",
@@ -1250,7 +1358,11 @@
     "summaryEn": "56 books",
     "detailEn": "Krishnananda Kamat and Jyotsna Kamat's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
     "sizeEn": "56 books",
-    "sizeKn": "೫೬ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೫೬ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/kamat-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kamat-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:30.196Z",
+    "captureSource": "https://kamat.sanchaya.net/"
   },
   {
     "slug": "kanavi-sanchaya-net",
@@ -1400,7 +1512,11 @@
     "summaryEn": "17 books",
     "detailEn": "M. Venkataswamy's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
     "sizeEn": "17 books",
-    "sizeKn": "೧೭ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೭ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/mvenkataswamy-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/mvenkataswamy-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:22.487Z",
+    "captureSource": "https://mvenkataswamy.sanchaya.net/"
   },
   {
     "slug": "niranjana-sanchaya-net",
@@ -1773,7 +1889,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Jayashree Sukale's Kannada books",
-    "detailEn": "Jayashree Sukale's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The page says the books were digitised to make her complete works available to Kannada readers, with thanks to her for making it possible. Many are on the Sharanas, such as Amugideva, Goggavve, Soddala Bacharasa and Guddapura Danamma, and they were digitised under the Servants of Knowledge (SOK) project."
+    "detailEn": "Jayashree Sukale's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The page says the books were digitised to make her complete works available to Kannada readers, with thanks to her for making it possible. Many are on the Sharanas, such as Amugideva, Goggavve, Soddala Bacharasa and Guddapura Danamma, and they were digitised under the Servants of Knowledge (SOK) project.",
+    "desktopImage": "/project-captures/jayashrisukale-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/jayashrisukale-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:39.261Z",
+    "captureSource": "https://jayashrisukale.sanchaya.net/"
   },
   {
     "slug": "achala-sanchaya-net",
@@ -2098,7 +2218,11 @@
     "summaryEn": "Science magazine",
     "detailEn": "Digital issues of Kanaka, a Kannada science magazine, gathered so they are easy to find and read online. Kannada Janamana of Mysuru published it in 2014.",
     "sizeEn": "25 issues",
-    "sizeKn": "೨೫ ಸಂಚಿಕೆಗಳು"
+    "sizeKn": "೨೫ ಸಂಚಿಕೆಗಳು",
+    "desktopImage": "/project-captures/kanaka-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kanaka-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:35.981Z",
+    "captureSource": "https://kanaka.sanchaya.net/"
   },
   {
     "slug": "karmaveera-sanchaya-net",
@@ -2323,7 +2447,11 @@
     "summaryEn": "Monthly",
     "detailEn": "Digital issues of Namma Manasa, a Kannada monthly, gathered so they are easy to find and read online. It started in 1986 as part of the women's organisation Manasa, and was digitised at Gandhi Bhavan, Bengaluru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
     "sizeEn": "267 issues",
-    "sizeKn": "೨೬೭ ಸಂಚಿಕೆಗಳು"
+    "sizeKn": "೨೬೭ ಸಂಚಿಕೆಗಳು",
+    "desktopImage": "/project-captures/nammamanasa-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/nammamanasa-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:47.466Z",
+    "captureSource": "https://nammamanasa.sanchaya.net/"
   },
   {
     "slug": "samvaada-sanchaya-net",
@@ -2473,7 +2601,11 @@
     "summaryEn": "36 books",
     "detailEn": "Digital volumes of the Itihasa Darshana series, published by the Karnataka Itihasa Academy. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
     "sizeEn": "36 books",
-    "sizeKn": "೩೬ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೩೬ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/ithihasadarshana-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/ithihasadarshana-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:30:53.167Z",
+    "captureSource": "https://ithihasadarshana.sanchaya.net/"
   },
   {
     "slug": "kuh-sanchaya-net",
@@ -2498,7 +2630,11 @@
     "summaryEn": "189 books",
     "detailEn": "Digitised books of Kannada University, Hampi.",
     "sizeEn": "189 books",
-    "sizeKn": "೧೮೯ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೮೯ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/kuh-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/kuh-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:04.494Z",
+    "captureSource": "https://kuh.sanchaya.net/"
   },
   {
     "slug": "lalitakale-sanchaya-net",
@@ -2523,7 +2659,11 @@
     "summaryEn": "155 books",
     "detailEn": "Publications of the Karnataka Lalitakala Academy, which was set up in Bengaluru in 1961. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
     "sizeEn": "155 books",
-    "sizeKn": "೧೫೫ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೫೫ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/lalitakale-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/lalitakale-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:10.210Z",
+    "captureSource": "https://lalitakale.sanchaya.net/"
   },
   {
     "slug": "shilpakale-sanchaya-net",
@@ -2573,7 +2713,11 @@
     "summaryEn": "249 books",
     "detailEn": "Books of the Karnataka Arebhashe Culture and Literature Academy, digitised by Sanchi Foundation under the Academy's digitisation project.",
     "sizeEn": "249 books",
-    "sizeKn": "೨೪೯ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೨೪೯ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/arebashe-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/arebashe-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:21.566Z",
+    "captureSource": "https://arebashe.sanchaya.net/"
   },
   {
     "slug": "ondanemaale-sanchaya-net",
@@ -2598,7 +2742,11 @@
     "summaryEn": "222 books",
     "detailEn": "Books of the Ondane Maale series. The page tells of the late Kudpi Vasudeva Shenoy, a Mangaluru journalist, playwright and humorist.",
     "sizeEn": "222 books",
-    "sizeKn": "೨೨೨ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೨೨೨ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/ondanemaale-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/ondanemaale-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:27.319Z",
+    "captureSource": "https://ondanemaale.sanchaya.net/"
   },
   {
     "slug": "kannadasahityaranga-sanchaya-net",
@@ -2673,7 +2821,11 @@
     "summaryEn": "24 books",
     "detailEn": "Valuable Kannada books from the library of Shri Shankar Arts and Commerce College, Navalgund.",
     "sizeEn": "24 books",
-    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/ssacc-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/ssacc-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:34.413Z",
+    "captureSource": "https://ssacc.sanchaya.net/"
   },
   {
     "slug": "cftri-sanchaya-net",
@@ -2723,7 +2875,11 @@
     "summaryEn": "24 books",
     "detailEn": "Community health resources, digitised together with the Society for Community Health Awareness, Research and Action (SOCHARA). The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
     "sizeEn": "24 books",
-    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/sochara-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/sochara-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:31:47.214Z",
+    "captureSource": "https://sochara.sanchaya.net/"
   },
   {
     "slug": "konkani-sanchaya-net",
@@ -2748,7 +2904,11 @@
     "summaryEn": "1,614 books",
     "detailEn": "Digital Konkani books gathered in one place, so they are easy to find and read. Many were scanned by Servants of Knowledge (SOK) with support from the World Konkani Centre in Mangaluru, and some by the Centre itself. The books are in Devanagari, Kannada and Roman scripts and include poetry, drama, biographies, a grammar and a dictionary. The page invites anyone who has books, or can help with the technical work, to join in.",
     "sizeEn": "1,614 books",
-    "sizeKn": "೧೬೧೪ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೬೧೪ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/konkani-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/konkani-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:01.485Z",
+    "captureSource": "https://konkani.sanchaya.net/"
   },
   {
     "slug": "tulu-sanchaya-net",
@@ -2773,7 +2933,11 @@
     "summaryEn": "119 books",
     "detailEn": "Digital Tulu books gathered in one place, so they are easy to find and read. They include the Koti Chennaya story, Tulu tellings of the Bharata such as Kelinja Bharata, Mandara Ramayana, the Tulu Devi Mahatme, an introduction to the Tulu script, Basel Mission writings and many short lives of Tulu writers and public figures.",
     "sizeEn": "119 books",
-    "sizeKn": "೧೧೯ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೧೯ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/tulu-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/tulu-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:04.242Z",
+    "captureSource": "https://tulu.sanchaya.net/"
   },
   {
     "slug": "odia-sanchaya-net",
@@ -2798,7 +2962,11 @@
     "summaryEn": "1,242 books",
     "detailEn": "Odia books from Internet Archive, gathered in one place.",
     "sizeEn": "1,242 books",
-    "sizeKn": "೧೨೪೨ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೧೨೪೨ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/odia-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/odia-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:18.561Z",
+    "captureSource": "https://odia.sanchaya.net/"
   },
   {
     "slug": "sindhi-sanchaya-net",
@@ -2823,7 +2991,11 @@
     "summaryEn": "2,445 books",
     "detailEn": "Digitised Sindhi books, gathered for research and education.",
     "sizeEn": "2,445 books",
-    "sizeKn": "೨೪೪೫ ಪುಸ್ತಕಗಳು"
+    "sizeKn": "೨೪೪೫ ಪುಸ್ತಕಗಳು",
+    "desktopImage": "/project-captures/sindhi-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/sindhi-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:21.322Z",
+    "captureSource": "https://sindhi.sanchaya.net/"
   },
   {
     "slug": "podcast-sanchaya-net",
@@ -2846,7 +3018,11 @@
     "lastChecked": "2026-12-28T17:37:34.231Z",
     "embeddable": true,
     "summaryEn": "Listen to Kannada podcasts",
-    "detailEn": "Kannada podcasts first, then India's favourites."
+    "detailEn": "Kannada podcasts first, then India's favourites.",
+    "desktopImage": "/project-captures/podcast-sanchaya-net-desktop.webp",
+    "mobileImage": "/project-captures/podcast-sanchaya-net-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:23.685Z",
+    "captureSource": "https://podcast.sanchaya.net/"
   },
   {
     "slug": "cinema-sanchaya-net",
@@ -2933,7 +3109,11 @@
     "liveStatus": "reachable",
     "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
-    "aliases": []
+    "aliases": [],
+    "desktopImage": "/project-captures/ekikarana-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/ekikarana-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:30.726Z",
+    "captureSource": "https://ekikarana.sanchaya.net/"
   },
   {
     "slug": "tulu-sahitya-academy-sanchaya",
@@ -2952,7 +3132,11 @@
     "liveStatus": "reachable",
     "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
-    "aliases": []
+    "aliases": [],
+    "desktopImage": "/project-captures/tulu-sahitya-academy-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/tulu-sahitya-academy-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-30T17:32:36.564Z",
+    "captureSource": "https://tulusahityaacademy.sanchaya.net/"
   },
   {
     "slug": "kannada-oduga",
