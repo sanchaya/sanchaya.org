@@ -8,7 +8,7 @@ async function worker(){
   const i=cursor++, p=projects[i];
   try{
    const r=await fetch(p.url,{method:'HEAD',redirect:'follow',signal:AbortSignal.timeout(12000),headers:{'user-agent':'Sanchaya portal link audit'}});
-   results[i]={slug:p.slug,url:p.url,finalUrl:r.url,httpStatus:r.status,classification:classify(r.url),result:r.ok?'reachable':'needs-review',embeddable:r.ok&&r.url.startsWith('https:')&&canEmbed(r.headers)};
+   results[i]={slug:p.slug,url:p.url,finalUrl:r.url,httpStatus:r.status,classification:classify(r.url),result:r.ok?'reachable':'needs-review',embeddable:r.ok&&r.url.startsWith('https:')&&canEmbed(r.headers),xFrameOptions:r.headers.get('x-frame-options'),csp:r.headers.get('content-security-policy')};
   }catch(e){results[i]={slug:p.slug,url:p.url,result:'unconfirmed',error:e.message}}
  }
 }
@@ -18,4 +18,4 @@ const checkedAt=new Date().toISOString();
 for(let i=0;i<projects.length;i++){projects[i].liveStatus=results[i].result;projects[i].lastChecked=checkedAt;projects[i].embeddable=Boolean(results[i].embeddable);}
 await writeFile('src/data/project-catalog.json',JSON.stringify(projects,null,2)+'\n');
 console.log(results.reduce((a,r)=>(a[r.result]=(a[r.result]||0)+1,a),{}));
-console.log('Cannot open inside the wall:',results.filter(r=>!r.embeddable).map(r=>r.slug).join(' ')||'none');
+for(const r of results.filter(r=>!r.embeddable))console.log('Cannot open inside the wall:',r.slug,r.finalUrl||r.url,r.httpStatus??r.error,'| X-Frame-Options:',r.xFrameOptions,'| CSP:',r.csp);
