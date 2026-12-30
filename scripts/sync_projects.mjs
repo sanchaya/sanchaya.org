@@ -47,6 +47,11 @@ for (const section of indexHtml.matchAll(/<section class="wl sl" id="([^"]+)"[^>
 
 await mkdir(IMAGE_DIR, { recursive: true });
 await mkdir(ECOSYSTEM_DIR, { recursive: true });
+// The source catalogue shows a scanner's notice and a blank page for these two; use real covers from the same collections.
+const COVERS = {
+  'galaganatha-sanchaya-net': 'https://archive.org/services/img/gnt.galaganathasamag0000drmmsam6',
+  'niranjana-sanchaya-net': 'https://archive.org/services/img/Chirasmarane_niranjana001'
+};
 let cursor = 0;
 const projects = new Array(seeds.length);
 async function worker() {
@@ -59,7 +64,7 @@ async function worker() {
     const detailEn = pick(htmlEn, /<p class="pintro">([\s\S]*?)<\/p>/);
     const liveUrl = html.match(/<p class="pgo">[\s\S]*?<a[^>]+href="([^"]+)"/)?.[1] || `https://${seed.displayUrl}`;
     const ownership = classify(liveUrl);
-    const imageHref = html.match(/<figure class="pfig">[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] || seed.sourceImage;
+    const imageHref = COVERS[seed.slug] || html.match(/<figure class="pfig">[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] || seed.sourceImage;
     let imagePath;
     const imageSource = imageHref ? absolute(imageHref, seed.sourceUrl) : undefined;
     if (imageSource && ownership === 'verified-sanchaya-domain') {
