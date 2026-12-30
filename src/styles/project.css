@@ -29,3 +29,6 @@
 }
 .mobile-shot{margin:1.5rem 0 2rem;padding:1rem;border:1px solid var(--line);border-radius:1rem}.mobile-shot summary{cursor:pointer;font-weight:600}.mobile-shot img{display:block;margin:1rem auto 0;max-width:min(100%,390px);height:auto;border:1px solid var(--line);border-radius:.5rem}
 .prose .legacy-content :is(h1,h2){font-size:1.7rem}
+.project-facts{margin:1rem 0 2rem;border-top:1px solid var(--line)}.project-facts div{display:grid;grid-template-columns:3fr 7fr;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}.project-facts dt{color:var(--muted)}.project-facts dd{margin:0}
+.project-uses{padding:0;list-style:none}.project-uses li{margin:0 0 1.1rem}.project-uses strong{display:block}
+.project-sources{color:var(--muted);font-size:.9rem}

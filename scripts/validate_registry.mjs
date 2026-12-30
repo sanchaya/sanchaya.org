@@ -13,3 +13,12 @@ for(const p of records){
  for(const image of [p.image,p.desktopImage,p.mobileImage]) if(image?.startsWith('/'))await access('public'+image);
 }
 console.log('Validated '+records.length+' projects and '+slugs.size+' slugs.');
+const briefs=JSON.parse(await readFile('src/data/project-briefs.json','utf8')),terms=JSON.parse(await readFile('src/data/brief-terms.json','utf8'));
+const kannada=/[\u0c80-\u0cff]/;
+for(const [slug,b] of Object.entries(briefs)){
+ if(!records.some(p=>p.slug===slug))throw Error('Brief for unknown project '+slug);
+ for(const f of b.facts||[])if(!terms.labels[f.label]||!f.en||!f.kn)throw Error('Bad fact in brief '+slug);
+ for(const u of b.uses||[])if(!terms.audiences[u.who]||!u.en||kannada.test(u.en)||!kannada.test(u.kn))throw Error('Bad use in brief '+slug);
+}
+for(const p of records)if(!briefs[p.slug]?.uses&&!terms.shared[p.categoryKey])throw Error('No uses written for '+p.slug);
+console.log('Validated '+Object.keys(briefs).length+' project briefs.');

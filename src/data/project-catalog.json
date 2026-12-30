@@ -26,7 +26,8 @@
     "mobileImage": "/project-captures/vachana-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:40.478Z",
     "captureSource": "https://vachana.sanchaya.net/",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "The vachanas of 249 vachanakaras, 218 men and 31 women: more than 20,929 vachanas. Every word links to the vachanas and poets that use it, for research."
   },
   {
     "slug": "daasa-sanchaya",
@@ -55,7 +56,8 @@
     "mobileImage": "/project-captures/daasa-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:45.835Z",
     "captureSource": "https://daasa.sanchaya.net/",
-    "embeddable": false
+    "embeddable": false,
+    "detailEn": "About 13,900 keertanes of the Haridasas. Browse by letter, search the full text, or go by poet."
   },
   {
     "slug": "pustaka-sanchaya",
@@ -84,7 +86,8 @@
     "mobileImage": "/project-captures/pustaka-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:51.417Z",
     "captureSource": "https://pustaka.sanchaya.net/",
-    "embeddable": false
+    "embeddable": false,
+    "detailEn": "An index of about 122,000 Kannada books, gathered from Internet Archive, Servants of Knowledge (SOK), Osmania University, the Digital Library of India, bookshops and ISBN records."
   },
   {
     "slug": "fonts-sanchaya",
@@ -114,7 +117,8 @@
     "mobileImage": "/project-captures/fonts-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:58.190Z",
     "captureSource": "https://fonts.sanchaya.net/",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "An index of Kannada fonts with previews and free downloads, and the home of the Sanchaya Type Foundry."
   },
   {
     "slug": "digital-sanchaya",
@@ -143,7 +147,8 @@
     "mobileImage": "/project-captures/digital-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:08.961Z",
     "captureSource": "https://digital.sanchaya.net/",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "A showcase of the Kannada books digitised under the Servants of Knowledge (SOK) project."
   },
   {
     "slug": "patrike-sanchaya",
@@ -206,7 +211,8 @@
     "mobileImage": "/project-captures/bhasha-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:18.441Z",
     "captureSource": "https://bhasha.sanchaya.net/",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "A map of about 8,000 languages and 13,000 dialects and varieties, living and lost, with filters, recordings to listen to and sources cited."
   },
   {
     "slug": "radio-sanchaya",
@@ -231,7 +237,8 @@
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "Listen to Kannada and Karnataka radio stations in your browser."
   },
   {
     "slug": "tv-sanchaya",
@@ -256,7 +263,8 @@
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "Watch free Kannada TV channels live, then channels from India and the world."
   },
   {
     "slug": "panchama-sanchaya",
@@ -265,7 +273,7 @@
     "category": "ಪತ್ರಿಕೆಗಳು",
     "url": "https://panchama.sanchaya.net/",
     "summaryKn": "ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿಯ ಪತ್ರಿಕೆ",
-    "summaryEn": "Digital archive of Panchama magazine.",
+    "summaryEn": "Journal of the Karnataka Sahitya Academy",
     "repository": null,
     "sourceUrl": "https://classicalkannada.org/sanchaya/panchama-sanchaya-net/",
     "status": "unverified-live-status",
@@ -281,7 +289,10 @@
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "detailEn": "Digital issues of Panchama, a Kannada journal of the Karnataka Sahitya Academy, gathered so they are easy to find and read online. It is the journal of the Karnataka Sahitya Academy, digitised with the Academy. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "104 issues",
+    "sizeKn": "೧೦೪ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "pada-sanchaya",
@@ -310,7 +321,8 @@
     "mobileImage": "/project-captures/pada-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:24.238Z",
     "captureSource": "https://pada.sanchaya.net/",
-    "embeddable": false
+    "embeddable": false,
+    "detailEn": "Search more than 100 Kannada dictionaries at once, along with Kannada Wiktionary and words added by the community."
   },
   {
     "slug": "karnata-sanchaya",
@@ -335,12 +347,13 @@
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "detailEn": "A Kannada-first, bilingual atlas of Karnataka's history: maps, timelines, kingdoms, people, inscriptions, literature, heritage and districts, with games for learning."
   },
   {
     "slug": "kagga-sanchaya-net",
     "nameKn": "ಕಗ್ಗ ಸಂಚಯ",
-    "nameEn": "kagga.sanchaya.net",
+    "nameEn": "Kagga Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://kagga.sanchaya.net/",
@@ -356,12 +369,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Verses of the Mankutimmana Kagga, one for each day",
+    "detailEn": "D. V. Gundappa's Mankutimmana Kagga with a verse for each day, the poems in sections, keyword research and a glossary."
   },
   {
     "slug": "kittel-sanchaya-net",
     "nameKn": "ಕಿಟೆಲ್ ಸಂಚಯ",
-    "nameEn": "kittel.sanchaya.net",
+    "nameEn": "Kittel Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://kittel.sanchaya.net/",
@@ -377,12 +392,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "The life and works of Ferdinand Kittel",
+    "detailEn": "The life and work of Ferdinand Kittel (1832–1903), the missionary who worked in Mangaluru, Madikeri and Dharwad and made the 1894 Kannada–English dictionary of about 70,000 entries. It also lists his publications."
   },
   {
     "slug": "converter-sanchaya-net",
     "nameKn": "ಅಕ್ಷರರೂಪ ಪರಿವರ್ತಕ",
-    "nameEn": "converter.sanchaya.net",
+    "nameEn": "Font Converter",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://converter.sanchaya.net/",
@@ -398,12 +415,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Turns text in Nudi, ShreeLipi and other old fonts into Unicode",
+    "detailEn": "Converts text in Nudi, Baraha, ShreeLipi, Prakashak, Akruti and other legacy fonts to Unicode and back. It runs in your browser."
   },
   {
     "slug": "dani-sanchaya-net",
     "nameKn": "ನುಡಿಯಕ್ಷರ",
-    "nameEn": "dani.sanchaya.net",
+    "nameEn": "Nudiyakshara",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://dani.sanchaya.net/",
@@ -419,12 +438,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Speak Kannada and get Unicode text, in the browser",
+    "detailEn": "Speak Kannada and get Unicode text. Made by Sanchaya and Sanchi Foundation, free and open source."
   },
   {
     "slug": "chandassu-sanchaya-net",
     "nameKn": "ಛಂದಸ್ಸು ಸಂಚಯ",
-    "nameEn": "chandassu.sanchaya.net",
+    "nameEn": "Chandassu Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://chandassu.sanchaya.net/",
@@ -440,12 +461,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Finds the metre of a Kannada verse",
+    "detailEn": "Marks a Kannada verse in laghu and guru and names its metre, with word meanings and examples from the Sanchaya corpus."
   },
   {
     "slug": "vyakarana-sanchaya-net",
     "nameKn": "ಕನ್ನಡ ವ್ಯಾಕರಣ",
-    "nameEn": "vyakarana.sanchaya.net",
+    "nameEn": "Kannada Grammar",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://vyakarana.sanchaya.net/",
@@ -461,12 +484,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Grammar lessons with examples and exercises",
+    "detailEn": "Eighteen Kannada grammar lessons, each with examples and exercises."
   },
   {
     "slug": "kaibaraha-sanchaya-net",
     "nameKn": "ಕೈಬರಹ ಸಂಚಯ",
-    "nameEn": "kaibaraha.sanchaya.net",
+    "nameEn": "Kaibaraha Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://kaibaraha.sanchaya.net/",
@@ -482,12 +507,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Write by hand and get Unicode text",
+    "detailEn": "Write Kannada by hand and get Unicode text. The picture of your writing stays in your browser."
   },
   {
     "slug": "transcribe-sanchaya-net",
     "nameKn": "ಸಂಚಯ ಲಿಪ್ಯಂತರ",
-    "nameEn": "transcribe.sanchaya.net",
+    "nameEn": "Sanchaya Transcribe",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://transcribe.sanchaya.net/",
@@ -503,12 +530,14 @@
     "featured": false,
     "liveStatus": "unconfirmed",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Volunteers transcribe old handwritten documents together",
+    "detailEn": "Volunteers read old handwritten documents and type them out together. It is built on FromThePage."
   },
   {
     "slug": "typekannada-sanchaya-net",
     "nameKn": "ಕನ್ನಡ ಟೈಪಿಂಗ್ ಕಲಿಯಿರಿ",
-    "nameEn": "typekannada.sanchaya.net",
+    "nameEn": "Learn Kannada Typing",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://typekannada.sanchaya.net/",
@@ -524,12 +553,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Free Kannada typing lessons",
+    "detailEn": "A free typing tutor for four Kannada keyboard layouts."
   },
   {
     "slug": "typetest-sanchaya-net",
     "nameKn": "ಅಕ್ಷರರೂಪ ಪರೀಕ್ಷೆ",
-    "nameEn": "typetest.sanchaya.net",
+    "nameEn": "Type Test",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://typetest.sanchaya.net/",
@@ -545,12 +576,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Try Kannada fonts side by side with your own text",
+    "detailEn": "Upload a TTF, OTF or WOFF font and try it on Kannada text across 25 test tabs."
   },
   {
     "slug": "ocr-sanchaya-net",
     "nameKn": "ಒಸಿಆರ್ ಸಂಚಯ",
-    "nameEn": "ocr.sanchaya.net",
+    "nameEn": "OCR Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://ocr.sanchaya.net/",
@@ -566,12 +599,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Text from images, with an editor to proofread it; Kannada, other Indian languages and English",
+    "detailEn": "Turns pictures of pages into text in Kannada, other Indian languages and English, with an editor to proofread the result."
   },
   {
     "slug": "trainocr-sanchaya-net",
     "nameKn": "ಟ್ರೈನ್ ಒಸಿಆರ್",
-    "nameEn": "trainocr.sanchaya.net",
+    "nameEn": "TrainOCR",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://trainocr.sanchaya.net/",
@@ -587,12 +622,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Trains a Tesseract OCR model to read old printed Kannada",
+    "detailEn": "Trains a Tesseract OCR model, kan_hist, to read historical printed Kannada. Released under the Apache 2.0 licence."
   },
   {
     "slug": "shaili-sanchaya-net",
     "nameKn": "ಶೈಲಿ ಸಂಚಯ",
-    "nameEn": "shaili.sanchaya.net",
+    "nameEn": "Shaili Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://shaili.sanchaya.net/",
@@ -608,12 +645,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Historical Kannada print letter styles from old books, and revival fonts made from them",
+    "detailEn": "Pulls letter specimens out of historical printed Kannada books, to study old type and make revival fonts. Released under the AGPL licence."
   },
   {
     "slug": "grantha-sanchaya-net",
     "nameKn": "ಗ್ರಂಥ",
-    "nameEn": "grantha.sanchaya.net",
+    "nameEn": "Grantha (BookScan)",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://grantha.sanchaya.net/",
@@ -629,12 +668,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Scan and catalogue your own book collection",
+    "detailEn": "BookScan: scan the books you own and keep a catalogue of your collection."
   },
   {
     "slug": "isbn-sanchaya-net",
     "nameKn": "ಐಎಸ್‌ಬಿಎನ್ ಹುಡುಕಾಟ",
-    "nameEn": "isbn.sanchaya.net",
+    "nameEn": "ISBN Search",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://isbn.sanchaya.net/",
@@ -650,12 +691,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "ISBN search for Kannada books",
+    "detailEn": "Search for Kannada books by their ISBN."
   },
   {
     "slug": "prashasti-sanchaya-net",
     "nameKn": "ಪ್ರಶಸ್ತಿ ಸಂಚಯ",
-    "nameEn": "prashasti.sanchaya.net",
+    "nameEn": "Prashasti Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://prashasti.sanchaya.net/",
@@ -671,12 +714,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Karnataka state award recipients, searchable",
+    "detailEn": "More than 2,675 recipients of 23 Karnataka state awards, in Kannada and English, cross-checked and with sources cited."
   },
   {
     "slug": "samooha-sanchaya-net",
     "nameKn": "ಸಮೂಹ ಸಂಚಯ",
-    "nameEn": "samooha.sanchaya.net",
+    "nameEn": "Samooha Sanchaya",
     "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
     "categoryKey": "tools",
     "url": "https://samooha.sanchaya.net/",
@@ -692,12 +737,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "A crowdsourcing platform for Kannada language technology",
+    "detailEn": "A crowdsourcing platform for Kannada language technology. It gathers the Kannada names of books, authors and publishers from the Osmania University and Digital Library of India collections, and links to Pustaka Sanchaya."
   },
   {
     "slug": "gandhi-sanchaya-net",
     "nameKn": "ಗಾಂಧಿ ಸಂಚಯ",
-    "nameEn": "gandhi.sanchaya.net",
+    "nameEn": "Gandhi Sanchaya",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://gandhi.sanchaya.net/",
@@ -713,12 +760,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Digital Kannada books on Gandhi",
+    "detailEn": "Digital Kannada books on Gandhi, each with its Internet Archive record to read or download."
   },
   {
     "slug": "yakshagana-sanchaya-net",
     "nameKn": "ಯಕ್ಷಗಾನ ಪ್ರಸಂಗಗಳು",
-    "nameEn": "yakshagana.sanchaya.net",
+    "nameEn": "Yakshagana Prasangas",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://yakshagana.sanchaya.net/",
@@ -734,12 +783,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "129 books",
+    "detailEn": "129 Yakshagana prasangas, the texts of Yakshagana plays, to read online.",
+    "sizeEn": "129 books",
+    "sizeKn": "೧೨೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "janna-sanchaya-net",
     "nameKn": "ಜನ್ನ ಸಂಚಯ",
-    "nameEn": "janna.sanchaya.net",
+    "nameEn": "Janna Sanchaya",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://janna.sanchaya.net/",
@@ -755,12 +808,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Janna's poetry, with research on it",
+    "detailEn": "The poetry of Janna, with research by keyword and a glossary. The site is marked as an early version."
   },
   {
     "slug": "ranna-sanchaya-net",
     "nameKn": "ರನ್ನ ಸಂಚಯ",
-    "nameEn": "ranna.sanchaya.net",
+    "nameEn": "Ranna Sanchaya",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://ranna.sanchaya.net/",
@@ -776,12 +831,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Ranna's poetry, with research on it",
+    "detailEn": "Ranna's poetry, with a portion of it for each day."
   },
   {
     "slug": "kaviraja-sanchaya-net",
     "nameKn": "ಕವಿರಾಜಮಾರ್ಗ ಸಂಚಯ",
-    "nameEn": "kaviraja.sanchaya.net",
+    "nameEn": "Kavirajamarga Sanchaya",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://kaviraja.sanchaya.net/",
@@ -797,12 +854,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Verses of the Kavirajamarga, with keywords",
+    "detailEn": "Passages of Srivijaya's Kavirajamarga, with a portion for each day, sections by part, research by keyword and a glossary."
   },
   {
     "slug": "sarvajna-sanchaya-net",
     "nameKn": "ಸರ್ವಜ್ಞ ಸಂಚಯ",
-    "nameEn": "sarvajna.sanchaya.net",
+    "nameEn": "Sarvajna Sanchaya",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://sarvajna.sanchaya.net/",
@@ -818,12 +877,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Sarvajna's verses, with research on them",
+    "detailEn": "Sarvajna's vachanas, with one for each day."
   },
   {
     "slug": "vaddaradhane-sanchaya-net",
     "nameKn": "ವಡ್ಡಾರಾಧನೆ",
-    "nameEn": "vaddaradhane.sanchaya.net",
+    "nameEn": "Vaddaradhane",
     "category": "ಸಾಹಿತ್ಯ ಸಂಚಯಗಳು",
     "categoryKey": "lit",
     "url": "https://vaddaradhane.sanchaya.net/",
@@ -839,12 +900,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": false,
+    "summaryEn": "Stories of Vaddaradhane, the earliest Kannada prose work",
+    "detailEn": "The stories of Vaddaradhane, the earliest Kannada prose work, about great figures of the Jain tradition, starting with the story of Sukumaraswamy."
   },
   {
     "slug": "apmalathi-sanchaya-net",
     "nameKn": "ಎ. ಪಿ. ಮಾಲತಿ",
-    "nameEn": "apmalathi.sanchaya.net",
+    "nameEn": "A. P. Malathi",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://apmalathi.sanchaya.net/",
@@ -860,12 +923,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "36 books",
+    "detailEn": "A. P. Malathi's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The page says she has written short stories, novels, biographies and essays for six decades. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "36 books",
+    "sizeKn": "೩೬ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "basavarajaswamy-sanchaya-net",
     "nameKn": "ಬಸವರಾಜ ಸ್ವಾಮಿ",
-    "nameEn": "basavarajaswamy.sanchaya.net",
+    "nameEn": "Basavaraja Swamy",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://basavarajaswamy.sanchaya.net/",
@@ -879,12 +946,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "30 books",
+    "detailEn": "Basavaraja Swamy's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "30 books",
+    "sizeKn": "೩೦ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "bhshridhar-sanchaya-net",
     "nameKn": "ಬಿ. ಎಚ್. ಶ್ರೀಧರ",
-    "nameEn": "bhshridhar.sanchaya.net",
+    "nameEn": "B. H. Shridhar",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://bhshridhar.sanchaya.net/",
@@ -900,12 +971,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "50 books",
+    "detailEn": "B. H. Shridhar's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. His collected Kannada writings are released under a Creative Commons licence. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "50 books",
+    "sizeKn": "೫೦ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "cpnagaraj-sanchaya-net",
     "nameKn": "ಸಿ. ಪಿ. ನಾಗರಾಜ",
-    "nameEn": "cpnagaraj.sanchaya.net",
+    "nameEn": "C. P. Nagaraj",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://cpnagaraj.sanchaya.net/",
@@ -921,12 +996,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "32 books",
+    "detailEn": "C. P. Nagaraj's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "32 books",
+    "sizeKn": "೩೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "dsn-sanchaya-net",
     "nameKn": "ಡಿ. ಎಸ್. ನಾಗಭೂಷಣ",
-    "nameEn": "dsn.sanchaya.net",
+    "nameEn": "D. S. Nagabhushana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://dsn.sanchaya.net/",
@@ -942,12 +1021,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "170 books",
+    "detailEn": "D. S. Nagabhushana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "170 books",
+    "sizeKn": "೧೭೦ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "galaganatha-sanchaya-net",
     "nameKn": "ಗಳಗನಾಥ",
-    "nameEn": "galaganatha.sanchaya.net",
+    "nameEn": "Galaganatha",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://galaganatha.sanchaya.net/",
@@ -963,12 +1046,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "61 books",
+    "detailEn": "Galaganatha's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. Galaganatha, the pen name of Venkatesha Tirako Kulkarni, wrote from 1898 to 1942; his first novel was Padmanayanege Bahumana. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "61 books",
+    "sizeKn": "೬೧ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "gamakashankara-sanchaya-net",
     "nameKn": "ಗಮಕಿ ಆರ್. ಶಂಕರನಾರಾಯಣ",
-    "nameEn": "gamakashankara.sanchaya.net",
+    "nameEn": "Gamaki R. Shankaranarayana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://gamakashankara.sanchaya.net/",
@@ -984,12 +1071,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "18 books",
+    "detailEn": "Gamaki R. Shankaranarayana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "18 books",
+    "sizeKn": "೧೮ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "gkrishnappa-sanchaya-net",
     "nameKn": "ಜಿ. ಕೃಷ್ಣಪ್ಪ",
-    "nameEn": "gkrishnappa.sanchaya.net",
+    "nameEn": "G. Krishnappa",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://gkrishnappa.sanchaya.net/",
@@ -1005,12 +1096,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "27 books",
+    "detailEn": "G. Krishnappa's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. Known as 'Bendre Krishnappa', he is a critic and a leading interpreter of Bendre's writing. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "27 books",
+    "sizeKn": "೨೭ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "gtn-sanchaya-net",
     "nameKn": "ಜಿ. ಟಿ. ನಾರಾಯಣರಾವ್",
-    "nameEn": "gtn.sanchaya.net",
+    "nameEn": "G. T. Narayana Rao",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://gtn.sanchaya.net/",
@@ -1026,12 +1121,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "33 books",
+    "detailEn": "G. T. Narayana Rao's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "33 books",
+    "sizeKn": "೩೩ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "havanur-sanchaya-net",
     "nameKn": "ಶ್ರೀನಿವಾಸ ಹಾವನೂರ",
-    "nameEn": "havanur.sanchaya.net",
+    "nameEn": "Srinivasa Havanur",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://havanur.sanchaya.net/",
@@ -1047,12 +1146,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "51 books",
+    "detailEn": "Srinivasa Havanur's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. His family made his collected works free for readers. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "51 books",
+    "sizeKn": "೫೧ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "hdc-sanchaya-net",
     "nameKn": "ಎಚ್. ಡಿ. ಚಂದ್ರಪ್ಪ ಗೌಡ",
-    "nameEn": "hdc.sanchaya.net",
+    "nameEn": "H. D. Chandrappa Gowda",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://hdc.sanchaya.net/",
@@ -1068,12 +1171,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "20 books",
+    "detailEn": "H. D. Chandrappa Gowda's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "20 books",
+    "sizeKn": "೨೦ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kadanakuppe-sanchaya-net",
     "nameKn": "ಶಿವರಾಮು ಕಾಡನಕುಪ್ಪೆ",
-    "nameEn": "kadanakuppe.sanchaya.net",
+    "nameEn": "Shivaramu Kadanakuppe",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kadanakuppe.sanchaya.net/",
@@ -1089,12 +1196,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "13 books",
+    "detailEn": "Shivaramu Kadanakuppe's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
+    "sizeEn": "13 books",
+    "sizeKn": "೧೩ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kaikini-sanchaya-net",
     "nameKn": "ಗೌರೀಶ ಕಾಯ್ಕಿಣಿ",
-    "nameEn": "kaikini.sanchaya.net",
+    "nameEn": "Gowreesh Kaikini",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kaikini.sanchaya.net/",
@@ -1110,12 +1221,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "32 books",
+    "detailEn": "Gowreesh Kaikini's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
+    "sizeEn": "32 books",
+    "sizeKn": "೩೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kamat-sanchaya-net",
     "nameKn": "ಕೃಷ್ಣಾನಂದ ಕಾಮತ್ ಮತ್ತು ಜೋತ್ಸ್ನಾ ಕಾಮತ್",
-    "nameEn": "kamat.sanchaya.net",
+    "nameEn": "Krishnananda Kamat and Jyotsna Kamat",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kamat.sanchaya.net/",
@@ -1131,12 +1246,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "56 books",
+    "detailEn": "Krishnananda Kamat and Jyotsna Kamat's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
+    "sizeEn": "56 books",
+    "sizeKn": "೫೬ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kanavi-sanchaya-net",
     "nameKn": "ಚೆನ್ನವೀರ ಕಣವಿ ಮತ್ತು ಶಾಂತಾದೇವಿ ಕಣವಿ",
-    "nameEn": "kanavi.sanchaya.net",
+    "nameEn": "Chennaveera Kanavi and Shantadevi Kanavi",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kanavi.sanchaya.net/",
@@ -1152,12 +1271,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "81 books",
+    "detailEn": "Chennaveera Kanavi and Shantadevi Kanavi's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "81 books",
+    "sizeKn": "೮೧ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "ksk-sanchaya-net",
     "nameKn": "ಕೇಶವ ಶರ್ಮ ಕೆ.",
-    "nameEn": "ksk.sanchaya.net",
+    "nameEn": "Keshava Sharma K.",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://ksk.sanchaya.net/",
@@ -1173,12 +1296,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "77 books",
+    "detailEn": "Keshava Sharma K.'s books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "77 books",
+    "sizeKn": "೭೭ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kvn-sanchaya-net",
     "nameKn": "ಕೆ. ವಿ. ನಾರಾಯಣ ಸಂಚಯ",
-    "nameEn": "kvn.sanchaya.net",
+    "nameEn": "K. V. Narayana Sanchaya",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kvn.sanchaya.net/",
@@ -1194,12 +1321,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Dr. K. V. Narayana's Kannada books, free to read",
+    "detailEn": "K. V. Narayana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "11 books",
+    "sizeKn": "೧೧ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kvsubbanna-sanchaya-net",
     "nameKn": "ಕೆ. ವಿ. ಸುಬ್ಬಣ್ಣ",
-    "nameEn": "kvsubbanna.sanchaya.net",
+    "nameEn": "K. V. Subbanna",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://kvsubbanna.sanchaya.net/",
@@ -1215,12 +1346,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "15 books",
+    "detailEn": "K. V. Subbanna's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. Sanchi Foundation digitised them with the support of Akshara Prakashana. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "15 books",
+    "sizeKn": "೧೫ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "marakini-sanchaya-net",
     "nameKn": "ಸಬಿತಾ ಮರಕಿಣಿ ಮತ್ತು ಎಂ. ಬಿ. ಮರಕಿಣಿ",
-    "nameEn": "marakini.sanchaya.net",
+    "nameEn": "Sabitha Marakini and M. B. Marakini",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://marakini.sanchaya.net/",
@@ -1236,12 +1371,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "11 books",
+    "detailEn": "Sabitha Marakini and M. B. Marakini's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "11 books",
+    "sizeKn": "೧೧ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "mvenkataswamy-sanchaya-net",
     "nameKn": "ಎಂ. ವೆಂಕಟಸ್ವಾಮಿ",
-    "nameEn": "mvenkataswamy.sanchaya.net",
+    "nameEn": "M. Venkataswamy",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://mvenkataswamy.sanchaya.net/",
@@ -1257,12 +1396,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "17 books",
+    "detailEn": "M. Venkataswamy's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online.",
+    "sizeEn": "17 books",
+    "sizeKn": "೧೭ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "niranjana-sanchaya-net",
     "nameKn": "ನಿರಂಜನ",
-    "nameEn": "niranjana.sanchaya.net",
+    "nameEn": "Niranjana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://niranjana.sanchaya.net/",
@@ -1278,12 +1421,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "44 books",
+    "detailEn": "Niranjana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "44 books",
+    "sizeKn": "೪೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "oln-sanchaya-net",
     "nameKn": "ಓ. ಎಲ್. ನಾಗಭೂಷಣ ಸ್ವಾಮಿ",
-    "nameEn": "oln.sanchaya.net",
+    "nameEn": "O. L. Nagabhushana Swamy",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://oln.sanchaya.net/",
@@ -1299,12 +1446,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "14 books",
+    "detailEn": "O. L. Nagabhushana Swamy's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "14 books",
+    "sizeKn": "೧೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "padmashreedhar-sanchaya-net",
     "nameKn": "ಪದ್ಮಾ ಶ್ರೀಧರ್",
-    "nameEn": "padmashreedhar.sanchaya.net",
+    "nameEn": "Padma Shreedhar",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://padmashreedhar.sanchaya.net/",
@@ -1320,12 +1471,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "34 books",
+    "detailEn": "Padma Shreedhar's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "34 books",
+    "sizeKn": "೩೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "pavem-sanchaya-net",
     "nameKn": "ಪಾ. ವೆಂ. ಆಚಾರ್ಯ",
-    "nameEn": "pavem.sanchaya.net",
+    "nameEn": "Pa. Vem. Acharya",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://pavem.sanchaya.net/",
@@ -1341,12 +1496,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "68 books",
+    "detailEn": "Pa. Vem. Acharya's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "68 books",
+    "sizeKn": "೬೮ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "pvn-sanchaya-net",
     "nameKn": "ಪಿ. ವಿ. ನಾರಾಯಣ",
-    "nameEn": "pvn.sanchaya.net",
+    "nameEn": "P. V. Narayana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://pvn.sanchaya.net/",
@@ -1362,12 +1521,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "48 books",
+    "detailEn": "P. V. Narayana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "48 books",
+    "sizeKn": "೪೮ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "ramjandarga-sanchaya-net",
     "nameKn": "ರಂಜಾನ್ ದರ್ಗಾ",
-    "nameEn": "ramjandarga.sanchaya.net",
+    "nameEn": "Ramjan Darga",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://ramjandarga.sanchaya.net/",
@@ -1383,12 +1546,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "34 books",
+    "detailEn": "Ramjan Darga's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "34 books",
+    "sizeKn": "೩೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "rlakshminarayana-sanchaya-net",
     "nameKn": "ಆರ್. ಲಕ್ಷ್ಮೀನಾರಾಯಣ",
-    "nameEn": "rlakshminarayana.sanchaya.net",
+    "nameEn": "R. Lakshminarayana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://rlakshminarayana.sanchaya.net/",
@@ -1404,12 +1571,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "23 books",
+    "detailEn": "R. Lakshminarayana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "23 books",
+    "sizeKn": "೨೩ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "rvbhandari-sanchaya-net",
     "nameKn": "ಆರ್. ವಿ. ಭಂಡಾರಿ",
-    "nameEn": "rvbhandari.sanchaya.net",
+    "nameEn": "R. V. Bhandari",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://rvbhandari.sanchaya.net/",
@@ -1425,12 +1596,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "17 books",
+    "detailEn": "R. V. Bhandari's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The books were digitised at the Indian Academy of Sciences, Bengaluru; Vittal Bhandari provided them. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "17 books",
+    "sizeKn": "೧೭ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "savitha-sanchaya-net",
     "nameKn": "ಸವಿತಾ ನಾಗಭೂಷಣ",
-    "nameEn": "savitha.sanchaya.net",
+    "nameEn": "Savitha Nagabhushana",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://savitha.sanchaya.net/",
@@ -1446,12 +1621,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "22 books",
+    "detailEn": "Savitha Nagabhushana's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. She provided the books herself, and they were digitised at Gandhi Bhavan, Bengaluru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "22 books",
+    "sizeKn": "೨೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "shantanaik-sanchaya-net",
     "nameKn": "ಶಿರಗಾನಹಳ್ಳಿ ಶಾಂತನಾಯ್ಕ",
-    "nameEn": "shantanaik.sanchaya.net",
+    "nameEn": "Shiraganahalli Shantanaik",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://shantanaik.sanchaya.net/",
@@ -1467,12 +1646,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "38 books",
+    "detailEn": "Shiraganahalli Shantanaik's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The books were digitised at Gandhi Bhavan, Bengaluru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "38 books",
+    "sizeKn": "೩೮ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "shirahatti-sanchaya-net",
     "nameKn": "ಲಕ್ಕಪ್ಪ ಅ. ಶಿರಹಟ್ಟಿ",
-    "nameEn": "shirahatti.sanchaya.net",
+    "nameEn": "Lakkappa A. Shirahatti",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://shirahatti.sanchaya.net/",
@@ -1488,12 +1671,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "17 books",
+    "detailEn": "Lakkappa A. Shirahatti's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The books were digitised at Gandhi Bhavan, Bengaluru, with the help of Shashidhara Shirahatti and family. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "17 books",
+    "sizeKn": "೧೭ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "tranantharamu-sanchaya-net",
     "nameKn": "ಟಿ. ಆರ್. ಅನಂತರಾಮು",
-    "nameEn": "tranantharamu.sanchaya.net",
+    "nameEn": "T. R. Anantharamu",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://tranantharamu.sanchaya.net/",
@@ -1509,12 +1696,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "32 books",
+    "detailEn": "T. R. Anantharamu's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. Science books on geology, earthquakes, the Himalayas, Darwin and metals, which he released under Creative Commons; digitised at the Indian Academy of Sciences, Bengaluru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "32 books",
+    "sizeKn": "೩೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "vijayasubbaraj-sanchaya-net",
     "nameKn": "ವಿಜಯ ಸುಬ್ಬರಾಜ್",
-    "nameEn": "vijayasubbaraj.sanchaya.net",
+    "nameEn": "Vijaya Subbaraj",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://vijayasubbaraj.sanchaya.net/",
@@ -1530,12 +1721,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "63 books",
+    "detailEn": "Vijaya Subbaraj's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "63 books",
+    "sizeKn": "೬೩ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "woodeypkrishna-sanchaya-net",
     "nameKn": "ವೂಡೇ ಪಿ. ಕೃಷ್ಣ",
-    "nameEn": "woodeypkrishna.sanchaya.net",
+    "nameEn": "Woodey P. Krishna",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://woodeypkrishna.sanchaya.net/",
@@ -1551,12 +1746,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "55 books",
+    "detailEn": "Woodey P. Krishna's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "55 books",
+    "sizeKn": "೫೫ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "jayashrisukale-sanchaya-net",
     "nameKn": "ಜಯಶ್ರೀ ಸುಕಾಲೆ",
-    "nameEn": "jayashrisukale.sanchaya.net",
+    "nameEn": "Jayashree Sukale",
     "category": "ಸಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾಹಿತ್ಯ",
     "categoryKey": "writers",
     "url": "https://jayashrisukale.sanchaya.net/",
@@ -1572,12 +1771,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Jayashree Sukale's Kannada books",
+    "detailEn": "Jayashree Sukale's books, gathered by Kannada Sanchaya into one digital collection so they are easy to find and read online. The page says the books were digitised to make her complete works available to Kannada readers, with thanks to her for making it possible. Many are on the Sharanas, such as Amugideva, Goggavve, Soddala Bacharasa and Guddapura Danamma, and they were digitised under the Servants of Knowledge (SOK) project."
   },
   {
     "slug": "achala-sanchaya-net",
     "nameKn": "ಅಚಲ",
-    "nameEn": "achala.sanchaya.net",
+    "nameEn": "Achala",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://achala.sanchaya.net/",
@@ -1593,12 +1794,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Achala, a Kannada monthly, gathered so they are easy to find and read online. It was published by the Jagruti women's studies centre from 1985 to 2007. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "143 issues",
+    "sizeKn": "೧೪೩ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "antaranga-sanchaya-net",
     "nameKn": "ಅಂತರಂಗ",
-    "nameEn": "antaranga.sanchaya.net",
+    "nameEn": "Antaranga",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://antaranga.sanchaya.net/",
@@ -1614,12 +1819,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Weekly",
+    "detailEn": "Digital issues of Antaranga, a Kannada weekly, gathered so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "36 issues",
+    "sizeKn": "೩೬ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "arthamag-sanchaya-net",
     "nameKn": "ಅರ್ಥ",
-    "nameEn": "arthamag.sanchaya.net",
+    "nameEn": "Artha",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://arthamag.sanchaya.net/",
@@ -1635,12 +1844,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Economics monthly",
+    "detailEn": "Digital issues of Artha, a Kannada economics monthly, gathered so they are easy to find and read online. It explains economic matters simply and clearly. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "18 issues",
+    "sizeKn": "೧೮ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "bhavana-sanchaya-net",
     "nameKn": "ಭಾವನಾ",
-    "nameEn": "bhavana.sanchaya.net",
+    "nameEn": "Bhavana",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://bhavana.sanchaya.net/",
@@ -1656,12 +1869,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Bhavana, a Kannada monthly, gathered so they are easy to find and read online. It was edited by Jayant Kaikini. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "16 issues",
+    "sizeKn": "೧೬ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "bisilabadhuku-sanchaya-net",
     "nameKn": "ಬಿಸಿಲ ಬದುಕು",
-    "nameEn": "bisilabadhuku.sanchaya.net",
+    "nameEn": "Bisila Baduku",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://bisilabadhuku.sanchaya.net/",
@@ -1677,12 +1894,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Bisila Baduku, a Kannada monthly, gathered so they are easy to find and read online. It was edited by Chandrakanth Vaddu. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "40 issues",
+    "sizeKn": "೪೦ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "deevatige-sanchaya-net",
     "nameKn": "ದೀವಟಿಗೆ",
-    "nameEn": "deevatige.sanchaya.net",
+    "nameEn": "Deevatige",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://deevatige.sanchaya.net/",
@@ -1698,12 +1919,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Newspaper",
+    "detailEn": "Digital issues of Deevatige, a Kannada newspaper, gathered so they are easy to find and read online. It was edited by Sirimane Nagaraj. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "23 issues",
+    "sizeKn": "೨೩ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "gaurilankesh-sanchaya-net",
     "nameKn": "ಗೌರಿ ಲಂಕೇಶ್ ಪತ್ರಿಕೆ",
-    "nameEn": "gaurilankesh.sanchaya.net",
+    "nameEn": "Gauri Lankesh Patrike",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://gaurilankesh.sanchaya.net/",
@@ -1719,12 +1944,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Weekly",
+    "detailEn": "Digital issues of Gauri Lankesh Patrike, a Kannada weekly, gathered so they are easy to find and read online. The Gauri Lankesh Patrike Trust was the lead partner in digitising it. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "597 issues",
+    "sizeKn": "೫೯೭ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "honganasu-sanchaya-net",
     "nameKn": "ಹೊಂಗನಸು",
-    "nameEn": "honganasu.sanchaya.net",
+    "nameEn": "Honganasu",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://honganasu.sanchaya.net/",
@@ -1740,12 +1969,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Newsletter of the B. M. Shri Foundation",
+    "detailEn": "Digital issues of Honganasu, a Kannada newsletter of the B. M. Shri Foundation, gathered so they are easy to find and read online. It is the newsletter of the B. M. Shri Foundation. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "83 issues",
+    "sizeKn": "೮೩ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "hosamanushya-sanchaya-net",
     "nameKn": "ಹೊಸ ಮನುಷ್ಯ",
-    "nameEn": "hosamanushya.sanchaya.net",
+    "nameEn": "Hosa Manushya",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://hosamanushya.sanchaya.net/",
@@ -1761,12 +1994,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Hosa Manushya, a Kannada monthly, gathered so they are easy to find and read online. It was edited by D. S. Nagabhushana. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "171 issues",
+    "sizeKn": "೧೭೧ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "hosatu-sanchaya-net",
     "nameKn": "ಹೊಸತು",
-    "nameEn": "hosatu.sanchaya.net",
+    "nameEn": "Hosatu",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://hosatu.sanchaya.net/",
@@ -1782,12 +2019,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Hosatu, a Kannada monthly, gathered so they are easy to find and read online. It comes from Navakarnataka Publications. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "244 issues",
+    "sizeKn": "೨೪೪ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "janapadavichara-sanchaya-net",
     "nameKn": "ಜನಪದ ವಿಚಾರ",
-    "nameEn": "janapadavichara.sanchaya.net",
+    "nameEn": "Janapada Vichara",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://janapadavichara.sanchaya.net/",
@@ -1803,12 +2044,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Janapada Vichara, a Kannada monthly, gathered so they are easy to find and read online. It is published by the Janapada Seva Trust, led by Surendra Koulagi. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "208 issues",
+    "sizeKn": "೨೦೮ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "kaanana-sanchaya-net",
     "nameKn": "ಕಾನನ",
-    "nameEn": "kaanana.sanchaya.net",
+    "nameEn": "Kaanana",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://kaanana.sanchaya.net/",
@@ -1824,12 +2069,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Wildlife science e-magazine",
+    "detailEn": "Digital issues of Kaanana, a Kannada wildlife science e-magazine, gathered so they are easy to find and read online. It is the only Kannada e-monthly on wildlife science, about nature, wildlife and the environment. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "192 issues",
+    "sizeKn": "೧೯೨ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "kanaka-sanchaya-net",
     "nameKn": "ಕನಕ",
-    "nameEn": "kanaka.sanchaya.net",
+    "nameEn": "Kanaka",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://kanaka.sanchaya.net/",
@@ -1845,12 +2094,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Science magazine",
+    "detailEn": "Digital issues of Kanaka, a Kannada science magazine, gathered so they are easy to find and read online. Kannada Janamana of Mysuru published it in 2014.",
+    "sizeEn": "25 issues",
+    "sizeKn": "೨೫ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "karmaveera-sanchaya-net",
     "nameKn": "ಕರ್ಮವೀರ",
-    "nameEn": "karmaveera.sanchaya.net",
+    "nameEn": "Karmaveera",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://karmaveera.sanchaya.net/",
@@ -1866,12 +2119,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Weekly",
+    "detailEn": "Digital issues of Karmaveera, a Kannada weekly, gathered so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "145 issues",
+    "sizeKn": "೧೪೫ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "kasturi-sanchaya-net",
     "nameKn": "ಕಸ್ತೂರಿ",
-    "nameEn": "kasturi.sanchaya.net",
+    "nameEn": "Kasturi",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://kasturi.sanchaya.net/",
@@ -1887,12 +2144,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Kasturi, a Kannada monthly, gathered so they are easy to find and read online. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "482 issues",
+    "sizeKn": "೪೮೨ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "kutuhali-sanchaya-net",
     "nameKn": "ಕುತೂಹಲಿ",
-    "nameEn": "kutuhali.sanchaya.net",
+    "nameEn": "Kutuhali",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://kutuhali.sanchaya.net/",
@@ -1908,12 +2169,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Science magazine",
+    "detailEn": "Digital issues of Kutuhali, a Kannada science magazine, gathered so they are easy to find and read online. The issues run from 2021 to 2024. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "36 issues",
+    "sizeKn": "೩೬ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "lochana-sanchaya-net",
     "nameKn": "ಕರ್ನಾಟಕ ಲೋಚನ",
-    "nameEn": "lochana.sanchaya.net",
+    "nameEn": "Karnataka Lochana",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://lochana.sanchaya.net/",
@@ -1929,12 +2194,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Half-yearly research journal",
+    "detailEn": "Digital issues of Karnataka Lochana, a Kannada half-yearly research journal, gathered so they are easy to find and read online. It is a journal of the B. M. Shri Foundation. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "70 issues",
+    "sizeKn": "೭೦ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "maathukathe-sanchaya-net",
     "nameKn": "ಮಾತುಕತೆ",
-    "nameEn": "maathukathe.sanchaya.net",
+    "nameEn": "Maathukathe",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://maathukathe.sanchaya.net/",
@@ -1950,12 +2219,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Magazine of the Ninasam theatre school",
+    "detailEn": "Digital issues of Maathukathe, a Kannada magazine of the Ninasam theatre school, gathered so they are easy to find and read online. It is the magazine of the Ninasam theatre school. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "125 issues",
+    "sizeKn": "೧೨೫ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "mungaru-sanchaya-net",
     "nameKn": "ಮುಂಗಾರು",
-    "nameEn": "mungaru.sanchaya.net",
+    "nameEn": "Mungaru",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://mungaru.sanchaya.net/",
@@ -1971,12 +2244,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Newspaper",
+    "detailEn": "Digital issues of Mungaru, a Kannada newspaper, gathered so they are easy to find and read online. It was edited and published by Vaddarse Raghurama. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "67 issues",
+    "sizeKn": "೬೭ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "munjavu-sanchaya-net",
     "nameKn": "ಮುಂಜಾವು",
-    "nameEn": "munjavu.sanchaya.net",
+    "nameEn": "Munjavu",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://munjavu.sanchaya.net/",
@@ -1992,12 +2269,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Newspaper",
+    "detailEn": "Digital issues of Munjavu, a Kannada newspaper, gathered so they are easy to find and read online. It was edited by Sirimane Nagaraj. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "268 issues",
+    "sizeKn": "೨೬೮ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "naguvananda-sanchaya-net",
     "nameKn": "ನಗುವ ನಂದ",
-    "nameEn": "naguvananda.sanchaya.net",
+    "nameEn": "Naguva Nanda",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://naguvananda.sanchaya.net/",
@@ -2013,12 +2294,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Weekly",
+    "detailEn": "Digital issues of Naguva Nanda, a Kannada weekly, gathered so they are easy to find and read online. It was edited by B. Ranganatha Rao and published by Subodha Prakatanalaya. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "35 issues",
+    "sizeKn": "೩೫ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "nammamanasa-sanchaya-net",
     "nameKn": "ನಮ್ಮ ಮಾನಸ",
-    "nameEn": "nammamanasa.sanchaya.net",
+    "nameEn": "Namma Manasa",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://nammamanasa.sanchaya.net/",
@@ -2034,12 +2319,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Namma Manasa, a Kannada monthly, gathered so they are easy to find and read online. It started in 1986 as part of the women's organisation Manasa, and was digitised at Gandhi Bhavan, Bengaluru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "267 issues",
+    "sizeKn": "೨೬೭ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "samvaada-sanchaya-net",
     "nameKn": "ಸಂವಾದ",
-    "nameEn": "samvaada.sanchaya.net",
+    "nameEn": "Samvaada",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://samvaada.sanchaya.net/",
@@ -2055,12 +2344,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Monthly",
+    "detailEn": "Digital issues of Samvaada, a Kannada monthly, gathered so they are easy to find and read online. It was edited by Indudhara Honnapura, and the issues run from 2002 to 2012. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "120 issues",
+    "sizeKn": "೧೨೦ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "sankula-sanchaya-net",
     "nameKn": "ಸಂಕುಲ",
-    "nameEn": "sankula.sanchaya.net",
+    "nameEn": "Sankula",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://sankula.sanchaya.net/",
@@ -2076,12 +2369,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Arts bimonthly",
+    "detailEn": "Digital issues of Sankula, a Kannada arts bimonthly, gathered so they are easy to find and read online. It is a bimonthly on the creative arts. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "28 issues",
+    "sizeKn": "೨೮ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "siddhaganga-sanchaya-net",
     "nameKn": "ಸಿದ್ಧಗಂಗಾ",
-    "nameEn": "siddhaganga.sanchaya.net",
+    "nameEn": "Siddhaganga",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://siddhaganga.sanchaya.net/",
@@ -2097,12 +2394,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Quarterly",
+    "detailEn": "Digital issues of Siddhaganga, a Kannada quarterly, gathered so they are easy to find and read online. It is published by the old students' association of Siddhaganga Kshetra, Tumakuru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "213 issues",
+    "sizeKn": "೨೧೩ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "sutra-sanchaya-net",
     "nameKn": "ಸೂತ್ರ",
-    "nameEn": "sutra.sanchaya.net",
+    "nameEn": "Sutra",
     "category": "ಪತ್ರಿಕೆಗಳು",
     "categoryKey": "mags",
     "url": "https://sutra.sanchaya.net/",
@@ -2118,12 +2419,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Science and maths monthly",
+    "detailEn": "Digital issues of Sutra, a Kannada science and maths monthly, gathered so they are easy to find and read online. It comes from the Dr. T. R. Anantharamu Science Foundation. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "15 issues",
+    "sizeKn": "೧೫ ಸಂಚಿಕೆಗಳು"
   },
   {
     "slug": "archaeology-sanchaya-net",
     "nameKn": "ಪ್ರಾಚ್ಯವಸ್ತು ಮತ್ತು ಸಂಗ್ರಹಾಲಯಗಳ ನಿರ್ದೇಶನಾಲಯ",
-    "nameEn": "archaeology.sanchaya.net",
+    "nameEn": "Directorate of Archaeology and Museums",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://archaeology.sanchaya.net/",
@@ -2139,12 +2444,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "23 books",
+    "detailEn": "Volumes of the Vijayanagara Adhyayana (Vijayanagara Studies) series, published by the Directorate of Archaeology and Museums, Mysuru. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "23 books",
+    "sizeKn": "೨೩ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "ithihasadarshana-sanchaya-net",
     "nameKn": "ಇತಿಹಾಸ ದರ್ಶನ (ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಅಕಾದೆಮಿ)",
-    "nameEn": "ithihasadarshana.sanchaya.net",
+    "nameEn": "Itihasa Darshana (Karnataka Itihasa Academy)",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://ithihasadarshana.sanchaya.net/",
@@ -2160,12 +2469,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "36 books",
+    "detailEn": "Digital volumes of the Itihasa Darshana series, published by the Karnataka Itihasa Academy. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "36 books",
+    "sizeKn": "೩೬ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kuh-sanchaya-net",
     "nameKn": "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ",
-    "nameEn": "kuh.sanchaya.net",
+    "nameEn": "Kannada University, Hampi",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://kuh.sanchaya.net/",
@@ -2181,12 +2494,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "189 books",
+    "detailEn": "Digitised books of Kannada University, Hampi.",
+    "sizeEn": "189 books",
+    "sizeKn": "೧೮೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "lalitakale-sanchaya-net",
     "nameKn": "ಕರ್ನಾಟಕ ಲಲಿತಕಲಾ ಅಕಾಡೆಮಿ",
-    "nameEn": "lalitakale.sanchaya.net",
+    "nameEn": "Karnataka Lalitakala Academy",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://lalitakale.sanchaya.net/",
@@ -2202,12 +2519,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "155 books",
+    "detailEn": "Publications of the Karnataka Lalitakala Academy, which was set up in Bengaluru in 1961. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "155 books",
+    "sizeKn": "೧೫೫ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "shilpakale-sanchaya-net",
     "nameKn": "ಕರ್ನಾಟಕ ಶಿಲ್ಪಕಲಾ ಅಕಾಡೆಮಿ",
-    "nameEn": "shilpakale.sanchaya.net",
+    "nameEn": "Karnataka Shilpakala Academy",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://shilpakale.sanchaya.net/",
@@ -2223,12 +2544,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "69 books",
+    "detailEn": "Publications of the Karnataka Shilpakala Academy. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "69 books",
+    "sizeKn": "೬೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "arebashe-sanchaya-net",
     "nameKn": "ಕರ್ನಾಟಕ ಅರೆಭಾಷೆ ಅಕಾಡೆಮಿ",
-    "nameEn": "arebashe.sanchaya.net",
+    "nameEn": "Karnataka Arebhashe Academy",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://arebashe.sanchaya.net/",
@@ -2244,12 +2569,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "249 books",
+    "detailEn": "Books of the Karnataka Arebhashe Culture and Literature Academy, digitised by Sanchi Foundation under the Academy's digitisation project.",
+    "sizeEn": "249 books",
+    "sizeKn": "೨೪೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "ondanemaale-sanchaya-net",
     "nameKn": "ಒಂದಾಣೆ ಮಾಲೆ",
-    "nameEn": "ondanemaale.sanchaya.net",
+    "nameEn": "Ondane Maale series",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://ondanemaale.sanchaya.net/",
@@ -2265,12 +2594,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "222 books",
+    "detailEn": "Books of the Ondane Maale series. The page tells of the late Kudpi Vasudeva Shenoy, a Mangaluru journalist, playwright and humorist.",
+    "sizeEn": "222 books",
+    "sizeKn": "೨೨೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "kannadasahityaranga-sanchaya-net",
     "nameKn": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ರಂಗ, ಅಮೆರಿಕ",
-    "nameEn": "kannadasahityaranga.sanchaya.net",
+    "nameEn": "Kannada Sahitya Ranga, USA",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://kannadasahityaranga.sanchaya.net/",
@@ -2286,12 +2619,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "14 books",
+    "detailEn": "Books published by Kannada Sahitya Ranga, USA, gathered for Kannada readers around the world. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "14 books",
+    "sizeKn": "೧೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "dharmathadka-sanchaya-net",
     "nameKn": "ಧರ್ಮತ್ತಡ್ಕ ಗ್ರಾಮ ಗ್ರಂಥಾಲಯ",
-    "nameEn": "dharmathadka.sanchaya.net",
+    "nameEn": "Dharmathadka village library",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://dharmathadka.sanchaya.net/",
@@ -2307,12 +2644,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "22 books",
+    "detailEn": "Books from a village library started in 1976 at Dharmathadka, Manjeshwar taluk, Kasaragod district, Kerala. The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "22 books",
+    "sizeKn": "೨೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "ssacc-sanchaya-net",
     "nameKn": "ಶ್ರೀ ಶಂಕರ ಕಾಲೇಜು ಗ್ರಂಥಾಲಯ, ನವಲಗುಂದ",
-    "nameEn": "ssacc.sanchaya.net",
+    "nameEn": "Shri Shankar College library, Navalgund",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://ssacc.sanchaya.net/",
@@ -2328,12 +2669,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "24 books",
+    "detailEn": "Valuable Kannada books from the library of Shri Shankar Arts and Commerce College, Navalgund.",
+    "sizeEn": "24 books",
+    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "cftri-sanchaya-net",
     "nameKn": "ಸಿಎಸ್‌ಐಆರ್–ಸಿಎಫ್‌ಟಿಆರ್‌ಐ ಗ್ರಂಥಾಲಯ",
-    "nameEn": "cftri.sanchaya.net",
+    "nameEn": "CSIR-CFTRI library",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://cftri.sanchaya.net/",
@@ -2349,12 +2694,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "3,159 books",
+    "detailEn": "Books weeded out of the library of CSIR–Central Food Technological Research Institute, digitised so they stay easy to reach.",
+    "sizeEn": "3,159 books",
+    "sizeKn": "೩೧೫೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "sochara-sanchaya-net",
     "nameKn": "ಸೋಚಾರ, ಸಮುದಾಯ ಆರೋಗ್ಯ",
-    "nameEn": "sochara.sanchaya.net",
+    "nameEn": "SOCHARA, community health",
     "category": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಗ್ರಂಥಾಲಯಗಳು",
     "categoryKey": "inst",
     "url": "https://sochara.sanchaya.net/",
@@ -2370,12 +2719,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "24 books",
+    "detailEn": "Community health resources, digitised together with the Society for Community Health Awareness, Research and Action (SOCHARA). The collection is published by Sanchaya and Sanchi Foundation with Servants of Knowledge (SOK).",
+    "sizeEn": "24 books",
+    "sizeKn": "೨೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "konkani-sanchaya-net",
     "nameKn": "ಕೊಂಕಣಿ ಪುಸ್ತಕಗಳು",
-    "nameEn": "konkani.sanchaya.net",
+    "nameEn": "Konkani books",
     "category": "ಇತರ ಭಾಷೆಗಳು",
     "categoryKey": "langs",
     "url": "https://konkani.sanchaya.net/",
@@ -2391,12 +2744,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "1,614 books",
+    "detailEn": "Digital Konkani books gathered in one place, so they are easy to find and read. Many were scanned by Servants of Knowledge (SOK) with support from the World Konkani Centre in Mangaluru, and some by the Centre itself. The books are in Devanagari, Kannada and Roman scripts and include poetry, drama, biographies, a grammar and a dictionary. The page invites anyone who has books, or can help with the technical work, to join in.",
+    "sizeEn": "1,614 books",
+    "sizeKn": "೧೬೧೪ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "tulu-sanchaya-net",
     "nameKn": "ತುಳು ಪುಸ್ತಕಗಳು",
-    "nameEn": "tulu.sanchaya.net",
+    "nameEn": "Tulu books",
     "category": "ಇತರ ಭಾಷೆಗಳು",
     "categoryKey": "langs",
     "url": "https://tulu.sanchaya.net/",
@@ -2412,12 +2769,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "119 books",
+    "detailEn": "Digital Tulu books gathered in one place, so they are easy to find and read. They include the Koti Chennaya story, Tulu tellings of the Bharata such as Kelinja Bharata, Mandara Ramayana, the Tulu Devi Mahatme, an introduction to the Tulu script, Basel Mission writings and many short lives of Tulu writers and public figures.",
+    "sizeEn": "119 books",
+    "sizeKn": "೧೧೯ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "odia-sanchaya-net",
     "nameKn": "ಒಡಿಯಾ ಪುಸ್ತಕಗಳು",
-    "nameEn": "odia.sanchaya.net",
+    "nameEn": "Odia books",
     "category": "ಇತರ ಭಾಷೆಗಳು",
     "categoryKey": "langs",
     "url": "https://odia.sanchaya.net/",
@@ -2433,12 +2794,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "1,242 books",
+    "detailEn": "Odia books from Internet Archive, gathered in one place.",
+    "sizeEn": "1,242 books",
+    "sizeKn": "೧೨೪೨ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "sindhi-sanchaya-net",
     "nameKn": "ಸಿಂಧಿ ಪುಸ್ತಕಗಳು",
-    "nameEn": "sindhi.sanchaya.net",
+    "nameEn": "Sindhi books",
     "category": "ಇತರ ಭಾಷೆಗಳು",
     "categoryKey": "langs",
     "url": "https://sindhi.sanchaya.net/",
@@ -2454,12 +2819,16 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "2,445 books",
+    "detailEn": "Digitised Sindhi books, gathered for research and education.",
+    "sizeEn": "2,445 books",
+    "sizeKn": "೨೪೪೫ ಪುಸ್ತಕಗಳು"
   },
   {
     "slug": "podcast-sanchaya-net",
     "nameKn": "ಪಾಡ್‌ಕಾಸ್ಟ್ ಸಂಚಯ",
-    "nameEn": "podcast.sanchaya.net",
+    "nameEn": "Podcast Sanchaya",
     "category": "ರೇಡಿಯೋ, ಟಿವಿ, ಸಿನಿಮಾ ಮತ್ತು ಸುದ್ದಿ",
     "categoryKey": "media",
     "url": "https://podcast.sanchaya.net/",
@@ -2475,12 +2844,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Listen to Kannada podcasts",
+    "detailEn": "Kannada podcasts first, then India's favourites."
   },
   {
     "slug": "cinema-sanchaya-net",
     "nameKn": "ಚಿತ್ರ ಸಂಚಯ",
-    "nameEn": "cinema.sanchaya.net",
+    "nameEn": "Chitra Sanchaya",
     "category": "ರೇಡಿಯೋ, ಟಿವಿ, ಸಿನಿಮಾ ಮತ್ತು ಸುದ್ದಿ",
     "categoryKey": "media",
     "url": "https://cinema.sanchaya.net/",
@@ -2496,12 +2867,14 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Watch Kannada films free",
+    "detailEn": "Watch Kannada films free: official uploads from rights holders' YouTube channels and public-domain classics on Internet Archive, and no pirated copies."
   },
   {
     "slug": "news-sanchaya-net",
     "nameKn": "ಸುದ್ದಿ ಸಂಚಯ",
-    "nameEn": "news.sanchaya.net",
+    "nameEn": "Suddi Sanchaya",
     "category": "ರೇಡಿಯೋ, ಟಿವಿ, ಸಿನಿಮಾ ಮತ್ತು ಸುದ್ದಿ",
     "categoryKey": "media",
     "url": "https://news.sanchaya.net/",
@@ -2517,6 +2890,8 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": true
+    "embeddable": true,
+    "summaryEn": "Kannada news headlines in one place",
+    "detailEn": "The latest Kannada news headlines in one place, from Prajavani, Vijay Karnataka, Kannada Prabha, TV9, Public TV and more, each linking to the original story."
   }
 ]
