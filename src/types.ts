@@ -24,6 +24,10 @@ export interface Project {
   summaryEn?: string;
   detailKn?: string;
   image?: string;
+  desktopImage?: string;
+  mobileImage?: string;
+  capturedAt?: string;
+  captureSource?: string;
   sourceUrl?: string;
   ownership?: 'verified-sanchaya-domain' | 'verified-open-source-resource' | 'partner-resource' | 'review-required';
   sourceLicense?: string;

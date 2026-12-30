@@ -10,7 +10,11 @@
     "summaryEn": "An open research platform for searching and studying Vachana literature.",
     "featured": true,
     "ownership": "verified-sanchaya-domain",
-    "status": "unverified-live-status"
+    "status": "unverified-live-status",
+    "desktopImage": "/project-captures/vachana-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/vachana-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:40.478Z",
+    "captureSource": "https://vachana.sanchaya.net/"
   },
   {
     "slug": "daasa-sanchaya",
@@ -23,7 +27,11 @@
     "summaryEn": "A searchable corpus of Dasa literature for readers and researchers.",
     "featured": true,
     "ownership": "verified-sanchaya-domain",
-    "status": "unverified-live-status"
+    "status": "unverified-live-status",
+    "desktopImage": "/project-captures/daasa-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/daasa-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:45.835Z",
+    "captureSource": "https://daasa.sanchaya.net/"
   },
   {
     "slug": "pustaka-sanchaya",
@@ -36,7 +44,11 @@
     "summaryEn": "A discovery index for openly accessible digitised Kannada books.",
     "featured": true,
     "ownership": "verified-sanchaya-domain",
-    "status": "unverified-live-status"
+    "status": "unverified-live-status",
+    "desktopImage": "/project-captures/pustaka-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/pustaka-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:51.417Z",
+    "captureSource": "https://pustaka.sanchaya.net/"
   },
   {
     "slug": "fonts-sanchaya",
@@ -52,7 +64,11 @@
     "status": "unverified-live-status",
     "aliases": [
       "karnata-kittel"
-    ]
+    ],
+    "desktopImage": "/project-captures/fonts-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/fonts-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:47:58.190Z",
+    "captureSource": "https://fonts.sanchaya.net/"
   },
   {
     "slug": "digital-sanchaya",
@@ -65,7 +81,11 @@
     "summaryEn": "Open access to digitised books and cultural collections.",
     "featured": true,
     "ownership": "verified-sanchaya-domain",
-    "status": "unverified-live-status"
+    "status": "unverified-live-status",
+    "desktopImage": "/project-captures/digital-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/digital-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:08.961Z",
+    "captureSource": "https://digital.sanchaya.net/"
   },
   {
     "slug": "patrike-sanchaya",
@@ -105,7 +125,11 @@
     "sourceUrl": "https://classicalkannada.org/sanchaya/",
     "status": "unverified-live-status",
     "featured": true,
-    "ownership": "verified-sanchaya-domain"
+    "ownership": "verified-sanchaya-domain",
+    "desktopImage": "/project-captures/bhasha-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/bhasha-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:18.441Z",
+    "captureSource": "https://bhasha.sanchaya.net/"
   },
   {
     "slug": "radio-sanchaya",
@@ -161,7 +185,11 @@
     "sourceUrl": "https://classicalkannada.org/sanchaya/",
     "status": "unverified-live-status",
     "featured": true,
-    "ownership": "verified-sanchaya-domain"
+    "ownership": "verified-sanchaya-domain",
+    "desktopImage": "/project-captures/pada-sanchaya-desktop.webp",
+    "mobileImage": "/project-captures/pada-sanchaya-mobile.webp",
+    "capturedAt": "2026-12-28T17:48:24.238Z",
+    "captureSource": "https://pada.sanchaya.net/"
   },
   {
     "slug": "karnata-sanchaya",
