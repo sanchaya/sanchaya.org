@@ -2905,14 +2905,14 @@
     "summaryEn": "Classical Kannada literature, from the Halmidi stone to the Haridasas, in one search",
     "detailKn": "ಅಭಿಜಾತ ಕನ್ನಡ ಸಾಹಿತ್ಯದ ಕೃತಿಗಳು, ಕವಿಗಳು ಮತ್ತು ಶಾಸನಗಳನ್ನು ಹುಡುಕಾಟ, ಕಾಲರೇಖೆ ಮತ್ತು ನಕ್ಷೆಯ ಮೂಲಕ ತೋರಿಸುವ ತಾಣ. ಕೆಲವು ಕೃತಿಗಳನ್ನು ಅಲ್ಲೇ ಓದಬಹುದು.",
     "detailEn": "Finds the works, poets and inscriptions of classical Kannada by search, timeline and map. Some works can be read on the site itself.",
-    "image": "/project-images/classical-kannada-sanchaya.webp",
-    "imageSource": "https://classicalkannada.org/",
-    "imageKind": "site-screenshot",
+    "desktopImage": "/project-captures/classical-kannada-sanchaya-desktop.webp",
+    "capturedAt": "2026-12-30T16:00:00.000Z",
+    "captureSource": "https://classicalkannada.org/",
     "ownership": "verified-sanchaya-domain",
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
     "aliases": []
   },
@@ -2931,7 +2931,7 @@
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
     "aliases": []
   },
@@ -2950,7 +2950,7 @@
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
     "aliases": []
   },
@@ -2965,14 +2965,14 @@
     "summaryEn": "Turns scanned Kannada pages into text, on your own device",
     "detailKn": "ಸ್ಕ್ಯಾನ್ ಚಿತ್ರ ಅಥವಾ ಪಿಡಿಎಫ್‌ನಲ್ಲಿರುವ ಕನ್ನಡವನ್ನು ನಕಲಿಸಬಹುದಾದ, ಹುಡುಕಬಹುದಾದ ಪಠ್ಯವಾಗಿಸುವ ಮುಕ್ತ ತಂತ್ರಾಂಶ. ಸಂಚಯ ತರಬೇತಿ ನೀಡಿದ ಚಿಕ್ಕ ಮಾದರಿ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ನಡೆಯುತ್ತದೆ.",
     "detailEn": "Open-source software that turns Kannada in a scanned image or PDF into text you can copy and search. It runs a small model, trained by Sanchaya, inside the browser.",
-    "image": "/project-images/kannada-oduga.webp",
-    "imageSource": "https://sanchaya.github.io/kannada-line-ocr/",
-    "imageKind": "site-screenshot",
+    "desktopImage": "/project-captures/kannada-oduga-desktop.webp",
+    "capturedAt": "2026-12-30T16:00:00.000Z",
+    "captureSource": "https://sanchaya.github.io/kannada-line-ocr/",
     "ownership": "verified-sanchaya-domain",
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
     "aliases": []
   },
@@ -2987,14 +2987,14 @@
     "summaryEn": "Five Kannada word games",
     "detailKn": "ಪದ ಪತ್ತೆ, ಪದದ ಬಗೆ, ಪದ ಜೋಡಣೆ, ಒತ್ತಕ್ಷರ ಆಟ ಮತ್ತು ಪದ ಸರಪಳಿ. ಆಟದ ಉತ್ತರಗಳು ಮುಕ್ತ ಕನ್ನಡ ಪದಪಟ್ಟಿ ಮತ್ತು ಓಸಿಆರ್ ಬೆಳೆಸಲು ನೆರವಾಗುತ್ತವೆ.",
     "detailEn": "Find the word, word kinds, word scramble, an ottakshara puzzle and word chain. The answers help grow open Kannada word lists and Sanchaya’s Kannada OCR.",
-    "image": "/project-images/moju-sanchaya.webp",
-    "imageSource": "https://sanchaya.github.io/moju-sanchaya/",
-    "imageKind": "site-screenshot",
+    "desktopImage": "/project-captures/moju-sanchaya-desktop.webp",
+    "capturedAt": "2026-12-30T16:00:00.000Z",
+    "captureSource": "https://sanchaya.github.io/moju-sanchaya/",
     "ownership": "verified-sanchaya-domain",
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true,
     "aliases": []
   },
@@ -3009,9 +3009,9 @@
     "summaryEn": "Type Kannada with word suggestions",
     "detailKn": "ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ ಯೂನಿಕೋಡ್ ಪಠ್ಯ ಪಡೆಯಿರಿ. ಟ್ಯಾಬ್ ಅಥವಾ ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಆರಿಸಬಹುದಾದ ಪದ ಸಲಹೆಗಳಿವೆ.",
     "detailEn": "Type Kannada in the browser and get Unicode text, with word suggestions you can pick with the Tab or arrow keys.",
-    "image": "/project-images/kannada-keyboard.webp",
-    "imageSource": "https://sanchaya.github.io/karnata-keyboard/",
-    "imageKind": "site-screenshot",
+    "desktopImage": "/project-captures/kannada-keyboard-desktop.webp",
+    "capturedAt": "2026-12-30T16:00:00.000Z",
+    "captureSource": "https://sanchaya.github.io/karnata-keyboard/",
     "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-karnata-keyboard/",
     "aliases": [
       "sanchaya-github-io-karnata-keyboard"
@@ -3020,7 +3020,7 @@
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true
   },
   {
@@ -3034,9 +3034,9 @@
     "summaryEn": "Checks the Unicode coverage and shaping of Kannada fonts",
     "detailKn": "ಕನ್ನಡ ಅಕ್ಷರರೂಪದ ಯೂನಿಕೋಡ್ ವ್ಯಾಪ್ತಿ, ಓಪನ್‌ಟೈಪ್ ಜೋಡಣೆ ನಿಯಮಗಳು (GSUB, GPOS), ಅಳತೆಗಳು ಮತ್ತು ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
     "detailEn": "Checks a Kannada font’s Unicode coverage, OpenType shaping (GSUB and GPOS), metrics and metadata.",
-    "image": "/project-images/font-quality-inspector.webp",
-    "imageSource": "https://sanchaya.github.io/font-quality-inspector/",
-    "imageKind": "site-screenshot",
+    "desktopImage": "/project-captures/font-quality-inspector-desktop.webp",
+    "capturedAt": "2026-12-30T16:00:00.000Z",
+    "captureSource": "https://sanchaya.github.io/font-quality-inspector/",
     "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-font-quality-inspector/",
     "aliases": [
       "sanchaya-github-io-font-quality-inspector"
@@ -3045,7 +3045,7 @@
     "status": "unverified-live-status",
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-30T16:10:43.881Z",
+    "lastChecked": "2026-12-30T16:11:42.163Z",
     "embeddable": true
   }
 ]
