@@ -1,0 +1,30 @@
+---
+import briefs from '../data/project-briefs.json';
+import terms from '../data/brief-terms.json';
+import type { Project, Brief } from '../types';
+const { project: p, lang = 'kn' } = Astro.props as { project: Project; lang?: 'kn' | 'en' };
+const en = lang === 'en', at = en ? 0 : 1;
+const brief: Brief = (briefs as Record<string, Brief>)[p.slug] || {};
+const text = (x: { en: string; kn: string }) => en ? x.en : x.kn;
+const name = (group: Record<string, string[]>, key: string) => group[key][at];
+const about = en ? brief.aboutEn : brief.aboutKn;
+const size = en ? p.sizeEn : p.sizeKn;
+const facts = [
+  ...(size ? [[en ? 'Size' : 'ಗಾತ್ರ', size]] : []),
+  ...(p.categoryKey === 'mags' ? [[en ? 'Type' : 'ಸ್ವರೂಪ', en ? p.summaryEn : p.summaryKn]] : []),
+  ...(brief.facts || []).map(f => [name(terms.labels, f.label), text(f)]),
+];
+const own = brief.uses || [];
+const shared = (terms.shared as Record<string, NonNullable<Brief['uses']>>)[p.categoryKey || ''] || [];
+const uses = [...own, ...shared.filter(u => !own.some(o => o.who === u.who))];  // a project's own note replaces the shared one
+const catalogue = p.sourceUrl && (en ? p.sourceUrl.replace('.org/', '.org/en/') : p.sourceUrl);
+const sources = [...(catalogue ? [{ title: en ? 'Classical Kannada catalogue' : 'ಅಭಿಜಾತ ಕನ್ನಡ ಸಂಚಯದ ಪರಿವಿಡಿ', url: catalogue }] : []), ...(brief.sources || [])];
+---
+<h2>{en ? 'About the project' : 'ಯೋಜನೆಯ ಪರಿಚಯ'}</h2>
+<p>{en ? p.detailEn || p.summaryEn : p.detailKn || p.summaryKn}</p>
+{about && <p>{about}</p>}
+{facts.length > 0 && <><h2>{en ? 'Data points' : 'ಮುಖ್ಯ ಮಾಹಿತಿ'}</h2>
+<dl class="project-facts">{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl></>}
+<h2>{en ? 'Who can use it, and how' : 'ಯಾರು, ಹೇಗೆ ಬಳಸಬಹುದು?'}</h2>
+<ul class="project-uses">{uses.map(u => <li><strong>{name(terms.audiences, u.who)}</strong> {text(u)}</li>)}</ul>
+{sources.length > 0 && <p class="project-sources">{en ? 'Information as listed in December 2026. Sources: ' : 'ಮಾಹಿತಿ ಡಿಸೆಂಬರ್ ೨೦೨೬ರಲ್ಲಿ ಇದ್ದಂತೆ. ಆಕರಗಳು: '}{sources.map((s, i) => <>{i > 0 && ', '}<a href={s.url}>{s.title}</a></>)}.</p>}

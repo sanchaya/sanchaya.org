@@ -1,0 +1,2413 @@
+{
+ "vachana-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "More than 20,929 vachanas",
+    "kn": "೨೦,೯೨೯ಕ್ಕೂ ಹೆಚ್ಚು ವಚನಗಳು"
+   },
+   {
+    "label": "people",
+    "en": "249 vachanakaras: 218 men and 31 women",
+    "kn": "೨೪೯ ವಚನಕಾರರು: ೨೧೮ ಪುರುಷರು, ೩೧ ಮಹಿಳೆಯರು"
+   },
+   {
+    "label": "tools",
+    "en": "Word and poet search, glossary, N-gram view, saved vachanas",
+    "kn": "ಪದ ಮತ್ತು ವಚನಕಾರರ ಹುಡುಕಾಟ, ಪದಕೋಶ, ಎನ್-ಗ್ರಾಂ, ಉಳಿಸಿದ ವಚನಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Follow a word through the whole corpus: each word links to every vachana and poet that uses it, and an N-gram view and glossary are built in.",
+    "kn": "ಒಂದು ಪದವನ್ನು ಇಡೀ ಸಂಗ್ರಹದಲ್ಲಿ ಹಿಂಬಾಲಿಸಿ: ಪ್ರತಿ ಪದವೂ ಅದನ್ನು ಬಳಸಿದ ವಚನ ಮತ್ತು ವಚನಕಾರರಿಗೆ ಕೊಂಡಿ ಹೊಂದಿದೆ. ಎನ್-ಗ್ರಾಂ ನೋಟ ಮತ್ತು ಪದಕೋಶವೂ ಇವೆ."
+   },
+   {
+    "who": "teacher",
+    "en": "Prepare a lesson on one poet, such as Akkamahadevi or Allamaprabhu, or compare how several poets treat one idea.",
+    "kn": "ಅಕ್ಕಮಹಾದೇವಿ ಅಥವಾ ಅಲ್ಲಮಪ್ರಭುವಿನಂಥ ಒಬ್ಬ ವಚನಕಾರರ ಕುರಿತು ಪಾಠ ಸಿದ್ಧಪಡಿಸಿ, ಅಥವಾ ಒಂದೇ ವಿಚಾರವನ್ನು ಹಲವರು ಹೇಗೆ ಹೇಳಿದ್ದಾರೆಂದು ಹೋಲಿಸಿ."
+   },
+   {
+    "who": "reader",
+    "en": "Look up a half-remembered line, read it in full and save the vachanas you want to return to.",
+    "kn": "ಅರ್ಧ ನೆನಪಿರುವ ಸಾಲನ್ನು ಹುಡುಕಿ ಪೂರ್ಣ ವಚನ ಓದಿ, ಮತ್ತೆ ಬೇಕಾದವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Vachana Sanchaya",
+    "url": "https://vachana.sanchaya.net/"
+   }
+  ]
+ },
+ "daasa-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "About 13,900 keertanes",
+    "kn": "ಸುಮಾರು ೧೩,೯೦೦ ಕೀರ್ತನೆಗಳು"
+   },
+   {
+    "label": "tools",
+    "en": "Browse by letter, full-text search, poet index",
+    "kn": "ಅಕ್ಷರವಾರು ನೋಟ, ಪೂರ್ಣ ಪಠ್ಯ ಹುಡುಕಾಟ, ದಾಸರ ಸೂಚಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Singers can find the full text of a keertane by its first letter, its words or its composer.",
+    "kn": "ಗಾಯಕರು ಕೀರ್ತನೆಯ ಪೂರ್ಣ ಪಠ್ಯವನ್ನು ಮೊದಲ ಅಕ್ಷರ, ಪದ ಅಥವಾ ದಾಸರ ಹೆಸರಿನಿಂದ ಹುಡುಕಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Compare themes and vocabulary across the Haridasa poets with full-text search.",
+    "kn": "ಪೂರ್ಣ ಪಠ್ಯ ಹುಡುಕಾಟದಿಂದ ಹರಿದಾಸರ ವಿಷಯ ಮತ್ತು ಪದಬಳಕೆಯನ್ನು ಹೋಲಿಸಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Pick keertanes by one poet for a class on Dasa literature.",
+    "kn": "ದಾಸ ಸಾಹಿತ್ಯದ ಪಾಠಕ್ಕೆ ಒಬ್ಬ ದಾಸರ ಕೀರ್ತನೆಗಳನ್ನು ಆರಿಸಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "pustaka-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "122,029 books",
+    "kn": "೧,೨೨,೦೨೯ ಪುಸ್ತಕಗಳು"
+   },
+   {
+    "label": "people",
+    "en": "40,144 authors and 13,516 publishers",
+    "kn": "೪೦,೧೪೪ ಲೇಖಕರು, ೧೩,೫೧೬ ಪ್ರಕಾಶಕರು"
+   },
+   {
+    "label": "scope",
+    "en": "2,966 categories from 33 sources; year known for 62,624 books",
+    "kn": "೩೩ ಮೂಲಗಳಿಂದ ೨,೯೬೬ ವಿಭಾಗಗಳು; ೬೨,೬೨೪ ಪುಸ್ತಕಗಳ ಇಸವಿ ಲಭ್ಯ"
+   },
+   {
+    "label": "licence",
+    "en": "Crowdsourced data is meant to be shared under Creative Commons",
+    "kn": "ಸಮುದಾಯ ಸೇರಿಸಿದ ಮಾಹಿತಿ ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ ಪರವಾನಗಿಯಲ್ಲಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Search by title, author or publisher to see whether a Kannada book can be read online or bought.",
+    "kn": "ಶೀರ್ಷಿಕೆ, ಲೇಖಕ ಅಥವಾ ಪ್ರಕಾಶಕರ ಹೆಸರಿನಿಂದ ಹುಡುಕಿ, ಪುಸ್ತಕ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಓದಲು ಅಥವಾ ಕೊಳ್ಳಲು ಸಿಗುತ್ತದೆಯೇ ನೋಡಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Build a bibliography, or study Kannada publishing by year, author, publisher and category.",
+    "kn": "ಗ್ರಂಥಸೂಚಿ ತಯಾರಿಸಿ, ಅಥವಾ ಕನ್ನಡ ಪ್ರಕಟಣೆಯನ್ನು ಇಸವಿ, ಲೇಖಕ, ಪ್ರಕಾಶಕ ಮತ್ತು ವಿಭಾಗವಾರು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "library",
+    "en": "Compare your holdings with the index, and help fill in missing details.",
+    "kn": "ನಿಮ್ಮ ಸಂಗ್ರಹವನ್ನು ಪರಿವಿಡಿಯೊಂದಿಗೆ ಹೋಲಿಸಿ, ಬಿಟ್ಟುಹೋದ ಮಾಹಿತಿ ಸೇರಿಸಲು ನೆರವಾಗಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Pustaka Sanchaya",
+    "url": "https://pustaka.sanchaya.net/"
+   }
+  ]
+ },
+ "fonts-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "69 font families in 1,402 styles",
+    "kn": "೬೯ ಫಾಂಟ್ ಕುಟುಂಬಗಳು, ೧,೪೦೨ ಶೈಲಿಗಳು"
+   },
+   {
+    "label": "licence",
+    "en": "38 are free and open source; each font shows its own licence",
+    "kn": "೩೮ ಮುಕ್ತ ಮತ್ತು ಉಚಿತ; ಪ್ರತಿ ಫಾಂಟ್‌ನ ಪರವಾನಗಿ ತಾಣದಲ್ಲಿದೆ"
+   },
+   {
+    "label": "scope",
+    "en": "Sanchaya Type Foundry revivals, including Karnata F Kittel and Karnata German Mission Press",
+    "kn": "ಕರ್ನಾಟ ಎಫ್ ಕಿಟೆಲ್, ಕರ್ನಾಟ ಜರ್ಮನ್ ಮಿಷನ್ ಪ್ರೆಸ್ ಸೇರಿದಂತೆ ಸಂಚಯ ಟೈಪ್ ಫೌಂಡ್ರಿಯ ಅಕ್ಷರರೂಪಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "designer",
+    "en": "Type your own text to see it in every font, then compare families and check each licence.",
+    "kn": "ನಿಮ್ಮ ಪಠ್ಯವನ್ನು ಎಲ್ಲ ಅಕ್ಷರರೂಪಗಳಲ್ಲಿ ನೋಡಿ, ಹೋಲಿಸಿ, ಪ್ರತಿಯೊಂದರ ಪರವಾನಗಿ ತಿಳಿಯಿರಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Use the free Kannada fonts on a website through the font CDN.",
+    "kn": "ಫಾಂಟ್ ಸಿಡಿಎನ್ ಮೂಲಕ ಉಚಿತ ಕನ್ನಡ ಅಕ್ಷರರೂಪಗಳನ್ನು ನಿಮ್ಮ ಜಾಲತಾಣದಲ್ಲಿ ಬಳಸಿ."
+   },
+   {
+    "who": "publisher",
+    "en": "Set books in revival typefaces based on historical Kannada presses.",
+    "kn": "ಹಳೆಯ ಕನ್ನಡ ಮುದ್ರಣಾಲಯಗಳ ಶೈಲಿಯಿಂದ ರೂಪಿಸಿದ ಅಕ್ಷರರೂಪಗಳಲ್ಲಿ ಪುಸ್ತಕ ಮುದ್ರಿಸಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fonts Sanchaya",
+    "url": "https://fonts.sanchaya.net/"
+   }
+  ]
+ },
+ "digital-sanchaya": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "Servants of Knowledge (SOK)",
+    "kn": "ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್ (SOK)"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Browse Kannada books that have already been digitised and are free to open.",
+    "kn": "ಈಗಾಗಲೇ ಡಿಜಿಟಲೀಕರಿಸಿದ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ನೋಡಿ, ತೆರೆದು ಓದಿ."
+   },
+   {
+    "who": "library",
+    "en": "Check whether a title has already been digitised before planning to scan your own copy.",
+    "kn": "ನಿಮ್ಮ ಪ್ರತಿಯನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡುವ ಮೊದಲು ಅದು ಈಗಾಗಲೇ ಡಿಜಿಟಲೀಕರಣಗೊಂಡಿದೆಯೇ ಎಂದು ನೋಡಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Use it as a starting point for books that are hard to find in print.",
+    "kn": "ಮುದ್ರಣದಲ್ಲಿ ಸಿಗದ ಪುಸ್ತಕಗಳ ಹುಡುಕಾಟವನ್ನು ಇಲ್ಲಿಂದ ಆರಂಭಿಸಿ."
+   }
+  ]
+ },
+ "patrike-sanchaya": {
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Start here when you do not know which magazine archive holds an issue.",
+    "kn": "ಸಂಚಿಕೆ ಯಾವ ಪತ್ರಿಕಾ ಸಂಗ್ರಹದಲ್ಲಿದೆ ಎಂದು ತಿಳಿಯದಿದ್ದರೆ ಇಲ್ಲಿಂದ ಆರಂಭಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Move between several Kannada periodicals while studying one period.",
+    "kn": "ಒಂದು ಕಾಲಘಟ್ಟದ ಅಧ್ಯಯನದಲ್ಲಿ ಹಲವು ಕನ್ನಡ ನಿಯತಕಾಲಿಕೆಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Find past magazines for background to a current story.",
+    "kn": "ಇಂದಿನ ಸುದ್ದಿಯ ಹಿನ್ನೆಲೆಗಾಗಿ ಹಳೆಯ ಪತ್ರಿಕೆಗಳನ್ನು ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "archives-sanchaya": {
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Look for the collections of an author, artist or institution.",
+    "kn": "ಲೇಖಕ, ಕಲಾವಿದ ಅಥವಾ ಸಂಸ್ಥೆಯ ಸಂಗ್ರಹಗಳನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "library",
+    "en": "Institutions and families can see how a collection might be presented online.",
+    "kn": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು ತಮ್ಮ ಸಂಗ್ರಹ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಹೇಗಿರಬಹುದು ಎಂದು ನೋಡಬಹುದು."
+   },
+   {
+    "who": "student",
+    "en": "Find primary material for a project on Karnataka’s cultural figures.",
+    "kn": "ಕರ್ನಾಟಕದ ಸಾಂಸ್ಕೃತಿಕ ವ್ಯಕ್ತಿಗಳ ಕುರಿತ ಯೋಜನೆಗೆ ಮೂಲ ಸಾಮಗ್ರಿ ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "bhasha-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "About 8,000 languages and 13,000 dialects and varieties",
+    "kn": "ಸುಮಾರು ೮,೦೦೦ ಭಾಷೆಗಳು ಮತ್ತು ೧೩,೦೦೦ ಉಪಭಾಷೆಗಳು"
+   },
+   {
+    "label": "tools",
+    "en": "Map, filters, recordings, cited sources",
+    "kn": "ನಕ್ಷೆ, ಸೋಸುಗಳು, ಧ್ವನಿಮುದ್ರಣಗಳು, ಆಕರಗಳ ಉಲ್ಲೇಖ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Find a language on the map, listen to a recording and see where it is spoken.",
+    "kn": "ನಕ್ಷೆಯಲ್ಲಿ ಒಂದು ಭಾಷೆಯನ್ನು ಹುಡುಕಿ, ಧ್ವನಿಮುದ್ರಣ ಕೇಳಿ, ಅದು ಎಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿದೆ ನೋಡಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Filter languages and dialects, then follow the cited sources.",
+    "kn": "ಭಾಷೆ ಮತ್ತು ಉಪಭಾಷೆಗಳನ್ನು ಸೋಸಿ, ಉಲ್ಲೇಖಿಸಿದ ಆಕರಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Teach linguistic diversity and language loss with a map instead of a list.",
+    "kn": "ಭಾಷಾ ವೈವಿಧ್ಯ ಮತ್ತು ಭಾಷೆಗಳ ಅಳಿವನ್ನು ನಕ್ಷೆಯ ಮೂಲಕ ಪಾಠ ಮಾಡಿ."
+   }
+  ]
+ },
+ "radio-sanchaya": {
+  "uses": [
+   {
+    "who": "public",
+    "en": "Listen to Kannada and Karnataka stations without a radio set.",
+    "kn": "ರೇಡಿಯೋ ಪೆಟ್ಟಿಗೆ ಇಲ್ಲದೆಯೇ ಕನ್ನಡ ಮತ್ತು ಕರ್ನಾಟಕದ ಕೇಂದ್ರಗಳನ್ನು ಆಲಿಸಿ."
+   },
+   {
+    "who": "diaspora",
+    "en": "Keep up with Kannada radio from anywhere with a browser.",
+    "kn": "ಎಲ್ಲಿದ್ದರೂ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಕನ್ನಡ ರೇಡಿಯೋ ಕೇಳಿ."
+   },
+   {
+    "who": "learner",
+    "en": "Train your ear with spoken Kannada.",
+    "kn": "ಮಾತಿನ ಕನ್ನಡ ಕೇಳಿ ಕಿವಿಯನ್ನು ಪಳಗಿಸಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "tv-sanchaya": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Kannada channels first, then India and the world",
+    "kn": "ಮೊದಲು ಕನ್ನಡ, ನಂತರ ಭಾರತ ಮತ್ತು ಜಗತ್ತಿನ ವಾಹಿನಿಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Open free Kannada channels from one page.",
+    "kn": "ಉಚಿತ ಕನ್ನಡ ವಾಹಿನಿಗಳನ್ನು ಒಂದೇ ಪುಟದಿಂದ ತೆರೆಯಿರಿ."
+   },
+   {
+    "who": "diaspora",
+    "en": "Watch Kannada television live from outside Karnataka.",
+    "kn": "ಕರ್ನಾಟಕದ ಹೊರಗಿನಿಂದಲೂ ಕನ್ನಡ ಟಿವಿ ನೇರವಾಗಿ ನೋಡಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Follow several news channels while a story develops.",
+    "kn": "ಸುದ್ದಿ ಬೆಳೆಯುತ್ತಿರುವಾಗ ಹಲವು ವಾಹಿನಿಗಳನ್ನು ಗಮನಿಸಿ."
+   }
+  ]
+ },
+ "panchama-sanchaya": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Karnataka Sahitya Academy",
+    "kn": "ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Follow new writing and criticism in the Academy’s journal.",
+    "kn": "ಅಕಾಡೆಮಿಯ ಪತ್ರಿಕೆಯಲ್ಲಿ ಸಾಹಿತ್ಯ ಮತ್ತು ವಿಮರ್ಶೆಯನ್ನು ಅನುಸರಿಸಿ."
+   }
+  ]
+ },
+ "pada-sanchaya": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "More than 100 Kannada dictionaries",
+    "kn": "೧೦೦ಕ್ಕೂ ಹೆಚ್ಚು ಕನ್ನಡ ನಿಘಂಟುಗಳು"
+   },
+   {
+    "label": "scope",
+    "en": "Also Kannada Wiktionary and words added by the community",
+    "kn": "ಕನ್ನಡ ವಿಕ್ಷನರಿ ಮತ್ತು ಸಮುದಾಯ ಸೇರಿಸಿದ ಪದಗಳೂ ಇವೆ"
+   },
+   {
+    "label": "licence",
+    "en": "Shown for each dictionary where available",
+    "kn": "ಲಭ್ಯವಿರುವ ಕಡೆ ಪ್ರತಿ ನಿಘಂಟಿನ ಪರವಾನಗಿ ತೋರಿಸಲಾಗುತ್ತದೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Check meaning, usage and alternatives in many dictionaries with one search.",
+    "kn": "ಒಂದೇ ಹುಡುಕಾಟದಲ್ಲಿ ಹಲವು ನಿಘಂಟುಗಳ ಅರ್ಥ, ಬಳಕೆ ಮತ್ತು ಪರ್ಯಾಯ ಪದಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Look up unfamiliar words from textbooks and older literature.",
+    "kn": "ಪಠ್ಯಪುಸ್ತಕ ಮತ್ತು ಹಳೆಯ ಸಾಹಿತ್ಯದ ಅಪರಿಚಿತ ಪದಗಳ ಅರ್ಥ ಹುಡುಕಿ."
+   },
+   {
+    "who": "volunteer",
+    "en": "Add words to the community dictionary, or help rights holders share a dictionary.",
+    "kn": "ಸಮುದಾಯ ನಿಘಂಟಿಗೆ ಪದ ಸೇರಿಸಿ, ಅಥವಾ ನಿಘಂಟುಗಳ ಹಕ್ಕುದಾರರನ್ನು ಸಂಪರ್ಕಿಸಲು ನೆರವಾಗಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Pada Sanchaya",
+    "url": "https://pada.sanchaya.net/about"
+   }
+  ]
+ },
+ "karnata-sanchaya": {
+  "facts": [
+   {
+    "label": "languages",
+    "en": "Kannada and English",
+    "kn": "ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್"
+   },
+   {
+    "label": "scope",
+    "en": "Kingdoms, people, inscriptions, literature, heritage and districts",
+    "kn": "ರಾಜವಂಶ, ವ್ಯಕ್ತಿ, ಶಾಸನ, ಸಾಹಿತ್ಯ, ಪರಂಪರೆ ಮತ್ತು ಜಿಲ್ಲೆಗಳು"
+   },
+   {
+    "label": "tools",
+    "en": "Maps, timelines, learning games",
+    "kn": "ನಕ್ಷೆ, ಕಾಲರೇಖೆ, ಕಲಿಕೆಯ ಆಟಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Learn Karnataka’s history through maps, timelines and games.",
+    "kn": "ನಕ್ಷೆ, ಕಾಲರೇಖೆ ಮತ್ತು ಆಟಗಳ ಮೂಲಕ ಕರ್ನಾಟಕದ ಇತಿಹಾಸ ಕಲಿಯಿರಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Show a kingdom’s extent, its rulers and its inscriptions together in a history class.",
+    "kn": "ಇತಿಹಾಸ ತರಗತಿಯಲ್ಲಿ ಒಂದು ರಾಜ್ಯದ ವ್ಯಾಪ್ತಿ, ಅರಸರು ಮತ್ತು ಶಾಸನಗಳನ್ನು ಒಟ್ಟಿಗೆ ತೋರಿಸಿ."
+   },
+   {
+    "who": "public",
+    "en": "Explore the history and heritage of your own district, or plan a heritage visit.",
+    "kn": "ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಇತಿಹಾಸ ಮತ್ತು ಪರಂಪರೆ ತಿಳಿಯಿರಿ, ಪ್ರವಾಸ ಯೋಜಿಸಿ."
+   }
+  ]
+ },
+ "kagga-sanchaya-net": {
+  "facts": [
+   {
+    "label": "people",
+    "en": "D. V. Gundappa",
+    "kn": "ಡಿ. ವಿ. ಗುಂಡಪ್ಪ"
+   },
+   {
+    "label": "tools",
+    "en": "Daily verse, sections, keyword research, glossary",
+    "kn": "ದಿನದ ಪದ್ಯ, ವಿಭಾಗಗಳು, ಕೀಲಿಪದ ಸಂಶೋಧನೆ, ಪದಕೋಶ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Start the day with one verse of the Mankutimmana Kagga.",
+    "kn": "ಮಂಕುತಿಮ್ಮನ ಕಗ್ಗದ ಒಂದು ಪದ್ಯದೊಂದಿಗೆ ದಿನ ಆರಂಭಿಸಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Search by keyword to find the right verse for a talk or an article.",
+    "kn": "ಭಾಷಣ ಅಥವಾ ಲೇಖನಕ್ಕೆ ಹೊಂದುವ ಪದ್ಯವನ್ನು ಕೀಲಿಪದದಿಂದ ಹುಡುಕಿ."
+   },
+   {
+    "who": "student",
+    "en": "Use the glossary to understand difficult words in the verses.",
+    "kn": "ಪದ್ಯಗಳ ಕಠಿಣ ಪದಗಳನ್ನು ಪದಕೋಶದ ನೆರವಿನಿಂದ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "kittel-sanchaya-net": {
+  "facts": [
+   {
+    "label": "people",
+    "en": "Ferdinand Kittel (1832–1903)",
+    "kn": "ಫರ್ಡಿನಾಂಡ್ ಕಿಟೆಲ್ (೧೮೩೨–೧೯೦೩)"
+   },
+   {
+    "label": "works",
+    "en": "Dictionary of about 70,000 entries, 1894",
+    "kn": "ಸುಮಾರು ೭೦,೦೦೦ ಪದಗಳ ನಿಘಂಟು, ೧೮೯೪"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study the making of the 1894 Kannada–English dictionary and trace Kittel’s other publications.",
+    "kn": "೧೮೯೪ರ ಕನ್ನಡ–ಇಂಗ್ಲಿಷ್ ನಿಘಂಟಿನ ರಚನೆ ಮತ್ತು ಕಿಟೆಲ್ ಅವರ ಇತರ ಪ್ರಕಟಣೆಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Prepare a project on Kittel’s life in Mangaluru, Madikeri and Dharwad.",
+    "kn": "ಮಂಗಳೂರು, ಮಡಿಕೇರಿ ಮತ್ತು ಧಾರವಾಡಗಳಲ್ಲಿ ಕಿಟೆಲ್ ಅವರ ಬದುಕಿನ ಕುರಿತು ಯೋಜನಾ ವರದಿ ತಯಾರಿಸಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Check dates and works before writing about him.",
+    "kn": "ಅವರ ಕುರಿತು ಬರೆಯುವ ಮೊದಲು ಇಸವಿ ಮತ್ತು ಕೃತಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+   }
+  ]
+ },
+ "converter-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Nudi, Baraha, ShreeLipi, Prakashak, Akruti and others, both ways",
+    "kn": "ನುಡಿ, ಬರಹ, ಶ್ರೀಲಿಪಿ, ಪ್ರಕಾಶಕ್, ಆಕೃತಿ ಮೊದಲಾದವು, ಎರಡೂ ದಿಕ್ಕಿನಲ್ಲಿ"
+   },
+   {
+    "label": "privacy",
+    "en": "Runs in your browser",
+    "kn": "ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ನಡೆಯುತ್ತದೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "publisher",
+    "en": "Move old manuscripts typed in Nudi, Baraha or ShreeLipi to Unicode without retyping.",
+    "kn": "ನುಡಿ, ಬರಹ ಅಥವಾ ಶ್ರೀಲಿಪಿಯಲ್ಲಿರುವ ಹಳೆಯ ಹಸ್ತಪ್ರತಿಗಳನ್ನು ಮತ್ತೆ ಟೈಪ್ ಮಾಡದೆ ಯೂನಿಕೋಡ್‌ಗೆ ತನ್ನಿ."
+   },
+   {
+    "who": "office",
+    "en": "Make old office documents searchable and ready for the web.",
+    "kn": "ಹಳೆಯ ಕಚೇರಿ ದಾಖಲೆಗಳನ್ನು ಹುಡುಕಬಹುದಾದಂತೆ ಮತ್ತು ಜಾಲತಾಣಕ್ಕೆ ಸಿದ್ಧವಾಗಿಸಿ."
+   },
+   {
+    "who": "designer",
+    "en": "Convert Unicode text back for page layout software that still needs an older font.",
+    "kn": "ಹಳೆಯ ಫಾಂಟ್ ಬೇಡುವ ಪುಟವಿನ್ಯಾಸ ತಂತ್ರಾಂಶಕ್ಕಾಗಿ ಯೂನಿಕೋಡ್ ಪಠ್ಯವನ್ನು ಹಿಂದಕ್ಕೆ ಬದಲಿಸಿ."
+   }
+  ]
+ },
+ "dani-sanchaya-net": {
+  "facts": [
+   {
+    "label": "licence",
+    "en": "Free and open source",
+    "kn": "ಉಚಿತ ಮತ್ತು ಮುಕ್ತ ತಂತ್ರಾಂಶ"
+   },
+   {
+    "label": "partner",
+    "en": "Sanchi Foundation",
+    "kn": "ಸಂಚಿ ಫೌಂಡೇಶನ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Dictate notes, drafts and messages in Kannada instead of typing.",
+    "kn": "ಟಿಪ್ಪಣಿ, ಕರಡು ಮತ್ತು ಸಂದೇಶಗಳನ್ನು ಟೈಪ್ ಮಾಡುವ ಬದಲು ಕನ್ನಡದಲ್ಲಿ ಹೇಳಿ ಬರೆಸಿ."
+   },
+   {
+    "who": "public",
+    "en": "Write Kannada even if you find a Kannada keyboard hard to use.",
+    "kn": "ಕನ್ನಡ ಕೀಲಿಮಣೆ ಕಷ್ಟವೆನಿಸಿದರೂ ಮಾತಿನ ಮೂಲಕ ಕನ್ನಡ ಬರೆಯಿರಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Study or build on the open-source code.",
+    "kn": "ಮುಕ್ತ ಆಕರ ಸಂಕೇತವನ್ನು ನೋಡಿ, ಅದರ ಮೇಲೆ ಹೊಸದನ್ನು ಕಟ್ಟಿ."
+   }
+  ]
+ },
+ "chandassu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "Laghu–guru marking, metre name, word meanings, examples",
+    "kn": "ಲಘು–ಗುರು ಗುರುತು, ಛಂದಸ್ಸಿನ ಹೆಸರು, ಪದಾರ್ಥ, ಉದಾಹರಣೆಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Check your laghu–guru marking and learn to name the metre.",
+    "kn": "ನಿಮ್ಮ ಲಘು–ಗುರು ಗುರುತಿಸುವಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಿ, ಛಂದಸ್ಸನ್ನು ಹೆಸರಿಸಲು ಕಲಿಯಿರಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Poets can test whether a new verse keeps to its metre.",
+    "kn": "ಕವಿಗಳು ಹೊಸ ಪದ್ಯ ಛಂದಸ್ಸಿಗೆ ಹೊಂದುತ್ತದೆಯೇ ಎಂದು ಪರೀಕ್ಷಿಸಬಹುದು."
+   },
+   {
+    "who": "teacher",
+    "en": "Show scansion live in class, with examples from Sanchaya’s texts.",
+    "kn": "ಸಂಚಯದ ಪಠ್ಯಗಳ ಉದಾಹರಣೆಗಳೊಂದಿಗೆ ತರಗತಿಯಲ್ಲಿ ಪ್ರಸ್ತಾರ ತೋರಿಸಿ."
+   }
+  ]
+ },
+ "vyakarana-sanchaya-net": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "18 lessons with examples and exercises",
+    "kn": "ಉದಾಹರಣೆ ಮತ್ತು ಅಭ್ಯಾಸಗಳೊಂದಿಗೆ ೧೮ ಪಾಠಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Revise grammar lesson by lesson and test yourself with the exercises.",
+    "kn": "ಪಾಠವಾರು ವ್ಯಾಕರಣ ಪುನರಾವರ್ತಿಸಿ, ಅಭ್ಯಾಸಗಳಿಂದ ನಿಮ್ಮನ್ನು ಪರೀಕ್ಷಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Use the ready examples and exercises in class or as homework.",
+    "kn": "ಸಿದ್ಧ ಉದಾಹರಣೆ ಮತ್ತು ಅಭ್ಯಾಸಗಳನ್ನು ತರಗತಿಯಲ್ಲಿ ಅಥವಾ ಮನೆಕೆಲಸಕ್ಕೆ ಬಳಸಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Brush up on a rule before you edit or proofread.",
+    "kn": "ಸಂಪಾದನೆ ಅಥವಾ ಕರಡು ತಿದ್ದುವ ಮೊದಲು ಒಂದು ನಿಯಮವನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "kaibaraha-sanchaya-net": {
+  "facts": [
+   {
+    "label": "privacy",
+    "en": "The picture of your writing stays in your browser",
+    "kn": "ನಿಮ್ಮ ಬರಹದ ಚಿತ್ರ ಬ್ರೌಸರ್‌ನಿಂದ ಹೊರಹೋಗುವುದಿಲ್ಲ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Write with a finger or stylus when you do not know a Kannada keyboard.",
+    "kn": "ಕನ್ನಡ ಕೀಲಿಮಣೆ ಗೊತ್ತಿಲ್ಲದಿದ್ದರೆ ಬೆರಳು ಅಥವಾ ಸ್ಟೈಲಸ್‌ನಿಂದ ಬರೆಯಿರಿ."
+   },
+   {
+    "who": "learner",
+    "en": "Practise forming letters and see them turn into text.",
+    "kn": "ಅಕ್ಷರ ಬರೆಯಲು ಅಭ್ಯಾಸ ಮಾಡಿ, ಅದು ಪಠ್ಯವಾಗುವುದನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Enter an unfamiliar character by drawing it.",
+    "kn": "ಟೈಪ್ ಮಾಡಲು ತಿಳಿಯದ ಅಕ್ಷರವನ್ನು ಬರೆದು ಸೇರಿಸಿ."
+   }
+  ]
+ },
+ "transcribe-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "Built on FromThePage",
+    "kn": "ಫ್ರಮ್‌ದಪೇಜ್ ಆಧಾರಿತ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "volunteer",
+    "en": "Pick a page, read the old handwriting and type it out with others.",
+    "kn": "ಒಂದು ಪುಟ ಆರಿಸಿ, ಹಳೆಯ ಕೈಬರಹ ಓದಿ, ಇತರರೊಂದಿಗೆ ಸೇರಿ ಟೈಪ್ ಮಾಡಿ."
+   },
+   {
+    "who": "library",
+    "en": "Families and archives can discuss bringing handwritten papers to volunteers.",
+    "kn": "ಕುಟುಂಬಗಳು ಮತ್ತು ಪತ್ರಾಗಾರಗಳು ಕೈಬರಹದ ದಾಖಲೆಗಳನ್ನು ಸ್ವಯಂಸೇವಕರಿಗೆ ತರುವ ಕುರಿತು ಚರ್ಚಿಸಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Work from typed text of documents that are otherwise hard to read.",
+    "kn": "ಓದಲು ಕಷ್ಟವಾದ ದಾಖಲೆಗಳ ಟೈಪ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಬಳಸಿ."
+   }
+  ]
+ },
+ "typekannada-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Four Kannada keyboard layouts",
+    "kn": "ನಾಲ್ಕು ಕನ್ನಡ ಕೀಲಿಮಣೆ ವಿನ್ಯಾಸಗಳು"
+   },
+   {
+    "label": "price",
+    "en": "Free",
+    "kn": "ಉಚಿತ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Learn to type Kannada from the first keys, free.",
+    "kn": "ಮೊದಲ ಕೀಲಿಗಳಿಂದ ಆರಂಭಿಸಿ ಉಚಿತವಾಗಿ ಕನ್ನಡ ಟೈಪಿಂಗ್ ಕಲಿಯಿರಿ."
+   },
+   {
+    "who": "office",
+    "en": "Train staff who need to work in Kannada.",
+    "kn": "ಕನ್ನಡದಲ್ಲಿ ಕೆಲಸ ಮಾಡಬೇಕಾದ ಸಿಬ್ಬಂದಿಗೆ ತರಬೇತಿ ನೀಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Use it in school computer periods.",
+    "kn": "ಶಾಲೆಯ ಕಂಪ್ಯೂಟರ್ ತರಗತಿಯಲ್ಲಿ ಬಳಸಿ."
+   }
+  ]
+ },
+ "typetest-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "25 test tabs",
+    "kn": "೨೫ ಪರೀಕ್ಷಾ ಪುಟಗಳು"
+   },
+   {
+    "label": "formats",
+    "en": "TTF, OTF and WOFF",
+    "kn": "TTF, OTF ಮತ್ತು WOFF"
+   }
+  ],
+  "uses": [
+   {
+    "who": "designer",
+    "en": "Upload a font under development and check conjuncts, spacing and paragraphs in Kannada.",
+    "kn": "ರೂಪಿಸುತ್ತಿರುವ ಅಕ್ಷರರೂಪ ಏರಿಸಿ, ಒತ್ತಕ್ಷರ, ಅಂತರ ಮತ್ತು ಪ್ಯಾರಾಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ."
+   },
+   {
+    "who": "publisher",
+    "en": "Try a font on your own text before you choose it for a book.",
+    "kn": "ಪುಸ್ತಕಕ್ಕೆ ಆರಿಸುವ ಮೊದಲು ಅಕ್ಷರರೂಪವನ್ನು ನಿಮ್ಮ ಪಠ್ಯದಲ್ಲಿ ನೋಡಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Find rendering problems before a web font goes live.",
+    "kn": "ವೆಬ್ ಫಾಂಟ್ ಬಳಕೆಗೆ ತರುವ ಮೊದಲು ಅಕ್ಷರ ಮೂಡುವಿಕೆಯ ದೋಷ ಪತ್ತೆಮಾಡಿ."
+   }
+  ]
+ },
+ "ocr-sanchaya-net": {
+  "facts": [
+   {
+    "label": "languages",
+    "en": "Kannada, other Indian languages and English",
+    "kn": "ಕನ್ನಡ, ಇತರ ಭಾರತೀಯ ಭಾಷೆಗಳು ಮತ್ತು ಇಂಗ್ಲಿಷ್"
+   },
+   {
+    "label": "tools",
+    "en": "Proofreading editor",
+    "kn": "ತಿದ್ದಲು ಸಂಪಾದಕ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "library",
+    "en": "Turn scanned pages into text that can be searched.",
+    "kn": "ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಪುಟಗಳನ್ನು ಹುಡುಕಬಹುದಾದ ಪಠ್ಯವಾಗಿಸಿ."
+   },
+   {
+    "who": "publisher",
+    "en": "Prepare an out-of-print book for a new edition, proofreading in the built-in editor.",
+    "kn": "ಮುದ್ರಣದಲ್ಲಿಲ್ಲದ ಪುಸ್ತಕವನ್ನು ಸಂಪಾದಕದಲ್ಲಿ ತಿದ್ದಿ, ಹೊಸ ಆವೃತ್ತಿಗೆ ಸಿದ್ಧಪಡಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Extract quotations from page images instead of retyping them.",
+    "kn": "ಉಲ್ಲೇಖಗಳನ್ನು ಮತ್ತೆ ಟೈಪ್ ಮಾಡದೆ ಪುಟದ ಚಿತ್ರದಿಂದಲೇ ಪಡೆಯಿರಿ."
+   }
+  ]
+ },
+ "trainocr-sanchaya-net": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "Tesseract model kan_hist",
+    "kn": "ಟೆಸೆರಾಕ್ಟ್ ಮಾದರಿ kan_hist"
+   },
+   {
+    "label": "licence",
+    "en": "Apache 2.0",
+    "kn": "ಅಪಾಚೆ ೨.೦"
+   }
+  ],
+  "uses": [
+   {
+    "who": "developer",
+    "en": "Train or adapt a Tesseract model for old Kannada type.",
+    "kn": "ಹಳೆಯ ಕನ್ನಡ ಮುದ್ರಣಕ್ಕಾಗಿ ಟೆಸೆರಾಕ್ಟ್ ಮಾದರಿಗೆ ತರಬೇತಿ ನೀಡಿ ಅಥವಾ ಹೊಂದಿಸಿ."
+   },
+   {
+    "who": "library",
+    "en": "Improve text recognition for collections of early printed books.",
+    "kn": "ಹಳೆಯ ಮುದ್ರಿತ ಪುಸ್ತಕ ಸಂಗ್ರಹಗಳ ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆಯನ್ನು ಉತ್ತಮಗೊಳಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Reuse the approach in studies of historical print recognition.",
+    "kn": "ಹಳೆಯ ಮುದ್ರಣ ಗುರುತಿಸುವಿಕೆಯ ಸಂಶೋಧನೆಯಲ್ಲಿ ಈ ವಿಧಾನವನ್ನು ಬಳಸಿ."
+   }
+  ]
+ },
+ "shaili-sanchaya-net": {
+  "facts": [
+   {
+    "label": "licence",
+    "en": "AGPL",
+    "kn": "AGPL"
+   }
+  ],
+  "uses": [
+   {
+    "who": "designer",
+    "en": "Study letter shapes from old Kannada books and draw revival fonts from them.",
+    "kn": "ಹಳೆಯ ಕನ್ನಡ ಪುಸ್ತಕಗಳ ಅಕ್ಷರ ವಿನ್ಯಾಸ ಅಧ್ಯಯನ ಮಾಡಿ, ಹೊಸ ಅಕ್ಷರರೂಪ ರೂಪಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Compare printing styles across presses and periods.",
+    "kn": "ವಿವಿಧ ಮುದ್ರಣಾಲಯ ಮತ್ತು ಕಾಲಘಟ್ಟಗಳ ಮುದ್ರಣ ಶೈಲಿಗಳನ್ನು ಹೋಲಿಸಿ."
+   },
+   {
+    "who": "developer",
+    "en": "Reuse the code under its open licence.",
+    "kn": "ಮುಕ್ತ ಪರವಾನಗಿಯಡಿ ಸಂಕೇತವನ್ನು ಮರುಬಳಸಿ."
+   }
+  ]
+ },
+ "grantha-sanchaya-net": {
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Scan the books at home and keep a list of what you own.",
+    "kn": "ಮನೆಯ ಪುಸ್ತಕಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ, ನಿಮ್ಮ ಬಳಿ ಏನಿದೆ ಎಂಬ ಪಟ್ಟಿ ಇಡಿ."
+   },
+   {
+    "who": "library",
+    "en": "Small and village libraries can use it to start a catalogue.",
+    "kn": "ಸಣ್ಣ ಮತ್ತು ಹಳ್ಳಿಯ ಗ್ರಂಥಾಲಯಗಳು ಪರಿವಿಡಿ ಆರಂಭಿಸಲು ಇದನ್ನು ಬಳಸಬಹುದು."
+   },
+   {
+    "who": "teacher",
+    "en": "List a school or classroom book collection.",
+    "kn": "ಶಾಲೆ ಅಥವಾ ತರಗತಿಯ ಪುಸ್ತಕ ಸಂಗ್ರಹವನ್ನು ಪಟ್ಟಿ ಮಾಡಿ."
+   }
+  ]
+ },
+ "isbn-sanchaya-net": {
+  "uses": [
+   {
+    "who": "library",
+    "en": "Look up a Kannada book from the number on its cover while cataloguing.",
+    "kn": "ಪರಿವಿಡಿ ತಯಾರಿಸುವಾಗ ಮುಖಪುಟದ ಸಂಖ್ಯೆಯಿಂದ ಪುಸ್ತಕದ ವಿವರ ಹುಡುಕಿ."
+   },
+   {
+    "who": "publisher",
+    "en": "Check how a published title is recorded.",
+    "kn": "ಪ್ರಕಟಿತ ಪುಸ್ತಕ ಹೇಗೆ ದಾಖಲಾಗಿದೆ ಎಂದು ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "who": "reader",
+    "en": "Confirm you have the right edition before you buy.",
+    "kn": "ಕೊಳ್ಳುವ ಮೊದಲು ಸರಿಯಾದ ಆವೃತ್ತಿ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "prashasti-sanchaya-net": {
+  "facts": [
+   {
+    "label": "works",
+    "en": "More than 2,675 recipients of 23 awards",
+    "kn": "೨೩ ಪ್ರಶಸ್ತಿಗಳ ೨,೬೭೫ಕ್ಕೂ ಹೆಚ್ಚು ಪುರಸ್ಕೃತರು"
+   },
+   {
+    "label": "languages",
+    "en": "Kannada and English",
+    "kn": "ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Verify who won which state award, and see the source.",
+    "kn": "ಯಾವ ರಾಜ್ಯ ಪ್ರಶಸ್ತಿ ಯಾರಿಗೆ ಬಂದಿದೆ ಎಂದು ಆಕರ ಸಮೇತ ಪರಿಶೀಲಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study patterns in state recognition across 23 awards.",
+    "kn": "೨೩ ಪ್ರಶಸ್ತಿಗಳಲ್ಲಿ ರಾಜ್ಯದ ಮನ್ನಣೆಯ ಸ್ವರೂಪವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "public",
+    "en": "Look up an award recipient from your town or family.",
+    "kn": "ನಿಮ್ಮ ಊರು ಅಥವಾ ಕುಟುಂಬದ ಪುರಸ್ಕೃತರನ್ನು ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "samooha-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Osmania University and Digital Library of India collections",
+    "kn": "ಉಸ್ಮಾನಿಯಾ ವಿಶ್ವವಿದ್ಯಾಲಯ ಮತ್ತು ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿ ಆಫ್ ಇಂಡಿಯಾ ಸಂಗ್ರಹಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "volunteer",
+    "en": "Give a few minutes to add Kannada names for books, authors and publishers.",
+    "kn": "ಕೆಲವು ನಿಮಿಷ ಕೊಟ್ಟು ಪುಸ್ತಕ, ಲೇಖಕ ಮತ್ತು ಪ್ರಕಾಶಕರ ಕನ್ನಡ ಹೆಸರು ಸೇರಿಸಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Run a class or college activity that improves a public resource.",
+    "kn": "ಸಾರ್ವಜನಿಕ ಸಂಪನ್ಮೂಲ ಉತ್ತಮಗೊಳಿಸುವ ತರಗತಿ ಅಥವಾ ಕಾಲೇಜು ಚಟುವಟಿಕೆ ನಡೆಸಿ."
+   },
+   {
+    "who": "library",
+    "en": "Help make old library records findable in Kannada through Pustaka Sanchaya.",
+    "kn": "ಹಳೆಯ ಗ್ರಂಥಾಲಯ ದಾಖಲೆಗಳು ಪುಸ್ತಕ ಸಂಚಯದಲ್ಲಿ ಕನ್ನಡದಲ್ಲಿ ಸಿಗುವಂತೆ ನೆರವಾಗಿ."
+   }
+  ]
+ },
+ "gandhi-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Internet Archive",
+    "kn": "ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read or download Kannada books on Gandhi from their Internet Archive records.",
+    "kn": "ಗಾಂಧಿ ಕುರಿತ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ನಲ್ಲಿ ಓದಿ ಅಥವಾ ಇಳಿಸಿಕೊಳ್ಳಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Gather reading for Gandhi Jayanti programmes, essay contests and classes.",
+    "kn": "ಗಾಂಧಿ ಜಯಂತಿ, ಪ್ರಬಂಧ ಸ್ಪರ್ಧೆ ಮತ್ತು ತರಗತಿಗಳಿಗೆ ಓದುವ ಸಾಮಗ್ರಿ ಆರಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study how Gandhi has been written about in Kannada.",
+    "kn": "ಕನ್ನಡದಲ್ಲಿ ಗಾಂಧಿಯ ಕುರಿತು ಹೇಗೆ ಬರೆಯಲಾಗಿದೆ ಎಂದು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "yakshagana-sanchaya-net": {
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Artists and troupes can read the text of a prasanga before a performance or rehearsal.",
+    "kn": "ಕಲಾವಿದರು ಮತ್ತು ಮೇಳಗಳು ಪ್ರದರ್ಶನ ಅಥವಾ ಅಭ್ಯಾಸಕ್ಕೆ ಮೊದಲು ಪ್ರಸಂಗದ ಪಠ್ಯ ಓದಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Compare plots, verse and language across 129 prasangas.",
+    "kn": "೧೨೯ ಪ್ರಸಂಗಗಳ ಕಥೆ, ಪದ್ಯ ಮತ್ತು ಭಾಷೆಯನ್ನು ಹೋಲಿಸಿ ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "reader",
+    "en": "Read the story before you go to watch it on stage.",
+    "kn": "ರಂಗದಲ್ಲಿ ನೋಡುವ ಮೊದಲು ಪ್ರಸಂಗದ ಕಥೆ ಓದಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "janna-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "Keyword research, glossary",
+    "kn": "ಕೀಲಿಪದ ಸಂಶೋಧನೆ, ಪದಕೋಶ"
+   },
+   {
+    "label": "state",
+    "en": "Marked by the site as an early version",
+    "kn": "ಆರಂಭಿಕ ಆವೃತ್ತಿ ಎಂದು ತಾಣ ಸೂಚಿಸಿದೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read Janna with the glossary open beside difficult Old Kannada words.",
+    "kn": "ಕಠಿಣ ಹಳಗನ್ನಡ ಪದಗಳಿಗೆ ಪದಕೋಶದ ನೆರವಿನೊಂದಿಗೆ ಜನ್ನನ ಕಾವ್ಯ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Trace a keyword through his poetry.",
+    "kn": "ಜನ್ನನ ಕಾವ್ಯದಲ್ಲಿ ಒಂದು ಕೀಲಿಪದದ ಬಳಕೆಯನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Choose verses for a class on Old Kannada poetry.",
+    "kn": "ಹಳಗನ್ನಡ ಕಾವ್ಯದ ಪಾಠಕ್ಕೆ ಪದ್ಯಗಳನ್ನು ಆರಿಸಿ."
+   }
+  ]
+ },
+ "ranna-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "A portion for each day",
+    "kn": "ದಿನಕ್ಕೊಂದು ಭಾಗ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read Ranna a little at a time with the portion chosen for each day.",
+    "kn": "ದಿನಕ್ಕೊಂದು ಭಾಗದಂತೆ ರನ್ನನ ಕಾವ್ಯವನ್ನು ಸ್ವಲ್ಪಸ್ವಲ್ಪವಾಗಿ ಓದಿ."
+   },
+   {
+    "who": "student",
+    "en": "Go back to the original verses while studying Ranna for a course.",
+    "kn": "ಪಠ್ಯಕ್ರಮದಲ್ಲಿ ರನ್ನನನ್ನು ಓದುವಾಗ ಮೂಲ ಪದ್ಯಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Open a class with the verse of the day.",
+    "kn": "ದಿನದ ಪದ್ಯದೊಂದಿಗೆ ತರಗತಿ ಆರಂಭಿಸಿ."
+   }
+  ]
+ },
+ "kaviraja-sanchaya-net": {
+  "facts": [
+   {
+    "label": "people",
+    "en": "Srivijaya",
+    "kn": "ಶ್ರೀವಿಜಯ"
+   },
+   {
+    "label": "tools",
+    "en": "Daily portion, sections by part, keyword research, glossary",
+    "kn": "ದಿನಕ್ಕೊಂದು ಭಾಗ, ಪರಿಚ್ಛೇದವಾರು ಪದ್ಯಗಳು, ಕೀಲಿಪದ ಸಂಶೋಧನೆ, ಪದಕೋಶ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read the Kavirajamarga part by part, with a glossary for its Old Kannada.",
+    "kn": "ಹಳಗನ್ನಡಕ್ಕೆ ಪದಕೋಶದ ನೆರವಿನೊಂದಿಗೆ ಕವಿರಾಜಮಾರ್ಗವನ್ನು ಪರಿಚ್ಛೇದವಾರು ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Search keywords to study what it says about poetics, language and the Kannada land.",
+    "kn": "ಕಾವ್ಯಮೀಮಾಂಸೆ, ಭಾಷೆ ಮತ್ತು ಕನ್ನಡ ನಾಡಿನ ಕುರಿತ ವಿಚಾರಗಳನ್ನು ಕೀಲಿಪದಗಳಿಂದ ಹುಡುಕಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Quote and link to an exact verse in lessons and papers.",
+    "kn": "ಪಾಠ ಮತ್ತು ಲೇಖನಗಳಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಪದ್ಯವನ್ನು ಉಲ್ಲೇಖಿಸಿ."
+   }
+  ]
+ },
+ "sarvajna-sanchaya-net": {
+  "facts": [
+   {
+    "label": "tools",
+    "en": "A vachana for each day",
+    "kn": "ದಿನಕ್ಕೊಂದು ವಚನ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read one of Sarvajna’s vachanas each day.",
+    "kn": "ದಿನಕ್ಕೊಂದು ಸರ್ವಜ್ಞನ ವಚನ ಓದಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Pick a short verse for school assemblies, recitation and language lessons.",
+    "kn": "ಶಾಲಾ ಪ್ರಾರ್ಥನೆ, ವಾಚನ ಮತ್ತು ಭಾಷಾ ಪಾಠಕ್ಕೆ ಒಂದು ಕಿರು ವಚನ ಆರಿಸಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Check the wording of a Sarvajna verse before you quote it.",
+    "kn": "ಸರ್ವಜ್ಞನ ವಚನವನ್ನು ಉಲ್ಲೇಖಿಸುವ ಮೊದಲು ಅದರ ಪಾಠ ಪರಿಶೀಲಿಸಿ."
+   }
+  ]
+ },
+ "vaddaradhane-sanchaya-net": {
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read the stories of the earliest Kannada prose work, starting with Sukumaraswamy.",
+    "kn": "ಕನ್ನಡದ ಮೊದಲ ಗದ್ಯ ಕೃತಿಯ ಕಥೆಗಳನ್ನು ಸುಕುಮಾರಸ್ವಾಮಿಯ ಕಥೆಯಿಂದ ಓದಲು ಆರಂಭಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study early Kannada prose and Jain narrative from the text itself.",
+    "kn": "ಆರಂಭಿಕ ಕನ್ನಡ ಗದ್ಯ ಮತ್ತು ಜೈನ ಕಥನ ಪರಂಪರೆಯನ್ನು ಮೂಲ ಪಠ್ಯದಿಂದಲೇ ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Use one story as a way into Old Kannada prose.",
+    "kn": "ಹಳಗನ್ನಡ ಗದ್ಯದ ಪರಿಚಯಕ್ಕೆ ಒಂದು ಕಥೆಯಿಂದ ಆರಂಭಿಸಿ."
+   }
+  ]
+ },
+ "apmalathi-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Short stories, novels, biographies and essays",
+    "kn": "ಸಣ್ಣ ಕಥೆ, ಕಾದಂಬರಿ, ಜೀವನ ಚರಿತ್ರೆ, ವಿಚಾರ ಸಾಹಿತ್ಯ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Follow six decades of one woman’s writing across stories, novels, biographies and essays.",
+    "kn": "ಸಣ್ಣ ಕಥೆ, ಕಾದಂಬರಿ, ಜೀವನ ಚರಿತ್ರೆ ಮತ್ತು ವಿಚಾರ ಸಾಹಿತ್ಯದಲ್ಲಿ ಒಬ್ಬ ಲೇಖಕಿಯ ಆರು ದಶಕಗಳ ಬರವಣಿಗೆಯನ್ನು ಅನುಸರಿಸಿ."
+   }
+  ]
+ },
+ "bhshridhar-sanchaya-net": {
+  "facts": [
+   {
+    "label": "licence",
+    "en": "Creative Commons (check the exact terms on the site)",
+    "kn": "ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ (ನಿಖರ ಷರತ್ತುಗಳನ್ನು ತಾಣದಲ್ಲಿ ನೋಡಿ)"
+   }
+  ],
+  "uses": [
+   {
+    "who": "publisher",
+    "en": "Republish, translate or adapt the writings within the terms of the Creative Commons licence.",
+    "kn": "ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ ಪರವಾನಗಿಯ ಷರತ್ತಿನಂತೆ ಬರಹಗಳನ್ನು ಮರುಪ್ರಕಟಿಸಿ, ಅನುವಾದಿಸಿ ಅಥವಾ ಅಳವಡಿಸಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "dsn-sanchaya-net": {
+  "aboutEn": "D. S. Nagabhushana was a literary critic who edited the monthly Hosa Manushya and wrote Gandhi Kathana, a biography of Gandhi. He died in 2022.",
+  "aboutKn": "ಡಿ. ಎಸ್. ನಾಗಭೂಷಣ ಸಾಹಿತ್ಯ ವಿಮರ್ಶಕರು, ‘ಹೊಸ ಮನುಷ್ಯ’ ಮಾಸಿಕದ ಸಂಪಾದಕರು ಮತ್ತು ‘ಗಾಂಧಿ ಕಥನ’ದ ಲೇಖಕರು. ೨೦೨೨ರಲ್ಲಿ ನಿಧನರಾದರು.",
+  "facts": [
+   {
+    "label": "award",
+    "en": "Kendra Sahitya Akademi Award 2021, for Gandhi Kathana",
+    "kn": "ಕೇಂದ್ರ ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ೨೦೨೧, ‘ಗಾಂಧಿ ಕಥನ’ಕ್ಕೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Read his criticism and his writing on Gandhi, Lohia and Kuvempu beside Hosa Manushya, the monthly he edited.",
+    "kn": "ವಿಮರ್ಶೆ ಮತ್ತು ಗಾಂಧಿ, ಲೋಹಿಯಾ, ಕುವೆಂಪು ಕುರಿತ ಅವರ ಬರಹಗಳನ್ನು ಅವರೇ ಸಂಪಾದಿಸಿದ ‘ಹೊಸ ಮನುಷ್ಯ’ದ ಜೊತೆಗೆ ಓದಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Deccan Herald",
+    "url": "https://www.deccanherald.com/india/karnataka/kendra-sahitya-akademi-awardee-d-s-nagabhushan-passes-away-1110606.html"
+   }
+  ]
+ },
+ "galaganatha-sanchaya-net": {
+  "facts": [
+   {
+    "label": "people",
+    "en": "Venkatesha Tirako Kulkarni (pen name Galaganatha)",
+    "kn": "ವೆಂಕಟೇಶ ತಿರಕೋ ಕುಲಕರ್ಣಿ (ಕಾವ್ಯನಾಮ ಗಳಗನಾಥ)"
+   },
+   {
+    "label": "period",
+    "en": "Wrote from 1898 to 1942",
+    "kn": "ಬರವಣಿಗೆ ೧೮೯೮–೧೯೪೨"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study the early Kannada novel through a writer active from 1898 to 1942.",
+    "kn": "೧೮೯೮ರಿಂದ ೧೯೪೨ರವರೆಗೆ ಬರೆದ ಲೇಖಕರ ಮೂಲಕ ಆರಂಭಿಕ ಕನ್ನಡ ಕಾದಂಬರಿಯನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "gamakashankara-sanchaya-net": {
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Students of gamaka, the art of reciting Kannada poetry, can read the work of a practitioner.",
+    "kn": "ಗಮಕ ಕಲೆಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಗಮಕಿಯೊಬ್ಬರ ಬರಹಗಳನ್ನು ಓದಬಹುದು."
+   }
+  ]
+ },
+ "gkrishnappa-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Criticism and interpretation of Bendre",
+    "kn": "ವಿಮರ್ಶೆ, ಬೇಂದ್ರೆ ಸಾಹಿತ್ಯದ ಪರಿಚಯ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Use his books as a guide into Bendre’s poetry.",
+    "kn": "ಬೇಂದ್ರೆ ಕಾವ್ಯಕ್ಕೆ ಪ್ರವೇಶಿಸಲು ಅವರ ಪುಸ್ತಕಗಳನ್ನು ಬಳಸಿ."
+   }
+  ]
+ },
+ "gtn-sanchaya-net": {
+  "aboutEn": "G. T. Narayana Rao was a professor, Kannada science writer and music critic, known for biographies of scientists. He died in 2008.",
+  "aboutKn": "ಜಿ. ಟಿ. ನಾರಾಯಣರಾವ್ ಪ್ರಾಧ್ಯಾಪಕರು, ಕನ್ನಡದ ವಿಜ್ಞಾನ ಲೇಖಕರು ಮತ್ತು ಸಂಗೀತ ವಿಮರ್ಶಕರು. ವಿಜ್ಞಾನಿಗಳ ಜೀವನ ಚರಿತ್ರೆಗಳಿಗೆ ಹೆಸರಾದವರು. ೨೦೦೮ರಲ್ಲಿ ನಿಧನರಾದರು.",
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read science explained in Kannada, including lives of scientists.",
+    "kn": "ವಿಜ್ಞಾನಿಗಳ ಜೀವನ ಸೇರಿದಂತೆ ಕನ್ನಡದಲ್ಲಿ ವಿಜ್ಞಾನ ಓದಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Bangalore Astronomical Society",
+    "url": "https://historic.bas.org.in/In_memory_of_Prof__G_T__Narayana_Rao___scientific_writer_and_music_critic.htm"
+   }
+  ]
+ },
+ "havanur-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "The Havanur family",
+    "kn": "ಹಾವನೂರ ಕುಟುಂಬ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Consult his complete works, opened to readers by his family.",
+    "kn": "ಕುಟುಂಬದವರು ಓದುಗರಿಗೆ ಮುಕ್ತಗೊಳಿಸಿದ ಅವರ ಸಮಗ್ರ ಸಾಹಿತ್ಯವನ್ನು ಪರಾಮರ್ಶಿಸಿ."
+   }
+  ]
+ },
+ "hdc-sanchaya-net": {
+  "aboutEn": "Dr. H. D. Chandrappa Gowda was one of the editors of the Kannada medical encyclopaedia begun in 1994.",
+  "aboutKn": "ಡಾ. ಎಚ್. ಡಿ. ಚಂದ್ರಪ್ಪ ಗೌಡ ೧೯೯೪ರಲ್ಲಿ ಆರಂಭವಾದ ಕನ್ನಡ ವೈದ್ಯಕೀಯ ವಿಶ್ವಕೋಶದ ಸಂಪಾದಕರಲ್ಲಿ ಒಬ್ಬರು.",
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Health writers can see how medical subjects have been put into Kannada.",
+    "kn": "ಆರೋಗ್ಯ ಲೇಖಕರು ವೈದ್ಯಕೀಯ ವಿಷಯಗಳನ್ನು ಕನ್ನಡದಲ್ಲಿ ಹೇಗೆ ಬರೆಯಲಾಗಿದೆ ಎಂದು ನೋಡಬಹುದು."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Deccan Herald",
+    "url": "https://www.deccanherald.com/india/karnataka/bengaluru/the-growth-of-kannada-s-medical-vocabulary-1238675.html"
+   }
+  ]
+ },
+ "kaikini-sanchaya-net": {
+  "aboutEn": "Gowreesh Kaikini was a teacher and writer from Gokarna, and the father of the writer Jayant Kaikini.",
+  "aboutKn": "ಗೌರೀಶ ಕಾಯ್ಕಿಣಿ ಗೋಕರ್ಣದ ಅಧ್ಯಾಪಕರು ಮತ್ತು ಲೇಖಕರು. ಲೇಖಕ ಜಯಂತ ಕಾಯ್ಕಿಣಿ ಅವರ ತಂದೆ.",
+  "facts": [
+   {
+    "label": "period",
+    "en": "1912–2002",
+    "kn": "೧೯೧೨–೨೦೦೨"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study a Gokarna teacher and writer who worked in Kannada, Marathi and Konkani.",
+    "kn": "ಕನ್ನಡ, ಮರಾಠಿ ಮತ್ತು ಕೊಂಕಣಿಯಲ್ಲಿ ಬರೆದ ಗೋಕರ್ಣದ ಅಧ್ಯಾಪಕ ಮತ್ತು ಲೇಖಕರನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gourish_Kaikini"
+   }
+  ]
+ },
+ "kamat-sanchaya-net": {
+  "aboutEn": "Krishnananda Kamat was a scientist, photographer and artist who wrote on science in Kannada. Jyotsna Kamat worked at All India Radio and wrote on history, folklore and women’s issues.",
+  "aboutKn": "ಕೃಷ್ಣಾನಂದ ಕಾಮತ್ ಕನ್ನಡದಲ್ಲಿ ವಿಜ್ಞಾನ ಬರೆದ ವಿಜ್ಞಾನಿ, ಛಾಯಾಗ್ರಾಹಕ ಮತ್ತು ಕಲಾವಿದರು. ಜೋತ್ಸ್ನಾ ಕಾಮತ್ ಆಕಾಶವಾಣಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡಿ, ಇತಿಹಾಸ, ಜಾನಪದ ಮತ್ತು ಮಹಿಳಾ ವಿಷಯಗಳ ಕುರಿತು ಬರೆದರು.",
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read Kannada writing on science beside books on history, folklore and women’s lives.",
+    "kn": "ವಿಜ್ಞಾನದ ಕನ್ನಡ ಬರಹಗಳ ಜೊತೆಗೆ ಇತಿಹಾಸ, ಜಾನಪದ ಮತ್ತು ಮಹಿಳಾ ವಿಷಯಗಳ ಪುಸ್ತಕಗಳನ್ನು ಓದಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kamat’s Potpourri: Krishnananda Kamat",
+    "url": "https://kamat.com/krishna/allrounder"
+   },
+   {
+    "title": "Kamat’s Potpourri: Jyotsna Kamat",
+    "url": "https://kamat.com/jyotsna"
+   }
+  ]
+ },
+ "kanavi-sanchaya-net": {
+  "aboutEn": "Chennaveera Kanavi (1928–2022) was a poet; Shantadevi Kanavi wrote short stories.",
+  "aboutKn": "ಚೆನ್ನವೀರ ಕಣವಿ (೧೯೨೮–೨೦೨೨) ಕವಿ; ಶಾಂತಾದೇವಿ ಕಣವಿ ಸಣ್ಣ ಕಥೆಗಾರ್ತಿ.",
+  "facts": [
+   {
+    "label": "award",
+    "en": "Sahitya Akademi Award 1981, Chennaveera Kanavi, for Jeeva Dhwani",
+    "kn": "ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ೧೯೮೧, ಚೆನ್ನವೀರ ಕಣವಿ, ‘ಜೀವಧ್ವನಿ’ಗೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Teach modern Kannada poetry and the short story from one household of writers.",
+    "kn": "ಒಂದೇ ಮನೆಯ ಇಬ್ಬರು ಲೇಖಕರ ಮೂಲಕ ಆಧುನಿಕ ಕನ್ನಡ ಕಾವ್ಯ ಮತ್ತು ಸಣ್ಣ ಕಥೆಯನ್ನು ಪಾಠ ಮಾಡಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chennaveera_Kanavi"
+   }
+  ]
+ },
+ "kvn-sanchaya-net": {
+  "facts": [
+   {
+    "label": "award",
+    "en": "Sahitya Akademi Award 2024",
+    "kn": "ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ೨೦೨೪"
+   },
+   {
+    "label": "scope",
+    "en": "Linguistics and literary criticism",
+    "kn": "ಭಾಷಾವಿಜ್ಞಾನ ಮತ್ತು ಸಾಹಿತ್ಯ ವಿಮರ್ಶೆ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Use his books for work on Kannada linguistics and literary criticism.",
+    "kn": "ಕನ್ನಡ ಭಾಷಾವಿಜ್ಞಾನ ಮತ್ತು ಸಾಹಿತ್ಯ ವಿಮರ್ಶೆಯ ಅಧ್ಯಯನಕ್ಕೆ ಅವರ ಪುಸ್ತಕಗಳನ್ನು ಬಳಸಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/K._V._Narayana"
+   },
+   {
+    "title": "Deccan Herald",
+    "url": "https://www.deccanherald.com/india/karnataka/sahitya-akademi-award-for-dr-k-v-narayana-3323693"
+   }
+  ]
+ },
+ "kvsubbanna-sanchaya-net": {
+  "aboutEn": "K. V. Subbanna (1932–2005) founded the Ninasam theatre institute at Heggodu in 1949.",
+  "aboutKn": "ಕೆ. ವಿ. ಸುಬ್ಬಣ್ಣ (೧೯೩೨–೨೦೦೫) ೧೯೪೯ರಲ್ಲಿ ಹೆಗ್ಗೋಡಿನಲ್ಲಿ ನೀನಾಸಂ ಸ್ಥಾಪಿಸಿದರು.",
+  "facts": [
+   {
+    "label": "award",
+    "en": "Ramon Magsaysay Award 1991",
+    "kn": "ರಾಮನ್ ಮ್ಯಾಗ್ಸೆಸೆ ಪ್ರಶಸ್ತಿ ೧೯೯೧"
+   },
+   {
+    "label": "partner",
+    "en": "Akshara Prakashana; Sanchi Foundation",
+    "kn": "ಅಕ್ಷರ ಪ್ರಕಾಶನ; ಸಂಚಿ ಫೌಂಡೇಶನ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Theatre workers can read the founder of Ninasam in his own words.",
+    "kn": "ರಂಗಕರ್ಮಿಗಳು ನೀನಾಸಂ ಸ್ಥಾಪಕರ ಚಿಂತನೆಯನ್ನು ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ ಓದಬಹುದು."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/K._V._Subbanna"
+   }
+  ]
+ },
+ "niranjana-sanchaya-net": {
+  "aboutEn": "Niranjana was a novelist, playwright and translator who also took part in the freedom struggle. His novels include Chirasmarane, Mrityunjaya and Vimochane.",
+  "aboutKn": "ನಿರಂಜನ ಕಾದಂಬರಿಕಾರರು, ನಾಟಕಕಾರರು ಮತ್ತು ಅನುವಾದಕರು; ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟದಲ್ಲೂ ಭಾಗವಹಿಸಿದವರು. ‘ಚಿರಸ್ಮರಣೆ’, ‘ಮೃತ್ಯುಂಜಯ’, ‘ವಿಮೋಚನೆ’ ಅವರ ಕಾದಂಬರಿಗಳಲ್ಲಿ ಕೆಲವು.",
+  "facts": [
+   {
+    "label": "people",
+    "en": "Kulakunda Shiva Rao (pen name Niranjana), 1924–1992",
+    "kn": "ಕುಳಕುಂದ ಶಿವರಾವ್ (ಕಾವ್ಯನಾಮ ನಿರಂಜನ), ೧೯೨೪–೧೯೯೨"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study the novel and the freedom struggle in the work of a writer who took part in both.",
+    "kn": "ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟದಲ್ಲಿ ಭಾಗವಹಿಸಿದ ಲೇಖಕರ ಮೂಲಕ ಕಾದಂಬರಿ ಮತ್ತು ಹೋರಾಟದ ನಂಟನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Niranjana_(writer)"
+   }
+  ]
+ },
+ "pavem-sanchaya-net": {
+  "aboutEn": "Pa. Vem. Acharya worked on Karmaveera, was the founding editor of Kasturi, and wrote Padartha Chintamani, a study of the origins and meanings of Kannada words.",
+  "aboutKn": "ಪಾ. ವೆಂ. ಆಚಾರ್ಯ ಕರ್ಮವೀರದಲ್ಲಿ ಕೆಲಸ ಮಾಡಿ, ‘ಕಸ್ತೂರಿ’ಯ ಆರಂಭಿಕ ಸಂಪಾದಕರಾಗಿದ್ದರು. ಪದಗಳ ಹುಟ್ಟು ಮತ್ತು ಅರ್ಥದ ಅಧ್ಯಯನ ‘ಪದಾರ್ಥ ಚಿಂತಾಮಣಿ’ ಅವರ ಕೃತಿ.",
+  "facts": [
+   {
+    "label": "period",
+    "en": "1915–1992",
+    "kn": "೧೯೧೫–೧೯೯೨"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Study his satire, and the word histories he is known for, as models of clear Kannada prose.",
+    "kn": "ಸರಳ ಕನ್ನಡ ಗದ್ಯದ ಮಾದರಿಯಾಗಿ ಅವರ ವಿಡಂಬನೆ ಮತ್ತು ಪದಗಳ ಹುಟ್ಟಿನ ಕುರಿತ ಬರಹಗಳನ್ನು ಓದಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/P._V._Acharya"
+   }
+  ]
+ },
+ "pvn-sanchaya-net": {
+  "aboutEn": "P. V. Narayana was a scholar, writer and Kannada activist who taught at Vijaya College, Bengaluru, translated from English and Telugu, and worked for Kannada’s classical language status.",
+  "aboutKn": "ಪಿ. ವಿ. ನಾರಾಯಣ ವಿದ್ವಾಂಸರು, ಲೇಖಕರು ಮತ್ತು ಕನ್ನಡ ಹೋರಾಟಗಾರರು. ಬೆಂಗಳೂರಿನ ವಿಜಯ ಕಾಲೇಜಿನಲ್ಲಿ ಅಧ್ಯಾಪಕರಾಗಿದ್ದರು, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ತೆಲುಗಿನಿಂದ ಅನುವಾದಿಸಿದರು, ಕನ್ನಡದ ಶಾಸ್ತ್ರೀಯ ಸ್ಥಾನಮಾನಕ್ಕೆ ಶ್ರಮಿಸಿದರು.",
+  "facts": [
+   {
+    "label": "period",
+    "en": "1942–2025",
+    "kn": "೧೯೪೨–೨೦೨೫"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Use his scholarship and translations in Kannada literature classes.",
+    "kn": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ತರಗತಿಗಳಲ್ಲಿ ಅವರ ವಿದ್ವತ್ ಬರಹ ಮತ್ತು ಅನುವಾದಗಳನ್ನು ಬಳಸಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "The Week",
+    "url": "https://www.theweek.in/wire-updates/national/2025/04/03/mes3-ka-narayana-dies.html"
+   }
+  ]
+ },
+ "rvbhandari-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Books provided by Vittal Bhandari",
+    "kn": "ಪುಸ್ತಕ ಒದಗಿಸಿದವರು ವಿಠಲ್ ಭಂಡಾರಿ"
+   },
+   {
+    "label": "place",
+    "en": "Digitised at the Indian Academy of Sciences, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಇಂಡಿಯನ್ ಅಕಾಡೆಮಿ ಆಫ್ ಸೈನ್ಸಸ್, ಬೆಂಗಳೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "library",
+    "en": "See how one person’s donated set of books became a public collection.",
+    "kn": "ಒಬ್ಬರು ಒದಗಿಸಿದ ಪುಸ್ತಕಗಳು ಸಾರ್ವಜನಿಕ ಸಂಗ್ರಹವಾದ ಬಗೆಯನ್ನು ನೋಡಿ."
+   }
+  ]
+ },
+ "savitha-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Books provided by the author",
+    "kn": "ಪುಸ್ತಕ ಒದಗಿಸಿದವರು ಸ್ವತಃ ಲೇಖಕಿ"
+   },
+   {
+    "label": "place",
+    "en": "Digitised at Gandhi Bhavan, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಗಾಂಧಿ ಭವನ, ಬೆಂಗಳೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "writer",
+    "en": "Living authors can see how a writer’s own copies can be opened to readers.",
+    "kn": "ಲೇಖಕರು ತಮ್ಮ ಪುಸ್ತಕಗಳನ್ನು ತಾವೇ ಓದುಗರಿಗೆ ತೆರೆದಿಡಬಹುದಾದ ಬಗೆಯನ್ನು ಇಲ್ಲಿ ನೋಡಬಹುದು."
+   }
+  ]
+ },
+ "shantanaik-sanchaya-net": {
+  "facts": [
+   {
+    "label": "place",
+    "en": "Digitised at Gandhi Bhavan, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಗಾಂಧಿ ಭವನ, ಬೆಂಗಳೂರು"
+   }
+  ]
+ },
+ "shirahatti-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "Shashidhara Shirahatti and family",
+    "kn": "ಶಶಿಧರ ಶಿರಹಟ್ಟಿ ಮತ್ತು ಕುಟುಂಬ"
+   },
+   {
+    "label": "place",
+    "en": "Digitised at Gandhi Bhavan, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಗಾಂಧಿ ಭವನ, ಬೆಂಗಳೂರು"
+   }
+  ]
+ },
+ "tranantharamu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "licence",
+    "en": "Creative Commons (check the exact terms on the site)",
+    "kn": "ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ (ನಿಖರ ಷರತ್ತುಗಳನ್ನು ತಾಣದಲ್ಲಿ ನೋಡಿ)"
+   },
+   {
+    "label": "scope",
+    "en": "Geology, earthquakes, the Himalayas, Darwin, metals",
+    "kn": "ಭೂವಿಜ್ಞಾನ, ಭೂಕಂಪ, ಹಿಮಾಲಯ, ಡಾರ್ವಿನ್, ಲೋಹಗಳು"
+   },
+   {
+    "label": "place",
+    "en": "Digitised at the Indian Academy of Sciences, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಇಂಡಿಯನ್ ಅಕಾಡೆಮಿ ಆಫ್ ಸೈನ್ಸಸ್, ಬೆಂಗಳೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read about earthquakes, the Himalayas, Darwin and metals in Kannada.",
+    "kn": "ಭೂಕಂಪ, ಹಿಮಾಲಯ, ಡಾರ್ವಿನ್ ಮತ್ತು ಲೋಹಗಳ ಕುರಿತು ಕನ್ನಡದಲ್ಲಿ ಓದಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Reuse passages in science lessons within the Creative Commons terms.",
+    "kn": "ಕ್ರಿಯೇಟಿವ್ ಕಾಮನ್ಸ್ ಷರತ್ತಿನಂತೆ ವಿಜ್ಞಾನ ಪಾಠಗಳಲ್ಲಿ ಭಾಗಗಳನ್ನು ಬಳಸಿ."
+   }
+  ]
+ },
+ "woodeypkrishna-sanchaya-net": {
+  "aboutEn": "Woodey P. Krishna is an educationist and social activist, president of the Karnataka Gandhi Smarak Nidhi.",
+  "aboutKn": "ವೂಡೇ ಪಿ. ಕೃಷ್ಣ ಶಿಕ್ಷಣ ತಜ್ಞರು, ಸಾಮಾಜಿಕ ಕಾರ್ಯಕರ್ತರು ಮತ್ತು ಕರ್ನಾಟಕ ಗಾಂಧಿ ಸ್ಮಾರಕ ನಿಧಿಯ ಅಧ್ಯಕ್ಷರು.",
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Use the books in Gandhian studies and value education.",
+    "kn": "ಗಾಂಧಿ ಅಧ್ಯಯನ ಮತ್ತು ಮೌಲ್ಯ ಶಿಕ್ಷಣದಲ್ಲಿ ಈ ಪುಸ್ತಕಗಳನ್ನು ಬಳಸಿ."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wooday_P._Krishna"
+   }
+  ]
+ },
+ "jayashrisukale-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Many books on the Sharanas",
+    "kn": "ಶರಣರ ಕುರಿತ ಹಲವು ಪುಸ್ತಕಗಳು"
+   },
+   {
+    "label": "partner",
+    "en": "Servants of Knowledge (SOK)",
+    "kn": "ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್ (SOK)"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Read about Sharanas such as Goggavve and Guddapura Danamma, then find their verses in Vachana Sanchaya.",
+    "kn": "ಗೊಗ್ಗವ್ವೆ, ಗುಡ್ಡಾಪುರ ದಾನಮ್ಮ ಮೊದಲಾದ ಶರಣರ ಕುರಿತು ಓದಿ, ವಚನ ಸಂಚಯದಲ್ಲಿ ವಚನಗಳನ್ನು ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "achala-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Jagruti women’s studies centre",
+    "kn": "ಜಾಗೃತಿ ಮಹಿಳಾ ಅಧ್ಯಯನ ಕೇಂದ್ರ"
+   },
+   {
+    "label": "period",
+    "en": "1985–2007",
+    "kn": "೧೯೮೫–೨೦೦೭"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Follow debates in women’s studies and the women’s movement in Kannada from 1985 to 2007.",
+    "kn": "೧೯೮೫ರಿಂದ ೨೦೦೭ರವರೆಗಿನ ಮಹಿಳಾ ಅಧ್ಯಯನ ಮತ್ತು ಚಳವಳಿಯ ಚರ್ಚೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+   }
+  ]
+ },
+ "arthamag-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Economics",
+    "kn": "ಅರ್ಥಶಾಸ್ತ್ರ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read economic ideas explained simply in Kannada for commerce and economics courses.",
+    "kn": "ವಾಣಿಜ್ಯ ಮತ್ತು ಅರ್ಥಶಾಸ್ತ್ರದ ವಿಚಾರಗಳನ್ನು ಸರಳ ಕನ್ನಡದಲ್ಲಿ ಓದಿ."
+   }
+  ]
+ },
+ "bhavana-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Jayant Kaikini",
+    "kn": "ಜಯಂತ ಕಾಯ್ಕಿಣಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "See Jayant Kaikini’s work as an editor.",
+    "kn": "ಸಂಪಾದಕರಾಗಿ ಜಯಂತ ಕಾಯ್ಕಿಣಿ ಅವರ ಕೆಲಸವನ್ನು ನೋಡಿ."
+   }
+  ]
+ },
+ "bisilabadhuku-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Chandrakanth Vaddu",
+    "kn": "ಚಂದ್ರಕಾಂತ ವಡ್ಡು"
+   }
+  ]
+ },
+ "deevatige-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Sirimane Nagaraj",
+    "kn": "ಸಿರಿಮನೆ ನಾಗರಾಜ್"
+   }
+  ]
+ },
+ "gaurilankesh-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "Gauri Lankesh Patrike Trust, lead partner in digitisation",
+    "kn": "ಗೌರಿ ಲಂಕೇಶ್ ಪತ್ರಿಕೆ ಟ್ರಸ್ಟ್, ಡಿಜಿಟಲೀಕರಣದ ಪ್ರಮುಖ ಸಹಯೋಗಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study Kannada tabloid journalism and public debate through 597 issues of one weekly.",
+    "kn": "ಒಂದು ವಾರಪತ್ರಿಕೆಯ ೫೯೭ ಸಂಚಿಕೆಗಳ ಮೂಲಕ ಕನ್ನಡ ಟ್ಯಾಬ್ಲಾಯ್ಡ್ ಪತ್ರಿಕೋದ್ಯಮ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಚರ್ಚೆಯನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "honganasu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "B. M. Shri Foundation",
+    "kn": "ಬಿ. ಎಂ. ಶ್ರೀ ಪ್ರತಿಷ್ಠಾನ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Trace the activities of the B. M. Shri Foundation through its own newsletter.",
+    "kn": "ಬಿ. ಎಂ. ಶ್ರೀ ಪ್ರತಿಷ್ಠಾನದ ಚಟುವಟಿಕೆಗಳನ್ನು ಅದರದೇ ವಾರ್ತಾಪತ್ರದಿಂದ ತಿಳಿಯಿರಿ."
+   }
+  ]
+ },
+ "hosamanushya-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "D. S. Nagabhushana",
+    "kn": "ಡಿ. ಎಸ್. ನಾಗಭೂಷಣ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Read it beside D. S. Nagabhushana’s collected books, also on Sanchaya.",
+    "kn": "ಸಂಚಯದಲ್ಲೇ ಇರುವ ಡಿ. ಎಸ್. ನಾಗಭೂಷಣ ಅವರ ಪುಸ್ತಕಗಳ ಜೊತೆಗೆ ಇದನ್ನು ಓದಿ."
+   }
+  ]
+ },
+ "hosatu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Navakarnataka Publications",
+    "kn": "ನವಕರ್ನಾಟಕ ಪಬ್ಲಿಕೇಷನ್ಸ್"
+   }
+  ]
+ },
+ "janapadavichara-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Janapada Seva Trust, led by Surendra Koulagi",
+    "kn": "ಜನಪದ ಸೇವಾ ಟ್ರಸ್ಟ್, ನೇತೃತ್ವ ಸುರೇಂದ್ರ ಕೌಲಗಿ"
+   }
+  ]
+ },
+ "kaanana-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Nature, wildlife and the environment",
+    "kn": "ಪ್ರಕೃತಿ, ವನ್ಯಜೀವಿ ಮತ್ತು ಪರಿಸರ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Bring wildlife and environment articles into school eco-clubs and science classes.",
+    "kn": "ವನ್ಯಜೀವಿ ಮತ್ತು ಪರಿಸರ ಲೇಖನಗಳನ್ನು ಶಾಲಾ ಪರಿಸರ ಸಂಘ ಮತ್ತು ವಿಜ್ಞಾನ ತರಗತಿಗಳಲ್ಲಿ ಬಳಸಿ."
+   },
+   {
+    "who": "public",
+    "en": "Nature lovers can learn about local wildlife in Kannada.",
+    "kn": "ಪ್ರಕೃತಿ ಪ್ರಿಯರು ವನ್ಯಜೀವಿಗಳ ಕುರಿತು ಕನ್ನಡದಲ್ಲಿ ತಿಳಿಯಬಹುದು."
+   }
+  ]
+ },
+ "kanaka-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Kannada Janamana, Mysuru",
+    "kn": "ಕನ್ನಡ ಜನಮನ, ಮೈಸೂರು"
+   },
+   {
+    "label": "period",
+    "en": "2014",
+    "kn": "೨೦೧೪"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Pick science articles in Kannada for class reading.",
+    "kn": "ತರಗತಿಯಲ್ಲಿ ಓದಲು ಕನ್ನಡದ ವಿಜ್ಞಾನ ಲೇಖನ ಆರಿಸಿ."
+   }
+  ]
+ },
+ "kasturi-sanchaya-net": {
+  "uses": [
+   {
+    "who": "writer",
+    "en": "See how a general-interest Kannada monthly was edited, and what its readers cared about.",
+    "kn": "ಸಾಮಾನ್ಯ ಓದುಗರ ಕನ್ನಡ ಮಾಸಿಕವೊಂದು ಹೇಗೆ ರೂಪುಗೊಂಡಿತ್ತು, ಓದುಗರ ಆಸಕ್ತಿ ಏನಿತ್ತು ನೋಡಿ."
+   }
+  ]
+ },
+ "kutuhali-sanchaya-net": {
+  "facts": [
+   {
+    "label": "period",
+    "en": "2021–2024",
+    "kn": "೨೦೨೧–೨೦೨೪"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Use recent science articles in Kannada for class and science clubs.",
+    "kn": "ಇತ್ತೀಚಿನ ಕನ್ನಡ ವಿಜ್ಞಾನ ಲೇಖನಗಳನ್ನು ತರಗತಿ ಮತ್ತು ವಿಜ್ಞಾನ ಸಂಘಗಳಲ್ಲಿ ಬಳಸಿ."
+   }
+  ]
+ },
+ "lochana-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "B. M. Shri Foundation",
+    "kn": "ಬಿ. ಎಂ. ಶ್ರೀ ಪ್ರತಿಷ್ಠಾನ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Find scholarly papers in Kannada to cite in a thesis.",
+    "kn": "ಪ್ರಬಂಧದಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಕನ್ನಡದ ವಿದ್ವತ್ ಲೇಖನಗಳನ್ನು ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "maathukathe-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Ninasam theatre school",
+    "kn": "ನೀನಾಸಂ ರಂಗಶಿಕ್ಷಣ ಕೇಂದ್ರ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Theatre students and groups can read Ninasam’s conversations on the stage.",
+    "kn": "ರಂಗ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ತಂಡಗಳು ರಂಗಭೂಮಿ ಕುರಿತ ನೀನಾಸಂ ಮಾತುಕತೆಗಳನ್ನು ಓದಬಹುದು."
+   }
+  ]
+ },
+ "mungaru-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Vaddarse Raghurama, also the publisher",
+    "kn": "ವಡ್ಡರ್ಸೆ ರಘುರಾಮ, ಪ್ರಕಾಶಕರೂ ಅವರೇ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Journalism students can study an independent Kannada daily.",
+    "kn": "ಪತ್ರಿಕೋದ್ಯಮ ವಿದ್ಯಾರ್ಥಿಗಳು ಕನ್ನಡ ದಿನಪತ್ರಿಕೆಯೊಂದನ್ನು ಅಧ್ಯಯನ ಮಾಡಬಹುದು."
+   }
+  ]
+ },
+ "munjavu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Sirimane Nagaraj",
+    "kn": "ಸಿರಿಮನೆ ನಾಗರಾಜ್"
+   }
+  ]
+ },
+ "naguvananda-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "B. Ranganatha Rao",
+    "kn": "ಬಿ. ರಂಗನಾಥರಾವ್"
+   },
+   {
+    "label": "publisher",
+    "en": "Subodha Prakatanalaya",
+    "kn": "ಸುಬೋಧ ಪ್ರಕಟಣಾಲಯ"
+   }
+  ]
+ },
+ "nammamanasa-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Manasa, a women’s organisation",
+    "kn": "ಮಾನಸ, ಮಹಿಳಾ ಸಂಸ್ಥೆ"
+   },
+   {
+    "label": "period",
+    "en": "Started in 1986",
+    "kn": "ಆರಂಭ ೧೯೮೬"
+   },
+   {
+    "label": "place",
+    "en": "Digitised at Gandhi Bhavan, Bengaluru",
+    "kn": "ಡಿಜಿಟಲೀಕರಣ: ಗಾಂಧಿ ಭವನ, ಬೆಂಗಳೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Study the women’s movement in Karnataka from inside one of its organisations.",
+    "kn": "ಕರ್ನಾಟಕದ ಮಹಿಳಾ ಚಳವಳಿಯನ್ನು ಅದರದೇ ಸಂಘಟನೆಯೊಂದರ ಪತ್ರಿಕೆಯಿಂದ ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "samvaada-sanchaya-net": {
+  "facts": [
+   {
+    "label": "editor",
+    "en": "Indudhara Honnapura",
+    "kn": "ಇಂದೂಧರ ಹೊನ್ನಾಪುರ"
+   },
+   {
+    "label": "period",
+    "en": "2002–2012",
+    "kn": "೨೦೦೨–೨೦೧೨"
+   }
+  ]
+ },
+ "sankula-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Creative arts",
+    "kn": "ಸೃಜನಶೀಲ ಕಲೆಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Read about the creative arts in Kannada.",
+    "kn": "ಸೃಜನಶೀಲ ಕಲೆಗಳ ಕುರಿತು ಕನ್ನಡದಲ್ಲಿ ಓದಿ."
+   }
+  ]
+ },
+ "siddhaganga-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Old students’ association of Siddhaganga Kshetra, Tumakuru",
+    "kn": "ಸಿದ್ಧಗಂಗಾ ಕ್ಷೇತ್ರದ ಹಳೆಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಘ, ತುಮಕೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Former students and followers of Siddhaganga can look back through its quarterly.",
+    "kn": "ಸಿದ್ಧಗಂಗೆಯ ಹಳೆಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಅಭಿಮಾನಿಗಳು ಹಿಂದಿನ ಸಂಚಿಕೆಗಳನ್ನು ನೋಡಬಹುದು."
+   }
+  ]
+ },
+ "sutra-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Dr. T. R. Anantharamu Science Foundation",
+    "kn": "ಡಾ. ಟಿ. ಆರ್. ಅನಂತರಾಮು ವಿಜ್ಞಾನ ಪ್ರತಿಷ್ಠಾನ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "teacher",
+    "en": "Use short science and maths articles in Kannada-medium classes.",
+    "kn": "ಕನ್ನಡ ಮಾಧ್ಯಮ ತರಗತಿಗಳಲ್ಲಿ ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದ ಲೇಖನಗಳನ್ನು ಬಳಸಿ."
+   }
+  ]
+ },
+ "archaeology-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Directorate of Archaeology and Museums, Mysuru",
+    "kn": "ಪ್ರಾಚ್ಯವಸ್ತು ಮತ್ತು ಸಂಗ್ರಹಾಲಯಗಳ ನಿರ್ದೇಶನಾಲಯ, ಮೈಸೂರು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Consult the Vijayanagara Adhyayana volumes for work on Hampi and the Vijayanagara period.",
+    "kn": "ಹಂಪಿ ಮತ್ತು ವಿಜಯನಗರ ಕಾಲದ ಅಧ್ಯಯನಕ್ಕೆ ‘ವಿಜಯನಗರ ಅಧ್ಯಯನ’ ಸಂಪುಟಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find published studies for history and archaeology dissertations.",
+    "kn": "ಇತಿಹಾಸ ಮತ್ತು ಪ್ರಾಚ್ಯವಸ್ತು ಅಧ್ಯಯನದ ಪ್ರಬಂಧಗಳಿಗೆ ಪ್ರಕಟಿತ ಸಂಶೋಧನೆಗಳನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "public",
+    "en": "Guides and heritage walkers can read the research behind the monuments.",
+    "kn": "ಮಾರ್ಗದರ್ಶಕರು ಮತ್ತು ಪರಂಪರೆ ಆಸಕ್ತರು ಸ್ಮಾರಕಗಳ ಹಿಂದಿನ ಸಂಶೋಧನೆ ಓದಬಹುದು."
+   }
+  ]
+ },
+ "ithihasadarshana-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Karnataka Itihasa Academy",
+    "kn": "ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಅಕಾಡೆಮಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Search past volumes for papers on Karnataka’s history before starting new work.",
+    "kn": "ಹೊಸ ಸಂಶೋಧನೆಗೆ ಮೊದಲು ಕರ್ನಾಟಕ ಇತಿಹಾಸದ ಕುರಿತ ಹಿಂದಿನ ಸಂಪುಟಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find Kannada papers to cite in history dissertations.",
+    "kn": "ಇತಿಹಾಸದ ಪ್ರಬಂಧಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಕನ್ನಡ ಲೇಖನಗಳನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Local historians can check what has been published about a place or dynasty.",
+    "kn": "ಸ್ಥಳೀಯ ಇತಿಹಾಸಕಾರರು ಒಂದು ಊರು ಅಥವಾ ರಾಜವಂಶದ ಕುರಿತ ಪ್ರಕಟಣೆಗಳನ್ನು ನೋಡಬಹುದು."
+   }
+  ]
+ },
+ "kuh-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Kannada University, Hampi",
+    "kn": "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Use Kannada University’s publications without travelling to Hampi.",
+    "kn": "ಹಂಪಿಗೆ ಹೋಗದೆ ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಪ್ರಕಟಣೆಗಳನ್ನು ಬಳಸಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find reference books for postgraduate and doctoral work in Kannada.",
+    "kn": "ಕನ್ನಡದ ಸ್ನಾತಕೋತ್ತರ ಮತ್ತು ಪಿಎಚ್‌ಡಿ ಅಧ್ಯಯನಕ್ಕೆ ಪರಾಮರ್ಶನ ಪುಸ್ತಕ ಹುಡುಕಿ."
+   },
+   {
+    "who": "library",
+    "en": "Point readers to university titles you do not hold.",
+    "kn": "ನಿಮ್ಮಲ್ಲಿಲ್ಲದ ವಿಶ್ವವಿದ್ಯಾಲಯ ಪುಸ್ತಕಗಳನ್ನು ಓದುಗರಿಗೆ ತೋರಿಸಿ."
+   }
+  ]
+ },
+ "lalitakale-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Karnataka Lalitakala Academy, Bengaluru",
+    "kn": "ಕರ್ನಾಟಕ ಲಲಿತಕಲಾ ಅಕಾಡೆಮಿ, ಬೆಂಗಳೂರು"
+   },
+   {
+    "label": "period",
+    "en": "Academy set up in 1961",
+    "kn": "ಅಕಾಡೆಮಿ ಸ್ಥಾಪನೆ ೧೯೬೧"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Read the Academy’s publications on art and artists.",
+    "kn": "ಕಲೆ ಮತ್ತು ಕಲಾವಿದರ ಕುರಿತ ಅಕಾಡೆಮಿಯ ಪ್ರಕಟಣೆಗಳನ್ನು ಓದಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find Kannada sources for fine arts courses.",
+    "kn": "ಲಲಿತಕಲಾ ಅಧ್ಯಯನಕ್ಕೆ ಕನ್ನಡ ಆಕರಗಳನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Trace the history of art in Karnataka through a public academy’s record.",
+    "kn": "ಅಕಾಡೆಮಿಯ ದಾಖಲೆಗಳ ಮೂಲಕ ಕರ್ನಾಟಕದ ಕಲಾ ಇತಿಹಾಸ ತಿಳಿಯಿರಿ."
+   }
+  ]
+ },
+ "shilpakale-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Karnataka Shilpakala Academy",
+    "kn": "ಕರ್ನಾಟಕ ಶಿಲ್ಪಕಲಾ ಅಕಾಡೆಮಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "artist",
+    "en": "Sculptors can study the Academy’s published work on their craft.",
+    "kn": "ಶಿಲ್ಪಿಗಳು ತಮ್ಮ ಕಲೆಯ ಕುರಿತ ಅಕಾಡೆಮಿಯ ಪ್ರಕಟಣೆಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Use the publications as sources on sculpture in Karnataka.",
+    "kn": "ಕರ್ನಾಟಕದ ಶಿಲ್ಪಕಲೆಯ ಅಧ್ಯಯನಕ್ಕೆ ಈ ಪ್ರಕಟಣೆಗಳನ್ನು ಆಕರವಾಗಿ ಬಳಸಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find Kannada reading for sculpture and art history courses.",
+    "kn": "ಶಿಲ್ಪಕಲೆ ಮತ್ತು ಕಲಾ ಇತಿಹಾಸದ ಅಧ್ಯಯನಕ್ಕೆ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "arebashe-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "Karnataka Arebhashe Culture and Literature Academy; Sanchi Foundation",
+    "kn": "ಕರ್ನಾಟಕ ಅರೆಭಾಷೆ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸಾಹಿತ್ಯ ಅಕಾಡೆಮಿ; ಸಂಚಿ ಫೌಂಡೇಶನ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read the Academy’s books online.",
+    "kn": "ಅಕಾಡೆಮಿಯ ಪುಸ್ತಕಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study Arebhashe language and culture from the Academy’s own publications.",
+    "kn": "ಅಕಾಡೆಮಿಯ ಪ್ರಕಟಣೆಗಳಿಂದಲೇ ಅರೆಭಾಷೆ ಮತ್ತು ಸಂಸ್ಕೃತಿಯನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Bring Arebhashe writing into schools and community programmes.",
+    "kn": "ಶಾಲೆ ಮತ್ತು ಸಮುದಾಯ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಅರೆಭಾಷೆ ಸಾಹಿತ್ಯ ಬಳಸಿ."
+   }
+  ]
+ },
+ "ondanemaale-sanchaya-net": {
+  "facts": [
+   {
+    "label": "people",
+    "en": "Kudpi Vasudeva Shenoy",
+    "kn": "ಕುಡ್ಪಿ ವಾಸುದೇವ ಶೆಣೈ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read the books of the Ondane Maale series together.",
+    "kn": "‘ಒಂದಾಣೆ ಮಾಲೆ’ಯ ಪುಸ್ತಕಗಳನ್ನು ಒಂದೇ ಕಡೆ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study a Kannada book series as publishing history.",
+    "kn": "ಕನ್ನಡ ಪುಸ್ತಕ ಮಾಲೆಯೊಂದನ್ನು ಪ್ರಕಟಣಾ ಇತಿಹಾಸವಾಗಿ ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Learn about Kudpi Vasudeva Shenoy, the Mangaluru journalist, playwright and humorist.",
+    "kn": "ಮಂಗಳೂರಿನ ಪತ್ರಕರ್ತ, ನಾಟಕಕಾರ ಮತ್ತು ಹಾಸ್ಯ ಬರಹಗಾರ ಕುಡ್ಪಿ ವಾಸುದೇವ ಶೆಣೈ ಅವರ ಕುರಿತು ತಿಳಿಯಿರಿ."
+   }
+  ]
+ },
+ "kannadasahityaranga-sanchaya-net": {
+  "facts": [
+   {
+    "label": "publisher",
+    "en": "Kannada Sahitya Ranga, USA",
+    "kn": "ಕನ್ನಡ ಸಾಹಿತ್ಯ ರಂಗ, ಅಮೆರಿಕ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "diaspora",
+    "en": "Read Kannada writing published from the United States.",
+    "kn": "ಅಮೆರಿಕದಿಂದ ಪ್ರಕಟವಾದ ಕನ್ನಡ ಸಾಹಿತ್ಯ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study Kannada writing from the diaspora.",
+    "kn": "ಹೊರನಾಡ ಕನ್ನಡ ಸಾಹಿತ್ಯವನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ."
+   },
+   {
+    "who": "public",
+    "en": "Kannada associations abroad can pick books for reading groups.",
+    "kn": "ಹೊರದೇಶದ ಕನ್ನಡ ಸಂಘಗಳು ಓದುವ ಗುಂಪುಗಳಿಗೆ ಪುಸ್ತಕ ಆರಿಸಬಹುದು."
+   }
+  ]
+ },
+ "dharmathadka-sanchaya-net": {
+  "facts": [
+   {
+    "label": "place",
+    "en": "Dharmathadka, Manjeshwar taluk, Kasaragod district, Kerala",
+    "kn": "ಧರ್ಮತ್ತಡ್ಕ, ಮಂಜೇಶ್ವರ ತಾಲೂಕು, ಕಾಸರಗೋಡು ಜಿಲ್ಲೆ, ಕೇರಳ"
+   },
+   {
+    "label": "period",
+    "en": "Library started in 1976",
+    "kn": "ಗ್ರಂಥಾಲಯ ಆರಂಭ ೧೯೭೬"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "People of the area can return to the books of their village library.",
+    "kn": "ಊರಿನವರು ತಮ್ಮ ಹಳ್ಳಿಯ ಗ್ರಂಥಾಲಯದ ಪುಸ್ತಕಗಳನ್ನು ಮತ್ತೆ ಓದಬಹುದು."
+   },
+   {
+    "who": "library",
+    "en": "Other village libraries can use it as a model for saving their own books.",
+    "kn": "ಇತರ ಹಳ್ಳಿಯ ಗ್ರಂಥಾಲಯಗಳು ತಮ್ಮ ಪುಸ್ತಕ ಉಳಿಸಲು ಇದನ್ನು ಮಾದರಿಯಾಗಿ ಬಳಸಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Study what a Kannada village library in Kasaragod kept.",
+    "kn": "ಕಾಸರಗೋಡಿನ ಒಂದು ಕನ್ನಡ ಹಳ್ಳಿ ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಏನಿತ್ತು ಎಂದು ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "ssacc-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Shri Shankar Arts and Commerce College, Navalgund",
+    "kn": "ಶ್ರೀ ಶಂಕರ ಆರ್ಟ್ಸ್ ಮತ್ತು ಕಾಮರ್ಸ್ ಕಾಲೇಜು, ನವಲಗುಂದ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "student",
+    "en": "Read valuable Kannada books from a college library without being on campus.",
+    "kn": "ಕಾಲೇಜಿಗೆ ಹೋಗದೆಯೇ ಅದರ ಗ್ರಂಥಾಲಯದ ಮೌಲ್ಯಯುತ ಕನ್ನಡ ಪುಸ್ತಕಗಳನ್ನು ಓದಿ."
+   },
+   {
+    "who": "library",
+    "en": "Other colleges can follow this example to open up their own older books.",
+    "kn": "ಇತರ ಕಾಲೇಜುಗಳು ತಮ್ಮ ಹಳೆಯ ಪುಸ್ತಕಗಳನ್ನು ತೆರೆದಿಡಲು ಈ ಮಾದರಿ ಅನುಸರಿಸಬಹುದು."
+   },
+   {
+    "who": "researcher",
+    "en": "Check it for titles that are hard to find elsewhere.",
+    "kn": "ಬೇರೆಡೆ ಸಿಗದ ಪುಸ್ತಕಗಳಿಗಾಗಿ ಇಲ್ಲಿ ಹುಡುಕಿ."
+   }
+  ]
+ },
+ "cftri-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Library of CSIR–Central Food Technological Research Institute",
+    "kn": "ಸಿಎಸ್‌ಐಆರ್–ಕೇಂದ್ರೀಯ ಆಹಾರ ತಂತ್ರಜ್ಞಾನ ಸಂಶೋಧನಾ ಸಂಸ್ಥೆಯ ಗ್ರಂಥಾಲಯ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "researcher",
+    "en": "Reach older food science and technology books that have left the library’s shelves.",
+    "kn": "ಗ್ರಂಥಾಲಯದ ಕಪಾಟಿನಿಂದ ಹೊರಹೋದ ಹಳೆಯ ಆಹಾರ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದ ಪುಸ್ತಕಗಳನ್ನು ಪಡೆಯಿರಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find background reading in food science without visiting Mysuru.",
+    "kn": "ಮೈಸೂರಿಗೆ ಹೋಗದೆ ಆಹಾರ ವಿಜ್ಞಾನದ ಪೂರಕ ಓದು ಹುಡುಕಿ."
+   },
+   {
+    "who": "library",
+    "en": "See a working example of digitising books before they are weeded out.",
+    "kn": "ತೆಗೆದುಹಾಕುವ ಪುಸ್ತಕಗಳನ್ನು ಡಿಜಿಟಲೀಕರಿಸಿ ಉಳಿಸಿದ ಮಾದರಿಯನ್ನು ನೋಡಿ."
+   }
+  ]
+ },
+ "sochara-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "Society for Community Health Awareness, Research and Action (SOCHARA)",
+    "kn": "ಸೋಚಾರ (SOCHARA)"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Health workers and volunteers can use the community health material in their work.",
+    "kn": "ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರು ಮತ್ತು ಸ್ವಯಂಸೇವಕರು ಸಮುದಾಯ ಆರೋಗ್ಯ ಸಾಮಗ್ರಿಯನ್ನು ತಮ್ಮ ಕೆಲಸದಲ್ಲಿ ಬಳಸಬಹುದು."
+   },
+   {
+    "who": "student",
+    "en": "Read real community health material for public health and social work courses.",
+    "kn": "ಸಾರ್ವಜನಿಕ ಆರೋಗ್ಯ ಮತ್ತು ಸಮಾಜಕಾರ್ಯ ಅಧ್ಯಯನಕ್ಕೆ ಈ ಸಾಮಗ್ರಿ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Study the history of community health work through SOCHARA’s resources.",
+    "kn": "ಸೋಚಾರ ಸಂಪನ್ಮೂಲಗಳ ಮೂಲಕ ಸಮುದಾಯ ಆರೋಗ್ಯ ಕಾರ್ಯದ ಇತಿಹಾಸ ಅಧ್ಯಯನ ಮಾಡಿ."
+   }
+  ]
+ },
+ "konkani-sanchaya-net": {
+  "facts": [
+   {
+    "label": "partner",
+    "en": "World Konkani Centre, Mangaluru; Servants of Knowledge (SOK)",
+    "kn": "ವಿಶ್ವ ಕೊಂಕಣಿ ಕೇಂದ್ರ, ಮಂಗಳೂರು; ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್ (SOK)"
+   },
+   {
+    "label": "languages",
+    "en": "Konkani in Devanagari, Kannada and Roman scripts",
+    "kn": "ದೇವನಾಗರಿ, ಕನ್ನಡ ಮತ್ತು ರೋಮನ್ ಲಿಪಿಗಳಲ್ಲಿ ಕೊಂಕಣಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read Konkani in the script you know: Devanagari, Kannada or Roman.",
+    "kn": "ನಿಮಗೆ ತಿಳಿದ ದೇವನಾಗರಿ, ಕನ್ನಡ ಅಥವಾ ರೋಮನ್ ಲಿಪಿಯಲ್ಲಿ ಕೊಂಕಣಿ ಓದಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Compare Konkani writing across its scripts, and consult a grammar and a dictionary.",
+    "kn": "ವಿವಿಧ ಲಿಪಿಗಳ ಕೊಂಕಣಿ ಬರವಣಿಗೆ ಹೋಲಿಸಿ, ವ್ಯಾಕರಣ ಮತ್ತು ನಿಘಂಟು ನೋಡಿ."
+   },
+   {
+    "who": "volunteer",
+    "en": "Lend books for scanning or help with the technical work.",
+    "kn": "ಸ್ಕ್ಯಾನ್ ಮಾಡಲು ಪುಸ್ತಕ ಕೊಡಿ, ಅಥವಾ ತಾಂತ್ರಿಕ ಕೆಲಸದಲ್ಲಿ ನೆರವಾಗಿ."
+   }
+  ]
+ },
+ "tulu-sanchaya-net": {
+  "facts": [
+   {
+    "label": "languages",
+    "en": "Tulu",
+    "kn": "ತುಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Read the Koti Chennaya story, Mandara Ramayana and other Tulu works.",
+    "kn": "ಕೋಟಿ ಚೆನ್ನಯ, ಮಂದಾರ ರಾಮಾಯಣ ಮೊದಲಾದ ತುಳು ಕೃತಿಗಳನ್ನು ಓದಿ."
+   },
+   {
+    "who": "learner",
+    "en": "Start on the Tulu script with the introduction in the collection.",
+    "kn": "ಸಂಗ್ರಹದಲ್ಲಿರುವ ಪರಿಚಯ ಪುಸ್ತಕದಿಂದ ತುಳು ಲಿಪಿ ಕಲಿಯಲು ಆರಂಭಿಸಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Use Basel Mission writings and Tulu retellings of the epics as sources.",
+    "kn": "ಬಾಸೆಲ್ ಮಿಷನ್ ಬರಹಗಳು ಮತ್ತು ತುಳು ಮಹಾಕಾವ್ಯ ನಿರೂಪಣೆಗಳನ್ನು ಆಕರವಾಗಿ ಬಳಸಿ."
+   }
+  ]
+ },
+ "odia-sanchaya-net": {
+  "facts": [
+   {
+    "label": "languages",
+    "en": "Odia",
+    "kn": "ಒಡಿಯಾ"
+   },
+   {
+    "label": "source",
+    "en": "Internet Archive",
+    "kn": "ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Browse Odia books from Internet Archive without searching title by title.",
+    "kn": "ಒಂದೊಂದಾಗಿ ಹುಡುಕದೆ ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ನ ಒಡಿಯಾ ಪುಸ್ತಕಗಳನ್ನು ನೋಡಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Find digitised Odia sources from outside Odisha.",
+    "kn": "ಒಡಿಶಾದ ಹೊರಗಿನಿಂದಲೂ ಡಿಜಿಟಲ್ ಒಡಿಯಾ ಆಕರಗಳನ್ನು ಪಡೆಯಿರಿ."
+   },
+   {
+    "who": "library",
+    "en": "See which Odia titles are already online.",
+    "kn": "ಯಾವ ಒಡಿಯಾ ಪುಸ್ತಕಗಳು ಈಗಾಗಲೇ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿವೆ ನೋಡಿ."
+   }
+  ]
+ },
+ "sindhi-sanchaya-net": {
+  "facts": [
+   {
+    "label": "languages",
+    "en": "Sindhi",
+    "kn": "ಸಿಂಧಿ"
+   }
+  ],
+  "uses": [
+   {
+    "who": "reader",
+    "en": "Find Sindhi books in one place, wherever you live.",
+    "kn": "ಎಲ್ಲಿದ್ದರೂ ಸಿಂಧಿ ಪುಸ್ತಕಗಳನ್ನು ಒಂದೇ ಕಡೆ ಹುಡುಕಿ."
+   },
+   {
+    "who": "researcher",
+    "en": "Work with a large set of digitised Sindhi print for language and history studies.",
+    "kn": "ಭಾಷೆ ಮತ್ತು ಇತಿಹಾಸ ಅಧ್ಯಯನಕ್ಕೆ ಡಿಜಿಟಲ್ ಸಿಂಧಿ ಪುಸ್ತಕಗಳ ದೊಡ್ಡ ಸಂಗ್ರಹ ಬಳಸಿ."
+   },
+   {
+    "who": "teacher",
+    "en": "Choose reading for Sindhi language classes.",
+    "kn": "ಸಿಂಧಿ ಭಾಷಾ ತರಗತಿಗಳಿಗೆ ಓದುವ ಸಾಮಗ್ರಿ ಆರಿಸಿ."
+   }
+  ]
+ },
+ "podcast-sanchaya-net": {
+  "facts": [
+   {
+    "label": "scope",
+    "en": "Kannada first, then India’s favourites",
+    "kn": "ಮೊದಲು ಕನ್ನಡ, ನಂತರ ಭಾರತದ ಜನಪ್ರಿಯ ಪಾಡ್‌ಕಾಸ್ಟ್‌ಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Find something in Kannada to listen to while travelling or working.",
+    "kn": "ಪ್ರಯಾಣ ಅಥವಾ ಕೆಲಸದ ನಡುವೆ ಕೇಳಲು ಕನ್ನಡ ಪಾಡ್‌ಕಾಸ್ಟ್ ಹುಡುಕಿ."
+   },
+   {
+    "who": "learner",
+    "en": "Hear longer conversations in natural Kannada.",
+    "kn": "ಸಹಜ ಕನ್ನಡದ ದೀರ್ಘ ಮಾತುಕತೆಗಳನ್ನು ಕೇಳಿ."
+   },
+   {
+    "who": "writer",
+    "en": "See which Kannada podcasts exist before you start one or pitch a guest.",
+    "kn": "ಹೊಸದು ಆರಂಭಿಸುವ ಅಥವಾ ಅತಿಥಿಯಾಗುವ ಮೊದಲು ಯಾವ ಕನ್ನಡ ಪಾಡ್‌ಕಾಸ್ಟ್‌ಗಳಿವೆ ನೋಡಿ."
+   }
+  ]
+ },
+ "cinema-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Rights holders’ YouTube channels and public-domain films on Internet Archive",
+    "kn": "ಹಕ್ಕುದಾರರ ಯೂಟ್ಯೂಬ್ ವಾಹಿನಿಗಳು ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ನ ಸಾರ್ವಜನಿಕ ಸ್ವತ್ತಿನ ಚಿತ್ರಗಳು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Watch Kannada films free from official uploads, with no pirated copies.",
+    "kn": "ನಕಲಿ ಪ್ರತಿಗಳಿಲ್ಲದೆ, ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ ಕನ್ನಡ ಚಿತ್ರಗಳನ್ನು ಉಚಿತವಾಗಿ ನೋಡಿ."
+   },
+   {
+    "who": "student",
+    "en": "Find classics to study for film and media courses.",
+    "kn": "ಚಲನಚಿತ್ರ ಮತ್ತು ಮಾಧ್ಯಮ ಅಧ್ಯಯನಕ್ಕೆ ಹಳೆಯ ಚಿತ್ರಗಳನ್ನು ಹುಡುಕಿ."
+   },
+   {
+    "who": "diaspora",
+    "en": "Share Kannada films with family abroad without looking for copies.",
+    "kn": "ಹೊರನಾಡಿನ ಕುಟುಂಬದೊಂದಿಗೆ ಕನ್ನಡ ಚಿತ್ರಗಳನ್ನು ಸುಲಭವಾಗಿ ಹಂಚಿಕೊಳ್ಳಿ."
+   }
+  ]
+ },
+ "news-sanchaya-net": {
+  "facts": [
+   {
+    "label": "source",
+    "en": "Prajavani, Vijaya Karnataka, Kannada Prabha, TV9, Public TV and others",
+    "kn": "ಪ್ರಜಾವಾಣಿ, ವಿಜಯ ಕರ್ನಾಟಕ, ಕನ್ನಡಪ್ರಭ, ಟಿವಿ೯, ಪಬ್ಲಿಕ್ ಟಿವಿ ಮೊದಲಾದವು"
+   }
+  ],
+  "uses": [
+   {
+    "who": "public",
+    "en": "Scan the day’s Kannada headlines from several outlets, then open the full report at its source.",
+    "kn": "ಹಲವು ಮಾಧ್ಯಮಗಳ ದಿನದ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಒಮ್ಮೆಗೇ ನೋಡಿ, ಪೂರ್ಣ ವರದಿಯನ್ನು ಮೂಲ ತಾಣದಲ್ಲಿ ಓದಿ."
+   },
+   {
+    "who": "writer",
+    "en": "Compare how different newsrooms headline the same event.",
+    "kn": "ಒಂದೇ ಘಟನೆಗೆ ವಿವಿಧ ಮಾಧ್ಯಮಗಳು ಕೊಟ್ಟ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಹೋಲಿಸಿ."
+   },
+   {
+    "who": "diaspora",
+    "en": "Keep up with Karnataka from abroad.",
+    "kn": "ಹೊರನಾಡಿನಿಂದಲೂ ಕರ್ನಾಟಕದ ಸುದ್ದಿ ತಿಳಿಯಿರಿ."
+   }
+  ]
+ }
+}

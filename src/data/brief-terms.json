@@ -1,0 +1,27 @@
+{
+ "labels": {
+  "works": ["Collection", "ಸಂಗ್ರಹ"], "people": ["People", "ವ್ಯಕ್ತಿಗಳು"], "period": ["Period", "ಕಾಲ"], "editor": ["Editor", "ಸಂಪಾದಕರು"],
+  "publisher": ["Publisher", "ಪ್ರಕಾಶಕರು"], "partner": ["Partners", "ಸಹಯೋಗ"], "source": ["Source", "ಆಕರ"], "place": ["Place", "ಸ್ಥಳ"],
+  "scope": ["Covers", "ವ್ಯಾಪ್ತಿ"], "languages": ["Languages", "ಭಾಷೆಗಳು"], "tools": ["Features", "ಸೌಲಭ್ಯಗಳು"], "formats": ["File formats", "ಕಡತ ಮಾದರಿಗಳು"],
+  "licence": ["Licence", "ಪರವಾನಗಿ"], "privacy": ["Privacy", "ಖಾಸಗಿತನ"], "price": ["Cost", "ವೆಚ್ಚ"], "award": ["Award", "ಪ್ರಶಸ್ತಿ"], "state": ["Stage", "ಹಂತ"]
+ },
+ "audiences": {
+  "reader": ["Readers", "ಓದುಗರು"], "student": ["Students", "ವಿದ್ಯಾರ್ಥಿಗಳು"], "teacher": ["Teachers", "ಅಧ್ಯಾಪಕರು"], "researcher": ["Researchers", "ಸಂಶೋಧಕರು"],
+  "writer": ["Writers and journalists", "ಲೇಖಕರು ಮತ್ತು ಪತ್ರಕರ್ತರು"], "artist": ["Artists and performers", "ಕಲಾವಿದರು"], "designer": ["Designers", "ವಿನ್ಯಾಸಕರು"],
+  "developer": ["Developers", "ತಂತ್ರಾಂಶ ಅಭಿವರ್ಧಕರು"], "publisher": ["Publishers", "ಪ್ರಕಾಶಕರು"], "library": ["Libraries and archives", "ಗ್ರಂಥಾಲಯಗಳು ಮತ್ತು ಪತ್ರಾಗಾರಗಳು"],
+  "office": ["Offices", "ಕಚೇರಿಗಳು"], "learner": ["Language learners", "ಭಾಷೆ ಕಲಿಯುವವರು"], "volunteer": ["Volunteers", "ಸ್ವಯಂಸೇವಕರು"],
+  "diaspora": ["Kannadigas away from home", "ಹೊರನಾಡ ಕನ್ನಡಿಗರು"], "public": ["General public", "ಸಾರ್ವಜನಿಕರು"]
+ },
+ "shared": {
+  "writers": [
+   { "who": "reader", "en": "Read the author’s books online in one place, including titles that are hard to find in shops.", "kn": "ಅಂಗಡಿಗಳಲ್ಲಿ ಸುಲಭವಾಗಿ ಸಿಗದವೂ ಸೇರಿದಂತೆ ಲೇಖಕರ ಪುಸ್ತಕಗಳನ್ನು ಒಂದೇ ಕಡೆ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಓದಿ." },
+   { "who": "researcher", "en": "Study the author’s work as a whole, and check quotations against the digitised pages.", "kn": "ಲೇಖಕರ ಬರವಣಿಗೆಯನ್ನು ಒಟ್ಟಾಗಿ ಅಧ್ಯಯನ ಮಾಡಿ, ಉಲ್ಲೇಖಗಳನ್ನು ಡಿಜಿಟಲ್ ಪುಟಗಳೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ." },
+   { "who": "library", "en": "Point readers to the collection when your library does not hold a title.", "kn": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯದಲ್ಲಿ ಇಲ್ಲದ ಪುಸ್ತಕಕ್ಕಾಗಿ ಓದುಗರಿಗೆ ಈ ಸಂಗ್ರಹ ತೋರಿಸಿ." }
+  ],
+  "mags": [
+   { "who": "reader", "en": "Browse past issues online, without looking for old copies.", "kn": "ಹಳೆಯ ಪ್ರತಿಗಳನ್ನು ಹುಡುಕದೆ ಹಿಂದಿನ ಸಂಚಿಕೆಗಳನ್ನು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಓದಿ." },
+   { "who": "researcher", "en": "Follow a subject, a writer or a public debate from issue to issue.", "kn": "ಒಂದು ವಿಷಯ, ಲೇಖಕ ಅಥವಾ ಸಾರ್ವಜನಿಕ ಚರ್ಚೆಯನ್ನು ಸಂಚಿಕೆಯಿಂದ ಸಂಚಿಕೆಗೆ ಅನುಸರಿಸಿ." },
+   { "who": "writer", "en": "Find what was reported or argued at the time, and cite the original issue.", "kn": "ಆ ಕಾಲದಲ್ಲಿ ಏನು ವರದಿಯಾಗಿತ್ತು, ಏನು ಚರ್ಚೆಯಾಗಿತ್ತು ಎಂದು ತಿಳಿದು, ಮೂಲ ಸಂಚಿಕೆಯನ್ನು ಉಲ್ಲೇಖಿಸಿ." }
+  ]
+ }
+}

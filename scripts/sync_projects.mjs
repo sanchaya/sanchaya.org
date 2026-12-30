@@ -12,7 +12,7 @@ const ECOSYSTEM_DIR = join(ROOT, 'public/ecosystem');
 const decode = (value = '') => value
   .replace(/<[^>]+>/g, ' ')
   .replace(/&amp;/g, '&').replace(/&#038;/g, '&').replace(/&nbsp;/g, ' ')
-  .replace(/&quot;/g, '"').replace(/&#8211;/g, '–').replace(/&#8217;/g, '’')
+  .replace(/&quot;/g, '"').replace(/&#8211;/g, '–').replace(/&#8217;/g, '’').replace(/&#x27;/g, "'")
   .replace(/\s+/g, ' ').trim();
 const pick = (html, pattern) => decode(html.match(pattern)?.[1] || '');
 const absolute = (href, base = SOURCE) => new URL(href, base).href;
@@ -54,6 +54,9 @@ async function worker() {
     const index = cursor++;
     const seed = seeds[index];
     const html = await (await get(seed.sourceUrl)).text();
+    const htmlEn = await (await get(seed.sourceUrl.replace('.org/', '.org/en/'))).text();
+    const sizeKn = pick(html, /<dt>ಗಾತ್ರ<\/dt><dd>([\s\S]*?)<\/dd>/), sizeEn = pick(htmlEn, /<dt>Size<\/dt><dd>([\s\S]*?)<\/dd>/);
+    const detailEn = pick(htmlEn, /<p class="pintro">([\s\S]*?)<\/p>/);
     const liveUrl = html.match(/<p class="pgo">[\s\S]*?<a[^>]+href="([^"]+)"/)?.[1] || `https://${seed.displayUrl}`;
     const ownership = classify(liveUrl);
     const imageHref = html.match(/<figure class="pfig">[\s\S]*?<img[^>]+src="([^"]+)"/)?.[1] || seed.sourceImage;
@@ -73,12 +76,16 @@ async function worker() {
     projects[index] = {
       slug: seed.slug,
       nameKn: pick(html, /<article class="work proj">[\s\S]*?<h1>([\s\S]*?)<\/h1>/) || seed.nameKn,
-      nameEn: seed.displayUrl,
+      nameEn: pick(htmlEn, /<article class="work proj">[\s\S]*?<h1>([\s\S]*?)<\/h1>/) || seed.displayUrl,
       category: seed.category,
       categoryKey: seed.categoryKey,
       url: liveUrl,
       summaryKn: pick(html, /<p class="tagline">([\s\S]*?)<\/p>/) || seed.summaryKn,
       detailKn: pick(html, /<p class="pintro">([\s\S]*?)<\/p>/) || seed.summaryKn,
+      summaryEn: pick(htmlEn, /<p class="tagline">([\s\S]*?)<\/p>/) || sizeEn || detailEn || undefined,
+      detailEn: detailEn || undefined,
+      sizeKn: sizeKn || undefined,
+      sizeEn: sizeEn || undefined,
       image: imagePath,
       imageSource,
       imageKind: imagePath ? 'catalogue-source' : undefined,

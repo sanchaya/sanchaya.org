@@ -23,6 +23,9 @@ export interface Project {
   summaryKn: string;
   summaryEn?: string;
   detailKn?: string;
+  detailEn?: string;
+  sizeKn?: string;
+  sizeEn?: string;
   image?: string;
   desktopImage?: string;
   mobileImage?: string;
@@ -43,3 +46,11 @@ export interface Project {
   imageKind?: string;
 }
 
+/** Hand-written notes for one project page; every key is optional. Labels and audiences are listed in brief-terms.json. */
+export interface Brief {
+  aboutEn?: string;
+  aboutKn?: string;
+  facts?: { label: string; en: string; kn: string }[];
+  uses?: { who: string; en: string; kn: string }[];
+  sources?: { title: string; url: string }[];
+}
