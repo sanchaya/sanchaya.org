@@ -1,0 +1,24 @@
+/* The support pages and the support section on the homepages. */
+.support-block{margin-bottom:80px;scroll-margin-top:16px}
+.support-block h2,.support-brief h2{font-size:clamp(1.7rem,3.4vw,2.8rem);line-height:1.4;margin:0 0 .6em}
+.support-lead{max-width:760px;color:var(--muted);font-size:1.1rem}
+.page-hero .buttons,.support-brief .buttons,.give .buttons{justify-content:flex-start;margin-top:28px}
+.reasons,.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 40px}
+.reasons>div{border-top:2px solid var(--purple);padding-top:16px}
+.reasons h3,.ways h3{font-size:1.25rem;line-height:1.5;margin:0 0 6px}
+.reasons p,.ways p{color:var(--muted);margin:0}
+.ways{gap:16px}
+.ways>div{border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.ways p{flex:1;margin-bottom:14px}
+.ways a,.give p a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.support-block .stat strong{font-family:var(--sans);font-size:clamp(1.9rem,4vw,3.2rem)}
+.give{background:var(--wash);border-radius:24px;padding:clamp(24px,5vw,56px)}
+.give>p{max-width:760px}
+.give .button.secondary{background:#fff}
+.support-brief{padding:80px 0;background:var(--wash)}
+.support-brief .reasons{margin-top:36px}
+.support-brief .button.secondary{background:#fff}
+.support-brief:lang(en) h2,.support-block:lang(en) h2{line-height:1.2}
+.site-header nav .support-link{border-radius:999px;padding:9px 16px;background:var(--purple);color:#fff;text-align:center}
+.site-header nav .support-link:hover,.site-header nav .support-link[aria-current=page]{background:var(--ink);color:#fff}
+@media(min-width:801px) and (max-width:1000px){.site-header nav{gap:14px}.site-header nav a{white-space:nowrap}}

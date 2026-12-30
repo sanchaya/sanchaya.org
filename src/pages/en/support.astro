@@ -1,0 +1,7 @@
+---
+import Base from '../../layouts/Base.astro';
+import SupportCase from '../../components/SupportCase.astro';
+import {support} from '../../data/support';
+const {title,description}=support.en;
+---
+<Base lang="en" title={`${title} — Sanchaya`} description={description}><SupportCase lang="en"/></Base>

@@ -5,7 +5,6 @@ export const sections = {
   reports: ['Reports','Read the published reports documenting digital heritage work and collaborations.'],
   contact: ['Contact','Contact the Sanchaya team for queries about projects, contributions and partnerships.'],
   contribute: ['Contribute','Help with software, transcription, metadata review, Kannada translation, research and community outreach.'],
-  support: ['Support Sanchaya','Help sustain open-access digital infrastructure, language resources and preservation. For institutional support, contact the team.'],
   community: ['Community','Community participation makes open knowledge possible. Join the work through review, research, transcription and code.'],
   partnerships: ['Partnerships','We welcome collaborative work with institutions, researchers, libraries and communities. Attribution and permissions are reviewed project by project.'],
   literature: ['Literature','Explore searchable Kannada literary collections and author archives.'],
