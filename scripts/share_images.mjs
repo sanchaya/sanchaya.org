@@ -8,7 +8,7 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const types = { jpg: 'jpeg', png: 'png', webp: 'webp' };
 const src = async path => `data:image/${types[path.split('.').pop()]};base64,${await readFile('public' + path, 'base64')}`;
 const logo = await src('/brand/sanchaya-logo.png');
-const captures = await Promise.all(catalog.filter(p => p.desktopImage).reverse().slice(0, 6).map(p => src(p.desktopImage)));
+const captures = await Promise.all(['bhasha', 'digital', 'fonts', 'classical-kannada', 'pustaka', 'vachana'].map(name => src(`/project-captures/${name}-sanchaya-desktop.webp`)));
 
 const site = (title, lead) => `<div class="text"><div class="brand"><img src="${logo}"><b>ಸಂಚಯ<small>Sanchaya</small></b></div>
   <h1>${title}</h1><p>${lead}</p><span>sanchaya.org</span></div><div class="wall">${captures.map(c => `<img src="${c}">`).join('')}</div>`;
@@ -20,7 +20,7 @@ const project = async p => {
   // Catalogue text cards and plain logos would only repeat the name, so the summary goes there instead.
   const image = p.desktopImage || (p.imageSource?.includes('archive.org/services/img') && !badCovers.has(p.slug) && p.image);
   return `<div class="text"><div class="brand"><img src="${logo}"><b>ಸಂಚಯ<small>Sanchaya</small></b></div>
-  <h1>${esc(p.nameKn)}</h1><p>${esc(p.nameEn)}</p><span>${new URL(p.url).host}</span></div>
+  <h1>${esc(p.nameKn)}</h1><p>${esc(p.nameEn)}</p><span>${p.url.replace(/^https?:\/\/|\/$/g, '')}</span></div>
   <div class="shot">${image ? `<img src="${await src(image)}">` : `<blockquote>${esc(p.summaryKn)}</blockquote>`}</div>`;
 };
 const cards = [

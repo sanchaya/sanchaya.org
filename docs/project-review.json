@@ -3,34 +3,6 @@
   "sourceCount": 119,
   "review": [
     {
-      "slug": "sanchaya-github-io-karnata-keyboard",
-      "nameKn": "ಕನ್ನಡ ಕೀಲಿಮಣೆ",
-      "nameEn": "sanchaya.github.io/karnata-keyboard",
-      "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
-      "categoryKey": "tools",
-      "url": "https://sanchaya.github.io/karnata-keyboard/",
-      "summaryKn": "ಪದ ಸಲಹೆಗಳೊಂದಿಗೆ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ",
-      "detailKn": "ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಕನ್ನಡ ಟೈಪ್ ಮಾಡಿ ಯೂನಿಕೋಡ್ ಪಠ್ಯ ಪಡೆಯಿರಿ. ಟ್ಯಾಬ್ ಅಥವಾ ಬಾಣದ ಕೀಲಿಗಳಿಂದ ಆರಿಸಬಹುದಾದ ಪದ ಸಲಹೆಗಳಿವೆ.",
-      "imageSource": "https://classicalkannada.org/img/sp/sanchaya-github-io-karnata-keyboard.webp",
-      "status": "unverified-live-status",
-      "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-karnata-keyboard/",
-      "ownership": "review-required"
-    },
-    {
-      "slug": "sanchaya-github-io-font-quality-inspector",
-      "nameKn": "ಅಕ್ಷರರೂಪ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷಕ",
-      "nameEn": "sanchaya.github.io/font-quality-inspector",
-      "category": "ಉಪಕರಣಗಳು, ನಿಘಂಟು ಮತ್ತು ನಕ್ಷೆಗಳು",
-      "categoryKey": "tools",
-      "url": "https://sanchaya.github.io/font-quality-inspector/",
-      "summaryKn": "ಕನ್ನಡ ಅಕ್ಷರರೂಪಗಳ ಯೂನಿಕೋಡ್ ವ್ಯಾಪ್ತಿ ಮತ್ತು ನಿಯಮಗಳ ಪರಿಶೀಲನೆ",
-      "detailKn": "ಕನ್ನಡ ಅಕ್ಷರರೂಪದ ಯೂನಿಕೋಡ್ ವ್ಯಾಪ್ತಿ, ಓಪನ್‌ಟೈಪ್ ಜೋಡಣೆ ನಿಯಮಗಳು (GSUB, GPOS), ಅಳತೆಗಳು ಮತ್ತು ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ.",
-      "imageSource": "https://classicalkannada.org/img/sp/sanchaya-github-io-font-quality-inspector.webp",
-      "status": "unverified-live-status",
-      "sourceUrl": "https://classicalkannada.org/sanchaya/sanchaya-github-io-font-quality-inspector/",
-      "ownership": "review-required"
-    },
-    {
       "slug": "sanchaya-github-io-gandhisanchaya",
       "nameKn": "ಗಾಂಧಿ ಸಂಚಯ (ಸಂಪನ್ಮೂಲ ತಾಣ)",
       "nameEn": "sanchaya.github.io/gandhisanchaya",
@@ -59,5 +31,5 @@
       "ownership": "review-required"
     }
   ],
-  "publishedCount": 117
+  "publishedCount": 124
 }
