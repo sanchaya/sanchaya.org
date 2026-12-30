@@ -30,3 +30,7 @@ This adds a compact “ಸಂಚಯ ಜಾಲ · Network” control. It searches
 5. Add cross-portal search adapters only where collections expose a stable public search API; never scrape private or rate-limited endpoints.
 
 The shared component must preserve each portal’s branding, accessibility and independent deployment. External partner resources remain labelled as such.
+
+## Opening a portal inside the wall
+
+A portal that sends `X-Frame-Options` opens on the wall only if it also sends `Content-Security-Policy: frame-ancestors 'self' https://sanchaya.org`. Since 30 December 2026 one Cloudflare response header rule on the sanchaya.net zone, "Allow the Sanchaya wall to open these sites", adds this for twelve portals. Turning the rule off undoes it. The live audit logs every portal that still refuses.

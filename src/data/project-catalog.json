@@ -56,7 +56,7 @@
     "mobileImage": "/project-captures/daasa-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:45.835Z",
     "captureSource": "https://daasa.sanchaya.net/",
-    "embeddable": false,
+    "embeddable": true,
     "detailEn": "About 13,900 keertanes of the Haridasas. Browse by letter, search the full text, or go by poet."
   },
   {
@@ -86,7 +86,7 @@
     "mobileImage": "/project-captures/pustaka-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:51.417Z",
     "captureSource": "https://pustaka.sanchaya.net/",
-    "embeddable": false,
+    "embeddable": true,
     "detailEn": "An index of about 122,000 Kannada books, gathered from Internet Archive, Servants of Knowledge (SOK), Osmania University, the Digital Library of India, bookshops and ISBN records."
   },
   {
@@ -165,7 +165,7 @@
     "aliases": [],
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false
+    "embeddable": true
   },
   {
     "slug": "archives-sanchaya",
@@ -321,7 +321,7 @@
     "mobileImage": "/project-captures/pada-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:24.238Z",
     "captureSource": "https://pada.sanchaya.net/",
-    "embeddable": false,
+    "embeddable": true,
     "detailEn": "Search more than 100 Kannada dictionaries at once, along with Kannada Wiktionary and words added by the community."
   },
   {
@@ -369,7 +369,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Verses of the Mankutimmana Kagga, one for each day",
     "detailEn": "D. V. Gundappa's Mankutimmana Kagga with a verse for each day, the poems in sections, keyword research and a glossary."
   },
@@ -530,7 +530,7 @@
     "featured": false,
     "liveStatus": "unconfirmed",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Volunteers transcribe old handwritten documents together",
     "detailEn": "Volunteers read old handwritten documents and type them out together. It is built on FromThePage."
   },
@@ -622,7 +622,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Trains a Tesseract OCR model to read old printed Kannada",
     "detailEn": "Trains a Tesseract OCR model, kan_hist, to read historical printed Kannada. Released under the Apache 2.0 licence."
   },
@@ -737,7 +737,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "A crowdsourcing platform for Kannada language technology",
     "detailEn": "A crowdsourcing platform for Kannada language technology. It gathers the Kannada names of books, authors and publishers from the Osmania University and Digital Library of India collections, and links to Pustaka Sanchaya."
   },
@@ -808,7 +808,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Janna's poetry, with research on it",
     "detailEn": "The poetry of Janna, with research by keyword and a glossary. The site is marked as an early version."
   },
@@ -831,7 +831,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Ranna's poetry, with research on it",
     "detailEn": "Ranna's poetry, with a portion of it for each day."
   },
@@ -854,7 +854,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Verses of the Kavirajamarga, with keywords",
     "detailEn": "Passages of Srivijaya's Kavirajamarga, with a portion for each day, sections by part, research by keyword and a glossary."
   },
@@ -877,7 +877,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Sarvajna's verses, with research on them",
     "detailEn": "Sarvajna's vachanas, with one for each day."
   },
@@ -900,7 +900,7 @@
     "featured": false,
     "liveStatus": "reachable",
     "lastChecked": "2026-12-28T17:37:34.231Z",
-    "embeddable": false,
+    "embeddable": true,
     "summaryEn": "Stories of Vaddaradhane, the earliest Kannada prose work",
     "detailEn": "The stories of Vaddaradhane, the earliest Kannada prose work, about great figures of the Jain tradition, starting with the story of Sukumaraswamy."
   },
