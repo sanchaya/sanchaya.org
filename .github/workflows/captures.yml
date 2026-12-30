@@ -4,9 +4,6 @@ on:
   workflow_dispatch:
     inputs:
       slugs: { description: 'Project slugs to photograph again; empty takes only projects without a picture', required: false }
-  push:
-    branches: ['claude/**']
-    paths: [scripts/capture_projects.mjs]
 permissions: { contents: write }
 jobs:
   capture:
