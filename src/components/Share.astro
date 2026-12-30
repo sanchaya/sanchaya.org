@@ -1,0 +1,47 @@
+---
+// One share sheet per page. Any <button popovertarget="share"> opens it; data-share-url and data-share-title on that button share another page instead.
+import '../styles/share.css';
+const { lang = 'kn', url, title } = Astro.props;
+const en = lang === 'en';
+const targets = [
+  ['WhatsApp', 'https://wa.me/?text={t}%0A{u}'],
+  ['Facebook', 'https://www.facebook.com/sharer/sharer.php?u={u}'],
+  ['X', 'https://twitter.com/intent/tweet?text={t}&url={u}'],
+  ['LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url={u}'],
+  ['Telegram', 'https://t.me/share/url?url={u}&text={t}'],
+  [en ? 'Email' : 'ಇಮೇಲ್', 'mailto:?subject={t}&body={u}'],
+];
+const fill = (template: string) => template.replace('{t}', () => encodeURIComponent(title)).replace('{u}', () => encodeURIComponent(url));
+---
+<div class="share" id="share" popover role="dialog" aria-labelledby="share-head">
+  <div class="share-top"><h2 id="share-head">{en ? 'Share' : 'ಹಂಚಿಕೊಳ್ಳಿ'}</h2><button type="button" popovertarget="share" popovertargetaction="hide" aria-label={en ? 'Close' : 'ಮುಚ್ಚಿ'}>×</button></div>
+  <p id="share-title">{title}</p>
+  <div class="share-list">
+    {targets.map(([name, template]) => <a href={fill(template)} data-template={template} target={template.startsWith('http') ? '_blank' : undefined} rel="noopener">{name}</a>)}
+    <button type="button" id="share-copy">{en ? 'Copy link' : 'ಕೊಂಡಿ ನಕಲಿಸಿ'}</button>
+    <button type="button" id="share-more" hidden>{en ? 'More apps' : 'ಇತರ ಆ್ಯಪ್‌ಗಳು'}</button>
+  </div>
+  <p id="share-status" role="status"></p>
+</div>
+<script>
+  const sheet = document.getElementById('share')!, status = document.getElementById('share-status')!, more = document.getElementById('share-more')!;
+  const meta = (name: string) => document.querySelector<HTMLMetaElement>(`meta[property="og:${name}"]`)!.content;
+  const en = document.documentElement.lang === 'en';
+  let url = meta('url'), title = meta('title');
+  more.hidden = !navigator.share;
+  // Runs before the browser opens the sheet for the same click.
+  document.addEventListener('click', e => {
+    const button = (e.target as Element).closest<HTMLElement>('[popovertarget="share"]');
+    if (!button || sheet.contains(button)) return;
+    url = button.dataset.shareUrl || meta('url'); title = button.dataset.shareTitle || meta('title');
+    document.getElementById('share-title')!.textContent = title;
+    status.textContent = '';
+    for (const a of sheet.querySelectorAll<HTMLAnchorElement>('[data-template]'))
+      a.href = a.dataset.template!.replace('{t}', () => encodeURIComponent(title)).replace('{u}', () => encodeURIComponent(url));
+  }, true);
+  document.getElementById('share-copy')!.onclick = async () => {
+    try { await navigator.clipboard.writeText(url); status.textContent = en ? 'Link copied' : 'ಕೊಂಡಿ ನಕಲಾಗಿದೆ'; }
+    catch { status.textContent = url; }  // copying is blocked here, so show the link to select by hand
+  };
+  more.onclick = () => navigator.share({ title, url }).catch(() => {});  // rejects when the person closes the system sheet
+</script>

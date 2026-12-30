@@ -1,12 +1,13 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import ShareButton from '../../../components/ShareButton.astro';
 import ProjectBrief from '../../../components/ProjectBrief.astro';
 import {projectPaths} from '../../../data/registry';
 import type {Project} from '../../../types';
 export function getStaticPaths(){return projectPaths();}
 const {project}=Astro.props as {project:Project};
 ---
-<Base lang="en" title={`${project.nameEn} — Sanchaya`} description={project.detailEn||project.summaryEn||project.nameEn} image={project.desktopImage||project.image} alternatePath={`/projects/${project.slug}/`} canonicalPath={`/en/projects/${project.slug}/`}>
+<Base lang="en" title={`${project.nameEn} — Sanchaya`} description={project.detailEn||project.summaryEn||project.nameEn} shareImage={`/share/${project.slug}.jpg`} alternatePath={`/projects/${project.slug}/`} canonicalPath={`/en/projects/${project.slug}/`}>
 <article class="prose"><h1>{project.nameEn}</h1><p lang="kn">{project.nameKn}</p>{(project.desktopImage||project.image)&&<figure class="project-shot"><img src={project.desktopImage||project.image} alt={`Screenshot of ${project.nameEn}`} loading="eager"/><figcaption>{project.desktopImage?<>Live portal capture · {project.capturedAt?.slice(0,10)} · <a href={project.captureSource||project.url}>Source</a></>:<>Catalogue preview{project.imageSource&&<a href={project.imageSource}> · Image source</a>}</>}</figcaption></figure>}{project.mobileImage&&<details class="mobile-shot"><summary>Mobile view</summary><img src={project.mobileImage} alt={`Mobile view: ${project.nameEn}`} loading="lazy"/></details>}
-<ProjectBrief project={project} lang="en"/><p><a class="button" href={project.url}>Open project ↗</a></p>{project.repository&&<p><a href={project.repository}>Source repository</a></p>}<p>Located on a Sanchaya domain. Current live status, detailed attribution and licensing must be checked at the source.</p><p><a href="/en/projects/">All projects</a></p></article>
+<ProjectBrief project={project} lang="en"/><p class="share-row"><a class="button" href={project.url}>Open project ↗</a><ShareButton lang="en" class="share-inline"/></p>{project.repository&&<p><a href={project.repository}>Source repository</a></p>}<p>Located on a Sanchaya domain. Current live status, detailed attribution and licensing must be checked at the source.</p><p><a href="/en/projects/">All projects</a></p></article>
 </Base>

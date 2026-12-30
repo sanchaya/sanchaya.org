@@ -11,7 +11,9 @@ async function visit(dir) {
     if (entry.isDirectory()) await visit(path);
     else if (entry.name.endsWith('.html')) {
       const source = await readFile(path, 'utf8');
-      const output = source.replace(/(href|src|action)=(['"])\/(?!\/)/g, `$1=$2${prefix}/`);
+      const output = source.replace(/(href|src|action)=(['"])\/(?!\/)/g, `$1=$2${prefix}/`)
+        // Social sites read these two, and would otherwise look for the preview's pages on the live site.
+        .replace(/(property="og:(?:url|image)" content=")https:\/\/sanchaya\.org\//g, `$1https://sanchaya.github.io${prefix}/`);
       await writeFile(path, output);
     }
   }

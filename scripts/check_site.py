@@ -8,6 +8,8 @@ class Check(HTMLParser):
         super().__init__()
         self.path=path
     def handle_starttag(self,tag,attrs):
+        meta=dict(attrs)
+        if meta.get('property')=='og:image': attrs=[('src',urlsplit(meta['content']).path)]
         for k,v in attrs:
             if not v or k not in ('src','href','action'): continue
             u=urlsplit(v)

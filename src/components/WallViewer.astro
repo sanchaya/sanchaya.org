@@ -1,5 +1,6 @@
 ---
 import { wall } from '../data/wall';
+import ShareButton from './ShareButton.astro';
 const { lang = 'kn' } = Astro.props;
 const en = lang === 'en';
 const base = en ? '/en' : '';
@@ -22,6 +23,7 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
     <button type="button" id="v-close">‹ {en ? 'Back' : 'ಹಿಂತಿರುಗಿ'}</button>
     <strong id="v-name"></strong>
     <a id="v-about" href={`${base}/projects/`}>{en ? 'About' : 'ಪರಿಚಯ'}</a>
+    <ShareButton lang={lang} id="v-share" class="share-open"/>
     <a id="v-full" href="https://sanchaya.org/" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a>
   </div>
   <div class="vbody" id="v-body"></div>
@@ -47,6 +49,8 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
     $('v-name').textContent = name;
     $<HTMLAnchorElement>('v-about').href = tile.href;
     $<HTMLAnchorElement>('v-full').href = url;
+    $('v-share').dataset.shareUrl = tile.href;  // the project's own page: social sites never see the part after #
+    $('v-share').dataset.shareTitle = `${name} — ${document.documentElement.lang === 'en' ? 'Sanchaya' : 'ಸಂಚಯ'}`;
     if (tile.dataset.embed !== undefined) {
       const frame = document.createElement('iframe');  // a new frame each time, so opening one adds no extra Back step
       frame.title = name; frame.allow = 'autoplay; fullscreen; clipboard-write'; frame.src = url;
@@ -88,7 +92,7 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
     if (current) location.replace(hash); else location.hash = hash;  // switching projects keeps Back pointing at the wall
   });
   addEventListener('hashchange', sync);
-  addEventListener('keydown', e => { if (e.key === 'Escape') panel.inert ? current && close() : setDock(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector(':is(:popover-open)')) panel.inert ? current && close() : setDock(false); });
   $('v-close').onclick = close;
   tab.onclick = () => setDock(true);
   $('dock-close').onclick = () => setDock(false);
