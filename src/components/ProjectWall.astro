@@ -1,0 +1,29 @@
+---
+import '../styles/wall.css';
+import { projects } from '../data/registry';
+import { wall } from '../data/wall';
+const { lang = 'kn' } = Astro.props;
+const en = lang === 'en';
+---
+<section class="wall" id="wall" data-pagefind-ignore>
+  <div class="wall-head">
+    <h2>{en ? 'Every project, in one place' : 'ಎಲ್ಲ ಯೋಜನೆಗಳು, ಒಂದೇ ತಾಣದಲ್ಲಿ'}</h2>
+    <p>{en ? `${projects.length} projects. Tap one to open it here.` : `${projects.length} ಯೋಜನೆಗಳು. ಯಾವುದನ್ನಾದರೂ ಒತ್ತಿ, ಇಲ್ಲಿಯೇ ತೆರೆಯಿರಿ.`}</p>
+    <nav class="wall-chips" aria-label={en ? 'Project categories' : 'ಯೋಜನೆಗಳ ವಿಭಾಗಗಳು'}>
+      {wall.map(g => <a href={`#wall-${g.key}`}>{en ? g.en : g.kn} <small>{g.items.length}</small></a>)}
+    </nav>
+  </div>
+  {wall.map(g => <section class={`wall-group g-${g.key}`} id={`wall-${g.key}`}>
+    <h3>{en ? g.en : g.kn} <small>{g.items.length}</small></h3>
+    <div class="tiles">
+      {g.items.map(p => {
+        const image = p.desktopImage || p.image;
+        const cover = !p.desktopImage && p.imageSource?.includes('archive.org/services/img');
+        return <a class:list={['tile', { big: p.featured, cover }]} href={`${en ? '/en' : ''}/projects/${p.slug}/`} data-open={p.slug} data-url={p.url} data-embed={p.embeddable ? '' : undefined}>
+          {image ? <img src={image} alt="" loading="lazy" decoding="async"/> : <span class="ph" lang="kn" aria-hidden="true">{p.nameKn}</span>}
+          <span class="tb"><b lang={en ? 'en' : 'kn'}>{en ? p.nameEn : p.nameKn}</b><small lang={en && p.summaryEn ? 'en' : 'kn'}>{en ? (p.summaryEn || p.nameKn) : p.summaryKn}</small></span>
+        </a>;
+      })}
+    </div>
+  </section>)}
+</section>

@@ -21,6 +21,7 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run sync-projects
+      - run: node scripts/check_live.mjs
       - run: npm run prepare-data
       - name: Import protected WordPress backup when available
         run: |

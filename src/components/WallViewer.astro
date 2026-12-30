@@ -1,0 +1,105 @@
+---
+import { wall } from '../data/wall';
+const { lang = 'kn' } = Astro.props;
+const en = lang === 'en';
+const base = en ? '/en' : '';
+const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive/', 'ಬರಹಗಳು', 'Archive'], ['/reports/', 'ವರದಿಗಳು', 'Reports'], ['/impact/', 'ಪರಿಣಾಮ', 'Impact'], ['/contribute/', 'ಕೈಜೋಡಿಸಿ', 'Contribute']];
+---
+<aside class="dock" id="dock" aria-label={en ? 'All projects' : 'ಎಲ್ಲ ಯೋಜನೆಗಳು'}>
+  <button type="button" class="dock-tab" id="dock-tab" aria-controls="dock-panel" aria-expanded="false">{en ? 'Projects' : 'ಯೋಜನೆಗಳು'}</button>
+  <div class="dock-panel" id="dock-panel" inert>
+    <div class="dock-head"><b>{en ? 'Sanchaya projects' : 'ಸಂಚಯದ ಯೋಜನೆಗಳು'}</b><button type="button" id="dock-close" aria-label={en ? 'Close menu' : 'ಮೆನು ಮುಚ್ಚಿ'}>×</button></div>
+    <nav class="wall-chips" aria-label={en ? 'Sections' : 'ವಿಭಾಗಗಳು'}><a href="#wall">{en ? 'The wall' : 'ಮುಖಪುಟ'}</a>{sections.map(([href, kn, name]) => <a href={base + href}>{en ? name : kn}</a>)}</nav>
+    <input id="dock-search" type="search" aria-label={en ? 'Search projects' : 'ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ'} placeholder={en ? 'Search projects' : 'ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ'}/>
+    {wall.map(g => <div class={`dock-group g-${g.key}`}><h2>{en ? g.en : g.kn}</h2><ul>
+      {g.items.map(p => <li data-search={`${p.nameKn} ${p.nameEn} ${p.url}`.normalize('NFC').toLowerCase()}><a href={`#w=${p.slug}`} data-open={p.slug} lang={en ? 'en' : 'kn'}>{en ? p.nameEn : p.nameKn}</a></li>)}
+    </ul></div>)}
+    <p id="dock-none" role="status"></p>
+  </div>
+</aside>
+<dialog class="viewer" id="viewer" aria-labelledby="v-name">
+  <div class="vbar">
+    <button type="button" id="v-close">‹ {en ? 'Back' : 'ಹಿಂತಿರುಗಿ'}</button>
+    <strong id="v-name"></strong>
+    <a id="v-about" href={`${base}/projects/`}>{en ? 'About' : 'ಪರಿಚಯ'}</a>
+    <a id="v-full" href="https://sanchaya.org/" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a>
+  </div>
+  <div class="vbody" id="v-body"></div>
+  <template id="v-card"><div class="vcard"><img alt=""/><h2></h2><p class="vsum"></p>
+    <p class="vnote">{en ? 'This site can only be opened on its own page.' : 'ಈ ತಾಣವನ್ನು ಅದರದೇ ಪುಟದಲ್ಲಿ ಮಾತ್ರ ತೆರೆಯಬಹುದು.'}</p>
+    <a class="button" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a></div></template>
+</dialog>
+<script>
+  // The address decides what is open: #w=<slug> shows that project, anything else shows the wall.
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const viewer = $<HTMLDialogElement>('viewer'), panel = $('dock-panel'), tab = $('dock-tab'), search = $<HTMLInputElement>('dock-search');
+  const page = document.querySelectorAll<HTMLElement>('.site-header, main, footer');
+  const tiles = new Map([...document.querySelectorAll<HTMLAnchorElement>('.tile')].map(t => [t.dataset.open, t]));
+  let current: HTMLAnchorElement | undefined;
+
+  const setDock = (open: boolean) => {
+    $('dock').classList.toggle('open', open); panel.inert = !open; tab.setAttribute('aria-expanded', String(open));
+    if (open) search.focus(); else if (panel.contains(document.activeElement)) tab.focus();
+  };
+
+  function show(tile: HTMLAnchorElement) {
+    const name = tile.querySelector('b')!.textContent!, url = tile.dataset.url!, body = $('v-body');
+    $('v-name').textContent = name;
+    $<HTMLAnchorElement>('v-about').href = tile.href;
+    $<HTMLAnchorElement>('v-full').href = url;
+    if (tile.dataset.embed !== undefined) {
+      const frame = document.createElement('iframe');  // a new frame each time, so opening one adds no extra Back step
+      frame.title = name; frame.allow = 'autoplay; fullscreen; clipboard-write'; frame.src = url;
+      body.replaceChildren(frame);
+    } else {
+      const card = $<HTMLTemplateElement>('v-card').content.cloneNode(true) as DocumentFragment, img = card.querySelector('img')!, src = tile.querySelector('img')?.src;
+      if (src) img.src = src; else img.remove();
+      card.querySelector('h2')!.textContent = name;
+      card.querySelector('.vsum')!.textContent = tile.querySelector('small')!.textContent;
+      card.querySelector('a')!.href = url;
+      body.replaceChildren(card);
+    }
+    for (const a of panel.querySelectorAll<HTMLElement>('[data-open]')) a.dataset.open === tile.dataset.open ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+    if (!viewer.open) { viewer.show(); page.forEach(el => { el.inert = true; }); document.documentElement.classList.add('viewing'); }
+    $('v-close').focus();
+  }
+
+  function sync() {
+    const tile = location.hash.startsWith('#w=') ? tiles.get(location.hash.slice(3)) : undefined;
+    if (tile === current) return;
+    const last = current;
+    current = tile;
+    if (tile) return show(tile);
+    viewer.close(); $('v-body').replaceChildren();
+    page.forEach(el => { el.inert = false; }); document.documentElement.classList.remove('viewing');
+    panel.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    last?.focus({ preventScroll: true });
+  }
+  const close = () => { history.replaceState(null, '', location.pathname + location.search); sync(); };
+
+  document.addEventListener('click', e => {
+    const a = (e.target as Element).closest?.('a');
+    if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (panel.contains(a)) setDock(false);
+    if (!a.dataset.open) return;
+    e.preventDefault();
+    const hash = '#w=' + a.dataset.open;
+    if (current) location.replace(hash); else location.hash = hash;  // switching projects keeps Back pointing at the wall
+  });
+  addEventListener('hashchange', sync);
+  addEventListener('keydown', e => { if (e.key === 'Escape') panel.inert ? current && close() : setDock(false); });
+  $('v-close').onclick = close;
+  tab.onclick = () => setDock(true);
+  $('dock-close').onclick = () => setDock(false);
+  search.oninput = () => {
+    const q = search.value.normalize('NFC').toLowerCase().trim();
+    let n = 0;
+    for (const group of panel.querySelectorAll<HTMLElement>('.dock-group')) {
+      let shown = 0;
+      for (const li of group.querySelectorAll('li')) { li.hidden = !li.dataset.search!.includes(q); if (!li.hidden) shown++; }
+      group.hidden = !shown; n += shown;
+    }
+    $('dock-none').textContent = n ? '' : document.documentElement.lang === 'en' ? 'No project matches.' : 'ಹೊಂದುವ ಯೋಜನೆ ಸಿಗಲಿಲ್ಲ.';
+  };
+  sync();
+</script>
