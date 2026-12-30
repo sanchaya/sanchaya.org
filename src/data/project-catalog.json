@@ -54,7 +54,8 @@
     "desktopImage": "/project-captures/daasa-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/daasa-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:45.835Z",
-    "captureSource": "https://daasa.sanchaya.net/"
+    "captureSource": "https://daasa.sanchaya.net/",
+    "embeddable": false
   },
   {
     "slug": "pustaka-sanchaya",
@@ -141,7 +142,8 @@
     "desktopImage": "/project-captures/digital-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/digital-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:08.961Z",
-    "captureSource": "https://digital.sanchaya.net/"
+    "captureSource": "https://digital.sanchaya.net/",
+    "embeddable": true
   },
   {
     "slug": "patrike-sanchaya",
@@ -157,7 +159,8 @@
     "status": "unverified-live-status",
     "aliases": [],
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "archives-sanchaya",
@@ -173,7 +176,8 @@
     "status": "unverified-live-status",
     "aliases": [],
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "bhasha-sanchaya",
@@ -201,7 +205,8 @@
     "desktopImage": "/project-captures/bhasha-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/bhasha-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:18.441Z",
-    "captureSource": "https://bhasha.sanchaya.net/"
+    "captureSource": "https://bhasha.sanchaya.net/",
+    "embeddable": true
   },
   {
     "slug": "radio-sanchaya",
@@ -225,7 +230,8 @@
     "imageSource": "https://radio.sanchaya.net/img/og.png",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "tv-sanchaya",
@@ -249,7 +255,8 @@
     "imageSource": "https://tv.sanchaya.net/img/og.png",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "panchama-sanchaya",
@@ -273,7 +280,8 @@
     "imageSource": "https://classicalkannada.org/img/sp/panchama-sanchaya-net.webp",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "pada-sanchaya",
@@ -326,7 +334,8 @@
     "imageSource": "https://karnata.sanchaya.net/og-image.png",
     "imageKind": "catalogue-source",
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "kagga-sanchaya-net",
@@ -346,7 +355,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "kittel-sanchaya-net",
@@ -366,7 +376,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "converter-sanchaya-net",
@@ -386,7 +397,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "dani-sanchaya-net",
@@ -406,7 +418,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "chandassu-sanchaya-net",
@@ -426,7 +439,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "vyakarana-sanchaya-net",
@@ -446,7 +460,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kaibaraha-sanchaya-net",
@@ -466,7 +481,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "transcribe-sanchaya-net",
@@ -486,7 +502,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "unconfirmed",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "typekannada-sanchaya-net",
@@ -506,7 +523,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "typetest-sanchaya-net",
@@ -526,7 +544,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ocr-sanchaya-net",
@@ -546,7 +565,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "trainocr-sanchaya-net",
@@ -566,7 +586,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "shaili-sanchaya-net",
@@ -586,7 +607,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "grantha-sanchaya-net",
@@ -606,7 +628,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "isbn-sanchaya-net",
@@ -626,7 +649,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "prashasti-sanchaya-net",
@@ -646,7 +670,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "samooha-sanchaya-net",
@@ -666,7 +691,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "gandhi-sanchaya-net",
@@ -686,7 +712,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "yakshagana-sanchaya-net",
@@ -706,7 +733,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "janna-sanchaya-net",
@@ -726,7 +754,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "ranna-sanchaya-net",
@@ -746,7 +775,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "kaviraja-sanchaya-net",
@@ -766,7 +796,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "sarvajna-sanchaya-net",
@@ -786,7 +817,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "vaddaradhane-sanchaya-net",
@@ -806,7 +838,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": false
   },
   {
     "slug": "apmalathi-sanchaya-net",
@@ -826,7 +859,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "basavarajaswamy-sanchaya-net",
@@ -844,7 +878,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "bhshridhar-sanchaya-net",
@@ -864,7 +899,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "cpnagaraj-sanchaya-net",
@@ -884,7 +920,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "dsn-sanchaya-net",
@@ -904,7 +941,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "galaganatha-sanchaya-net",
@@ -924,7 +962,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "gamakashankara-sanchaya-net",
@@ -944,7 +983,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "gkrishnappa-sanchaya-net",
@@ -964,7 +1004,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "gtn-sanchaya-net",
@@ -984,7 +1025,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "havanur-sanchaya-net",
@@ -1004,7 +1046,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "hdc-sanchaya-net",
@@ -1024,7 +1067,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kadanakuppe-sanchaya-net",
@@ -1044,7 +1088,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kaikini-sanchaya-net",
@@ -1064,7 +1109,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kamat-sanchaya-net",
@@ -1084,7 +1130,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kanavi-sanchaya-net",
@@ -1104,7 +1151,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ksk-sanchaya-net",
@@ -1124,7 +1172,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kvn-sanchaya-net",
@@ -1144,7 +1193,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kvsubbanna-sanchaya-net",
@@ -1164,7 +1214,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "marakini-sanchaya-net",
@@ -1184,7 +1235,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "mvenkataswamy-sanchaya-net",
@@ -1204,7 +1256,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "niranjana-sanchaya-net",
@@ -1224,7 +1277,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "oln-sanchaya-net",
@@ -1244,7 +1298,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "padmashreedhar-sanchaya-net",
@@ -1264,7 +1319,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "pavem-sanchaya-net",
@@ -1284,7 +1340,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "pvn-sanchaya-net",
@@ -1304,7 +1361,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ramjandarga-sanchaya-net",
@@ -1324,7 +1382,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "rlakshminarayana-sanchaya-net",
@@ -1344,7 +1403,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "rvbhandari-sanchaya-net",
@@ -1364,7 +1424,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "savitha-sanchaya-net",
@@ -1384,7 +1445,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "shantanaik-sanchaya-net",
@@ -1404,7 +1466,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "shirahatti-sanchaya-net",
@@ -1424,7 +1487,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "tranantharamu-sanchaya-net",
@@ -1444,7 +1508,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "vijayasubbaraj-sanchaya-net",
@@ -1464,7 +1529,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "woodeypkrishna-sanchaya-net",
@@ -1484,7 +1550,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "jayashrisukale-sanchaya-net",
@@ -1504,7 +1571,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "achala-sanchaya-net",
@@ -1524,7 +1592,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "antaranga-sanchaya-net",
@@ -1544,7 +1613,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "arthamag-sanchaya-net",
@@ -1564,7 +1634,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "bhavana-sanchaya-net",
@@ -1584,7 +1655,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "bisilabadhuku-sanchaya-net",
@@ -1604,7 +1676,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "deevatige-sanchaya-net",
@@ -1624,7 +1697,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "gaurilankesh-sanchaya-net",
@@ -1644,7 +1718,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "honganasu-sanchaya-net",
@@ -1664,7 +1739,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "hosamanushya-sanchaya-net",
@@ -1684,7 +1760,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "hosatu-sanchaya-net",
@@ -1704,7 +1781,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "janapadavichara-sanchaya-net",
@@ -1724,7 +1802,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kaanana-sanchaya-net",
@@ -1744,7 +1823,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kanaka-sanchaya-net",
@@ -1764,7 +1844,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "karmaveera-sanchaya-net",
@@ -1784,7 +1865,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kasturi-sanchaya-net",
@@ -1804,7 +1886,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kutuhali-sanchaya-net",
@@ -1824,7 +1907,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "lochana-sanchaya-net",
@@ -1844,7 +1928,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "maathukathe-sanchaya-net",
@@ -1864,7 +1949,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "mungaru-sanchaya-net",
@@ -1884,7 +1970,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "munjavu-sanchaya-net",
@@ -1904,7 +1991,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "naguvananda-sanchaya-net",
@@ -1924,7 +2012,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "nammamanasa-sanchaya-net",
@@ -1944,7 +2033,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "samvaada-sanchaya-net",
@@ -1964,7 +2054,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "sankula-sanchaya-net",
@@ -1984,7 +2075,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "siddhaganga-sanchaya-net",
@@ -2004,7 +2096,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "sutra-sanchaya-net",
@@ -2024,7 +2117,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "archaeology-sanchaya-net",
@@ -2044,7 +2138,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ithihasadarshana-sanchaya-net",
@@ -2064,7 +2159,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kuh-sanchaya-net",
@@ -2084,7 +2180,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "lalitakale-sanchaya-net",
@@ -2104,7 +2201,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "shilpakale-sanchaya-net",
@@ -2124,7 +2222,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "arebashe-sanchaya-net",
@@ -2144,7 +2243,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ondanemaale-sanchaya-net",
@@ -2164,7 +2264,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "kannadasahityaranga-sanchaya-net",
@@ -2184,7 +2285,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "dharmathadka-sanchaya-net",
@@ -2204,7 +2306,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "ssacc-sanchaya-net",
@@ -2224,7 +2327,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "cftri-sanchaya-net",
@@ -2244,7 +2348,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "sochara-sanchaya-net",
@@ -2264,7 +2369,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "konkani-sanchaya-net",
@@ -2284,7 +2390,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "tulu-sanchaya-net",
@@ -2304,7 +2411,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "odia-sanchaya-net",
@@ -2324,7 +2432,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "sindhi-sanchaya-net",
@@ -2344,7 +2453,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "podcast-sanchaya-net",
@@ -2364,7 +2474,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "cinema-sanchaya-net",
@@ -2384,7 +2495,8 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   },
   {
     "slug": "news-sanchaya-net",
@@ -2404,6 +2516,7 @@
     "aliases": [],
     "featured": false,
     "liveStatus": "reachable",
-    "lastChecked": "2026-12-28T17:37:34.231Z"
+    "lastChecked": "2026-12-28T17:37:34.231Z",
+    "embeddable": true
   }
 ]
