@@ -19,6 +19,11 @@ async function check(path, viewport) {
   await page.click(`.tile[data-open="${framed}"]`);
   await page.locator('#v-body iframe').waitFor();
   assert.equal(await hash(), '#w=' + framed);
+  await page.click('#v-share');  // shares the project's own page, and Escape closes only the sheet
+  const shared = new URL(await page.locator('#share a').first().getAttribute('href')).searchParams.get('text').split('\n')[1];
+  assert(shared.endsWith(`${path}projects/${framed}/`), shared);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#share').isVisible(), false); assert.equal(await open(), 1);
   await page.keyboard.press('Escape');
   assert.equal(await open(), 0); assert.equal(await hash(), '');
   assert.equal(await page.evaluate(() => document.activeElement.dataset.open), framed, 'focus returns to the tile');
@@ -39,6 +44,9 @@ async function check(path, viewport) {
   await page.frameLocator('#v-body iframe').locator('#in').click();
   await page.click('#v-close');
   assert.equal(await open(), 0);
+  await page.click('.site-header .share-open');
+  assert.match(await page.locator('#share a').first().getAttribute('href'), new RegExp(encodeURIComponent(await page.locator('meta[property="og:url"]').getAttribute('content')) + '$'));
+  await page.keyboard.press('Escape');
   assert.deepEqual(errors, []);
   await context.close();
 }
