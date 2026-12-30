@@ -18,6 +18,8 @@
   border-radius: 1.5rem;
   box-shadow: 0 1.5rem 4.5rem #2d358e14;
 }
+.project-shot figcaption { margin-top: 0.75rem; line-height: 1.6; font-size: 0.9rem; color: var(--muted); }
+.prose .eyebrow { font: 600 0.95rem var(--sans); letter-spacing: 0; }
 .project-note {
   margin: 2.5rem 0;
   padding: 1.5rem;
@@ -26,3 +28,4 @@
   line-height: 1.7;
 }
 .mobile-shot{margin:1.5rem 0 2rem;padding:1rem;border:1px solid var(--line);border-radius:1rem}.mobile-shot summary{cursor:pointer;font-weight:600}.mobile-shot img{display:block;margin:1rem auto 0;max-width:min(100%,390px);height:auto;border:1px solid var(--line);border-radius:.5rem}
+.prose .legacy-content :is(h1,h2){font-size:1.7rem}
