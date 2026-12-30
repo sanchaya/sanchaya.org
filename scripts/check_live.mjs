@@ -18,3 +18,4 @@ const checkedAt=new Date().toISOString();
 for(let i=0;i<projects.length;i++){projects[i].liveStatus=results[i].result;projects[i].lastChecked=checkedAt;projects[i].embeddable=Boolean(results[i].embeddable);}
 await writeFile('src/data/project-catalog.json',JSON.stringify(projects,null,2)+'\n');
 console.log(results.reduce((a,r)=>(a[r.result]=(a[r.result]||0)+1,a),{}));
+console.log('Cannot open inside the wall:',results.filter(r=>!r.embeddable).map(r=>r.slug).join(' ')||'none');

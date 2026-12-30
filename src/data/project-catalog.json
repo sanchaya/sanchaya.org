@@ -25,7 +25,8 @@
     "desktopImage": "/project-captures/vachana-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/vachana-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:40.478Z",
-    "captureSource": "https://vachana.sanchaya.net/"
+    "captureSource": "https://vachana.sanchaya.net/",
+    "embeddable": true
   },
   {
     "slug": "daasa-sanchaya",
@@ -81,7 +82,8 @@
     "desktopImage": "/project-captures/pustaka-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/pustaka-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:51.417Z",
-    "captureSource": "https://pustaka.sanchaya.net/"
+    "captureSource": "https://pustaka.sanchaya.net/",
+    "embeddable": false
   },
   {
     "slug": "fonts-sanchaya",
@@ -110,7 +112,8 @@
     "desktopImage": "/project-captures/fonts-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/fonts-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:47:58.190Z",
-    "captureSource": "https://fonts.sanchaya.net/"
+    "captureSource": "https://fonts.sanchaya.net/",
+    "embeddable": true
   },
   {
     "slug": "digital-sanchaya",
@@ -298,7 +301,8 @@
     "desktopImage": "/project-captures/pada-sanchaya-desktop.webp",
     "mobileImage": "/project-captures/pada-sanchaya-mobile.webp",
     "capturedAt": "2026-12-28T17:48:24.238Z",
-    "captureSource": "https://pada.sanchaya.net/"
+    "captureSource": "https://pada.sanchaya.net/",
+    "embeddable": false
   },
   {
     "slug": "karnata-sanchaya",

@@ -25,9 +25,9 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
     <a id="v-full" href="https://sanchaya.org/" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a>
   </div>
   <div class="vbody" id="v-body"></div>
-  <template id="v-card"><div class="vcard"><img alt=""/><h2></h2><p class="vsum"></p>
+  <div class="vcard" id="v-card" hidden><img alt=""/><h2></h2><p class="vsum"></p>
     <p class="vnote">{en ? 'This site can only be opened on its own page.' : 'ಈ ತಾಣವನ್ನು ಅದರದೇ ಪುಟದಲ್ಲಿ ಮಾತ್ರ ತೆರೆಯಬಹುದು.'}</p>
-    <a class="button" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a></div></template>
+    <a class="button" href="https://sanchaya.org/" target="_blank" rel="noopener">{en ? 'Open site' : 'ತಾಣ ತೆರೆಯಿರಿ'} ↗</a></div>
 </dialog>
 <script>
   // The address decides what is open: #w=<slug> shows that project, anything else shows the wall.
@@ -52,7 +52,8 @@ const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive
       frame.title = name; frame.allow = 'autoplay; fullscreen; clipboard-write'; frame.src = url;
       body.replaceChildren(frame);
     } else {
-      const card = $<HTMLTemplateElement>('v-card').content.cloneNode(true) as DocumentFragment, img = card.querySelector('img')!, src = tile.querySelector('img')?.src;
+      const card = $('v-card').cloneNode(true) as HTMLElement, img = card.querySelector('img')!, src = tile.querySelector('img')?.src;
+      card.hidden = false; card.removeAttribute('id');
       if (src) img.src = src; else img.remove();
       card.querySelector('h2')!.textContent = name;
       card.querySelector('.vsum')!.textContent = tile.querySelector('small')!.textContent;
