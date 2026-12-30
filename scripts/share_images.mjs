@@ -12,13 +12,11 @@ const captures = await Promise.all(['bhasha', 'digital', 'fonts', 'classical-kan
 
 const site = (title, lead) => `<div class="text"><div class="brand"><img src="${logo}"><b>ಸಂಚಯ<small>Sanchaya</small></b></div>
   <h1>${title}</h1><p>${lead}</p><span>sanchaya.org</span></div><div class="wall">${captures.map(c => `<img src="${c}">`).join('')}</div>`;
-// These scans open on a blank page or a scanner's notice, not a cover.
-const badCovers = new Set(['galaganatha-sanchaya-net', 'niranjana-sanchaya-net']);
 const project = async p => {
   // Some portals already publish a 1200x630 preview of their own: use it whole.
   if (!p.desktopImage && /\/og(-image)?\.png$/.test(p.imageSource || '')) return `<img class="own" src="${await src(p.image)}">`;
   // Catalogue text cards and plain logos would only repeat the name, so the summary goes there instead.
-  const image = p.desktopImage || (p.imageSource?.includes('archive.org/services/img') && !badCovers.has(p.slug) && p.image);
+  const image = p.desktopImage || (p.imageSource?.includes('archive.org/services/img') && p.image);
   return `<div class="text"><div class="brand"><img src="${logo}"><b>ಸಂಚಯ<small>Sanchaya</small></b></div>
   <h1>${esc(p.nameKn)}</h1><p>${esc(p.nameEn)}</p><span>${p.url.replace(/^https?:\/\/|\/$/g, '')}</span></div>
   <div class="shot">${image ? `<img src="${await src(image)}">` : `<blockquote>${esc(p.summaryKn)}</blockquote>`}</div>`;
