@@ -8,15 +8,15 @@
 .share-list{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .share button,.share-list a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:500 .95rem/1.4 var(--sans);text-align:center;cursor:pointer}
 .share [hidden]{display:none}
-.share .share-top button{width:40px;min-height:40px;border-radius:50%;font-size:1.2rem}
+.share .share-top button{width:44px;min-height:44px;border-radius:50%;font-size:1.2rem}
 .share-list :is(a,button):hover{border-color:var(--purple);background:var(--wash)}
 .share-open,.share-inline{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:600 .85rem/1.4 var(--sans);cursor:pointer}
-.share-open{min-height:40px;padding:4px 14px;margin-left:20px}
+.share-open{min-height:44px;padding:4px 14px;margin-left:20px}
 .share-inline{padding:12px 22px;font-size:1rem}
 :is(.share-open,.share-inline):hover{border-color:var(--purple)}
 .share-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 @media(max-width:800px){.share-open{order:1;margin-left:auto;margin-right:12px}.menu{order:2}}
 .vbar .share-open{order:0;margin:0}
 /* Icon only where the bar has no room for the word. */
-@media(max-width:360px),(min-width:801px) and (max-width:1100px){.site-header .share-open{padding:0;width:40px;justify-content:center}.site-header .share-open span{display:none}}
-@media(max-width:640px){.vbar .share-open{padding:0;width:40px;flex:none;justify-content:center}.vbar .share-open span{display:none}}
+@media(max-width:360px),(min-width:801px) and (max-width:1100px){.site-header .share-open{padding:0;width:44px;justify-content:center}.site-header .share-open span{display:none}}
+@media(max-width:640px){.vbar .share-open{padding:0;width:44px;flex:none;justify-content:center}.vbar .share-open span{display:none}}
