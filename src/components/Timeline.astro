@@ -1,0 +1,45 @@
+---
+import '../styles/timeline.css';
+import events from '../data/timeline.json';
+import startDates from '../data/project-starts.json';
+import { projects } from '../data/registry';
+const { lang = 'kn' } = Astro.props;
+const en = lang === 'en';
+const starts = startDates as Record<string, { date: string; repo?: string; post?: string }>;
+const day = (date: string) => {
+  const [y, m, d] = date.split('-').map(Number);
+  return m ? new Intl.DateTimeFormat(en ? 'en-IN' : 'kn-IN-u-nu-latn', { year: 'numeric', month: 'long', day: d ? 'numeric' : undefined, timeZone: 'UTC' }).format(Date.UTC(y, m - 1, d || 1)) : String(y);
+};
+const source = (url: string) => {
+  const kind = url.startsWith('/') ? ['Article', 'ಬರಹ'] : url.includes('github.com') ? ['Code', 'ಕೋಡ್'] : url.includes('archive.org') ? ['Recording', 'ದಾಖಲೆ'] : ['Joint report', 'ಜಂಟಿ ವರದಿ'];
+  return kind[en ? 0 : 1] + (url.startsWith('/') ? '' : ' ↗');
+};
+const dated = projects.filter(p => starts[p.slug]).sort((a, b) => starts[a.slug].date.localeCompare(starts[b.slug].date));
+const undated = projects.filter(p => !starts[p.slug]);
+const href = (slug: string) => `${en ? '/en' : ''}/projects/${slug}/`;
+const years = [...new Set([...events, ...Object.values(starts)].map(x => x.date.slice(0, 4)))].sort().map(year => {
+  const begun = dated.filter(p => starts[p.slug].date.startsWith(year));
+  return { year, events: events.filter(e => e.date.startsWith(year)), shown: begun.slice(0, 10), more: begun.slice(10), count: begun.length };
+});
+const begun = (n: number) => en ? `${n} ${n === 1 ? 'project' : 'projects'} begun` : `${n} ${n === 1 ? 'ಯೋಜನೆ' : 'ಯೋಜನೆಗಳು'} ಆರಂಭ`;
+---
+<nav class="years" aria-label={en ? 'Years' : 'ವರ್ಷಗಳು'}>{years.map(y => <a href={`#y${y.year}`}>{y.year}</a>)}</nav>
+{years.map(y => <section class="year" id={`y${y.year}`} aria-labelledby={`h${y.year}`}>
+  <h2 id={`h${y.year}`}>{y.year}</h2>
+  <div>
+    {y.events.length > 0 && <ol class="events">{y.events.map(e => { const t = en ? e.en : e.kn; return <li>
+      <time datetime={e.date}>{day(e.date)}</time><h3>{t.title}</h3><p>{t.text} <a href={e.source}>{source(e.source)}</a></p></li>; })}</ol>}
+    {y.count > 0 && <>
+      <h3 class="begun">{begun(y.count)}</h3>
+      {[y.shown, y.more].map((list, i) => { const tiles = <ul class="starts">{list.map(p => <li><a href={href(p.slug)}>
+        {p.desktopImage || p.image ? <img src={p.desktopImage || p.image} alt="" loading="lazy" decoding="async"/> : <span class="ph" aria-hidden="true"></span>}
+        <b>{en ? p.nameEn : p.nameKn}</b><time datetime={starts[p.slug].date}>{day(starts[p.slug].date.slice(0, 7))}</time></a></li>)}</ul>;
+        return !list.length ? null : i ? <details><summary>{en ? `Show ${list.length} more` : `ಇನ್ನೂ ${list.length} ಯೋಜನೆಗಳನ್ನು ತೋರಿಸಿ`}</summary>{tiles}</details> : tiles; })}
+    </>}
+  </div>
+</section>)}
+<div class="timeline-note">
+  <h2>{en ? 'How these dates were found' : 'ಈ ದಿನಾಂಕಗಳು ಎಲ್ಲಿಂದ?'}</h2>
+  <p>{en ? 'Each project appears at its earliest public record we could find: the first change in its public code, or an article on this site. A site may have opened to readers later than that, and the books and magazines in it are often much older. Many of these projects are joint work with Sanchi Foundation, Servants of Knowledge, writers’ families, publishers and institutions.' : 'ಪ್ರತಿ ಯೋಜನೆಯನ್ನು ನಮಗೆ ಸಿಕ್ಕ ಅದರ ಅತ್ಯಂತ ಹಳೆಯ ಸಾರ್ವಜನಿಕ ದಾಖಲೆಯ ದಿನಾಂಕದಲ್ಲಿ ತೋರಿಸಿದ್ದೇವೆ: ಸಾರ್ವಜನಿಕ ಕೋಡ್‌ನ ಮೊದಲ ಬದಲಾವಣೆ, ಅಥವಾ ಈ ತಾಣದ ಬರಹ. ತಾಣ ಓದುಗರಿಗೆ ತೆರೆದದ್ದು ನಂತರವಿರಬಹುದು. ಅದರಲ್ಲಿರುವ ಪುಸ್ತಕ, ಪತ್ರಿಕೆಗಳು ಇನ್ನೂ ಹಳೆಯವು. ಇವುಗಳಲ್ಲಿ ಹಲವು ಸಂಚಿ ಫೌಂಡೇಶನ್, ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್, ಲೇಖಕರ ಕುಟುಂಬಗಳು, ಪ್ರಕಾಶಕರು ಮತ್ತು ಸಂಸ್ಥೆಗಳೊಂದಿಗಿನ ಜಂಟಿ ಕೆಲಸ.'}</p>
+  {undated.length > 0 && <p>{en ? 'Not yet dated: ' : 'ದಿನಾಂಕ ಇನ್ನೂ ಸಿಗದ ಯೋಜನೆಗಳು: '}{undated.map((p, i) => <>{i > 0 && ', '}<a href={href(p.slug)}>{en ? p.nameEn : p.nameKn}</a></>)}.</p>}
+</div>

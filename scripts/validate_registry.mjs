@@ -22,3 +22,8 @@ for(const [slug,b] of Object.entries(briefs)){
 }
 for(const p of records)if(!briefs[p.slug]?.uses&&!terms.shared[p.categoryKey])throw Error('No uses written for '+p.slug);
 console.log('Validated '+Object.keys(briefs).length+' project briefs.');
+const events=JSON.parse(await readFile('src/data/timeline.json','utf8')),starts=JSON.parse(await readFile('src/data/project-starts.json','utf8'));
+const dated=/^20\d\d(-\d\d(-\d\d)?)?$/;
+for(const e of events)if(!dated.test(e.date)||!e.source||!e.en.title||!e.en.text||kannada.test(e.en.title+e.en.text)||!kannada.test(e.kn.title)||!kannada.test(e.kn.text))throw Error('Bad timeline event '+e.date);
+for(const [slug,s] of Object.entries(starts))if(!records.some(p=>p.slug===slug)||!/^20\d\d-\d\d-\d\d$/.test(s.date)||!s.repo===!s.post)throw Error('Bad start date for '+slug);
+console.log('Validated '+events.length+' timeline events and '+Object.keys(starts).length+' project dates.');
