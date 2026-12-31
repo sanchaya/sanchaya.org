@@ -17,7 +17,7 @@ export const support = {
     ],
     proofHeading: 'ಈಗಾಗಲೇ ಎಲ್ಲರಿಗೂ ತೆರೆದಿರುವುದು',
     proof: [
-      ['೨೦,೯೨೯+', 'ಹುಡುಕಬಹುದಾದ ವಚನಗಳು', 'vachana-sanchaya'], ['೧೩,೯೦೦', 'ಕೀರ್ತನೆಗಳು (ಸುಮಾರು)', 'daasa-sanchaya'],
+      ['೨೨,೮೩೯', 'ಹುಡುಕಬಹುದಾದ ವಚನಗಳು', 'vachana-sanchaya'], ['೧೩,೯೦೦', 'ಕೀರ್ತನೆಗಳು (ಸುಮಾರು)', 'daasa-sanchaya'],
       ['೧,೨೨,೦೨೯', 'ಪುಸ್ತಕಗಳ ಮಾಹಿತಿ', 'pustaka-sanchaya'], ['೬೯', 'ಅಕ್ಷರರೂಪ ಕುಟುಂಬಗಳು', 'fonts-sanchaya'],
     ],
     waysHeading: 'ನೀವು ಹೇಗೆ ನೆರವಾಗಬಹುದು?',
@@ -51,7 +51,7 @@ export const support = {
     ],
     proofHeading: 'Already open to everyone',
     proof: [
-      ['20,929+', 'searchable vachanas', 'vachana-sanchaya'], ['13,900', 'keertanes (approx.)', 'daasa-sanchaya'],
+      ['22,839', 'searchable vachanas', 'vachana-sanchaya'], ['13,900', 'keertanes (approx.)', 'daasa-sanchaya'],
       ['122,029', 'books indexed', 'pustaka-sanchaya'], ['69', 'font families', 'fonts-sanchaya'],
     ],
     waysHeading: 'How you can help',
