@@ -52,6 +52,13 @@ const COVERS = {
   'galaganatha-sanchaya-net': 'https://archive.org/services/img/gnt.galaganathasamag0000drmmsam6',
   'niranjana-sanchaya-net': 'https://archive.org/services/img/Chirasmarane_niranjana001'
 };
+// The source catalogue still gives the old portal's figures; these are from the new Vachana Sanchaya, 31 December 2026.
+const DETAILS = {
+  'vachana-sanchaya-net': {
+    detailKn: '೨೫೩ ವಚನಕಾರರ ೨೨,೮೩೯ ವಚನಗಳು. ವಚನಕಾರರಲ್ಲಿ ೩೫ ಮಹಿಳೆಯರಿದ್ದಾರೆ. ಸಂಶೋಧನೆಗಾಗಿ ಪ್ರತಿ ಪದವೂ ಅದು ಬರುವ ವಚನಗಳು ಮತ್ತು ವಚನಕಾರರಿಗೆ ಕೊಂಡಿ ಹೊಂದಿದೆ.',
+    detailEn: '22,839 vachanas by 253 vachanakaras, 35 of them women. Every word links to the vachanas and poets that use it, for research.'
+  }
+};
 let cursor = 0;
 const projects = new Array(seeds.length);
 async function worker() {
@@ -97,7 +104,8 @@ async function worker() {
       status: 'unverified-live-status',
       sourceUrl: seed.sourceUrl,
       ownership,
-      sourceLicense: undefined
+      sourceLicense: undefined,
+      ...DETAILS[seed.slug]
     };
   }
 }
