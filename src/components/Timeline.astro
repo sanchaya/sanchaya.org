@@ -5,7 +5,7 @@ import startDates from '../data/project-starts.json';
 import { projects } from '../data/registry';
 const { lang = 'kn' } = Astro.props;
 const en = lang === 'en';
-const starts = startDates as Record<string, { date: string; repo?: string; post?: string }>;
+const starts = startDates as Record<string, { date: string; repo?: string; post?: string; told?: string }>;
 const day = (date: string) => {
   const [y, m, d] = date.split('-').map(Number);
   return m ? new Intl.DateTimeFormat(en ? 'en-IN' : 'kn-IN-u-nu-latn', { year: 'numeric', month: 'long', day: d ? 'numeric' : undefined, timeZone: 'UTC' }).format(Date.UTC(y, m - 1, d || 1)) : String(y);
@@ -40,6 +40,6 @@ const begun = (n: number) => en ? `${n} ${n === 1 ? 'project' : 'projects'} begu
 </section>)}
 <div class="timeline-note">
   <h2>{en ? 'How these dates were found' : 'ಈ ದಿನಾಂಕಗಳು ಎಲ್ಲಿಂದ?'}</h2>
-  <p>{en ? 'Each project appears at its earliest public record we could find: the first change in its public code, or an article on this site. A site may have opened to readers later than that, and the books and magazines in it are often much older. Many of these projects are joint work with Sanchi Foundation, Servants of Knowledge, writers’ families, publishers and institutions.' : 'ಪ್ರತಿ ಯೋಜನೆಯನ್ನು ನಮಗೆ ಸಿಕ್ಕ ಅದರ ಅತ್ಯಂತ ಹಳೆಯ ಸಾರ್ವಜನಿಕ ದಾಖಲೆಯ ದಿನಾಂಕದಲ್ಲಿ ತೋರಿಸಿದ್ದೇವೆ: ಸಾರ್ವಜನಿಕ ಕೋಡ್‌ನ ಮೊದಲ ಬದಲಾವಣೆ, ಅಥವಾ ಈ ತಾಣದ ಬರಹ. ತಾಣ ಓದುಗರಿಗೆ ತೆರೆದದ್ದು ನಂತರವಿರಬಹುದು. ಅದರಲ್ಲಿರುವ ಪುಸ್ತಕ, ಪತ್ರಿಕೆಗಳು ಇನ್ನೂ ಹಳೆಯವು. ಇವುಗಳಲ್ಲಿ ಹಲವು ಸಂಚಿ ಫೌಂಡೇಶನ್, ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್, ಲೇಖಕರ ಕುಟುಂಬಗಳು, ಪ್ರಕಾಶಕರು ಮತ್ತು ಸಂಸ್ಥೆಗಳೊಂದಿಗಿನ ಜಂಟಿ ಕೆಲಸ.'}</p>
+  <p>{en ? 'Each project appears at the earliest date we could find: the first change in its public code, an article on this site or, where neither exists, what the team remembers. A site may have opened to readers later than that, and the books and magazines in it are often much older. Many of these projects are joint work with Sanchi Foundation, Servants of Knowledge, writers’ families, publishers and institutions.' : 'ಪ್ರತಿ ಯೋಜನೆಯನ್ನು ನಮಗೆ ಸಿಕ್ಕ ಅತ್ಯಂತ ಹಳೆಯ ದಿನಾಂಕದಲ್ಲಿ ತೋರಿಸಿದ್ದೇವೆ: ಸಾರ್ವಜನಿಕ ಕೋಡ್‌ನ ಮೊದಲ ಬದಲಾವಣೆ, ಈ ತಾಣದ ಬರಹ, ಅಥವಾ ಅವೆರಡೂ ಇಲ್ಲದಿದ್ದಲ್ಲಿ ತಂಡದ ನೆನಪು. ತಾಣ ಓದುಗರಿಗೆ ತೆರೆದದ್ದು ನಂತರವಿರಬಹುದು. ಅದರಲ್ಲಿರುವ ಪುಸ್ತಕ, ಪತ್ರಿಕೆಗಳು ಇನ್ನೂ ಹಳೆಯವು. ಇವುಗಳಲ್ಲಿ ಹಲವು ಸಂಚಿ ಫೌಂಡೇಶನ್, ಸರ್ವೆಂಟ್ಸ್ ಆಫ್ ನಾಲೆಡ್ಜ್, ಲೇಖಕರ ಕುಟುಂಬಗಳು, ಪ್ರಕಾಶಕರು ಮತ್ತು ಸಂಸ್ಥೆಗಳೊಂದಿಗಿನ ಜಂಟಿ ಕೆಲಸ.'}</p>
   {undated.length > 0 && <p>{en ? 'Not yet dated: ' : 'ದಿನಾಂಕ ಇನ್ನೂ ಸಿಗದ ಯೋಜನೆಗಳು: '}{undated.map((p, i) => <>{i > 0 && ', '}<a href={href(p.slug)}>{en ? p.nameEn : p.nameKn}</a></>)}.</p>}
 </div>

@@ -15,6 +15,10 @@
   "date": "2015-01-18",
   "repo": "pustakasanchaya"
  },
+ "archives-sanchaya": {
+  "date": "2018",
+  "told": "Om, 2026-12-31: 2018"
+ },
  "pada-sanchaya": {
   "date": "2018-09-01",
   "repo": "padasanchaya"
@@ -31,6 +35,10 @@
   "date": "2019-12-12",
   "post": "janna-sanchaya"
  },
+ "kagga-sanchaya-net": {
+  "date": "2019-12-12",
+  "told": "Om, 2026-12-31: with Sarvajna and its sibling sites"
+ },
  "kaviraja-sanchaya-net": {
   "date": "2019-12-12",
   "post": "kavirajamarga-sanchaya"
@@ -42,6 +50,10 @@
  "sarvajna-sanchaya-net": {
   "date": "2019-12-12",
   "post": "sarvajna-sanchaya"
+ },
+ "vaddaradhane-sanchaya-net": {
+  "date": "2019-12-12",
+  "told": "Om, 2026-12-31: with Sarvajna and its sibling sites"
  },
  "gtn-sanchaya-net": {
   "date": "2020-10-09",
@@ -158,6 +170,10 @@
  "gamakashankara-sanchaya-net": {
   "date": "2021-06-05",
   "repo": "gamakashankara"
+ },
+ "kittel-sanchaya-net": {
+  "date": "2022",
+  "told": "Om, 2026-12-31: the year of the video on the site (font release event, 13 November 2022)"
  },
  "gandhi-sanchaya-net": {
   "date": "2022-07-17",
@@ -338,6 +354,10 @@
  "jayashrisukale-sanchaya-net": {
   "date": "2025-10-23",
   "repo": "jayashrisukale"
+ },
+ "dani-sanchaya-net": {
+  "date": "2026",
+  "told": "Om, 2026-12-31: 2026"
  },
  "ithihasadarshana-sanchaya-net": {
   "date": "2026-01-22",
