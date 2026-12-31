@@ -1,6 +1,6 @@
 ---
 // The full support page. `brief` gives the short version for the homepages.
-import {support} from '../data/support';
+import {support, donateUrl} from '../data/support';
 const {lang='kn', brief=false}=Astro.props as {lang?:'kn'|'en',brief?:boolean};
 const t=support[lang], root=lang==='en'?'/en':'';
 const reasons=brief?t.reasons.slice(0,3):t.reasons;
@@ -10,12 +10,12 @@ const reasons=brief?t.reasons.slice(0,3):t.reasons;
   <div class="reasons">{reasons.map(([h,p])=><div><h3>{h}</h3><p>{p}</p></div>)}</div>
   <div class="buttons"><a class="button" href={`${root}/support/`}>{t.more}</a><a class="button secondary" href={`${root}/contribute/`}>{t.join}</a></div>
 </div></section> : <>
-<section class="page-hero wrap"><h1>{t.heading}</h1><p>{t.lead}</p><div class="buttons"><a class="button" href="#give">{t.give}</a><a class="button secondary" href="#ways">{t.ways}</a></div></section>
+<section class="page-hero wrap"><h1>{t.heading}</h1><p>{t.lead}</p><div class="buttons"><a class="button" href={donateUrl}>{t.give} ↗</a><a class="button secondary" href="#ways">{t.ways}</a></div></section>
 <section class="wrap support-block"><h2>{t.whyHeading}</h2><div class="reasons">{reasons.map(([h,p])=><div><h3>{h}</h3><p>{p}</p></div>)}</div></section>
 <section class="wrap support-block"><h2>{t.proofHeading}</h2><div class="stat-grid">{t.proof.map(([n,label,slug])=><a class="stat" href={`${root}/projects/${slug}/`}><strong>{n}</strong><span>{label}</span></a>)}</div></section>
-<section class="wrap support-block" id="ways"><h2>{t.waysHeading}</h2><div class="ways">{t.waysList.map(([h,p,label,href])=><div><h3>{h}</h3><p>{p}</p><a href={href}>{label} →</a></div>)}</div></section>
+<section class="wrap support-block" id="ways"><h2>{t.waysHeading}</h2><div class="ways">{t.waysList.map(([h,p,label,href])=><div><h3>{h}</h3><p>{p}</p><a href={href}>{`${label} ${href===donateUrl?'↗':'→'}`}</a></div>)}</div></section>
 <section class="wrap support-block" id="give"><div class="give"><h2>{t.giveHeading}</h2>{t.giveText.map(p=><p>{p}</p>)}
-  <div class="buttons"><a class="button" href="https://sanchifoundation.org/support-us/">{t.giveLink} ↗</a><a class="button secondary" href="mailto:info@sanchaya.org">{t.write}</a></div>
+  <div class="buttons"><a class="button" href={donateUrl}>{t.giveLink} ↗</a><a class="button secondary" href="mailto:info@sanchaya.org">{t.write}</a></div>
   <p><a href="https://reports.sanchifoundation.org/">{t.report} ↗</a></p></div></section>
 <section class="wrap support-block"><h2>{t.promiseHeading}</h2><p class="support-lead">{t.promise}</p></section>
 </>}

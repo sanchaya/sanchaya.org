@@ -1,5 +1,7 @@
 // The case for supporting Sanchaya, in both languages, for the support pages and the homepages.
-// Figures repeat project-briefs.json. The way to give repeats Sanchaya's own page, https://sanchaya.org/support-us/.
+// Figures repeat project-briefs.json.
+// Every option that involves money uses this address: change it here to change it everywhere.
+export const donateUrl = 'https://sanchifoundation.org/support-us/';
 export const support = {
   kn: {
     title: 'ಸಂಚಯವನ್ನು ಬೆಂಬಲಿಸಿ', description: 'ಕನ್ನಡದ ಮುಕ್ತ ಜ್ಞಾನವನ್ನು ಉಳಿಸಿ ಬೆಳೆಸಲು ಹಣ, ಸಮಯ, ಪರಿಣತಿ ಮತ್ತು ಸಂಗ್ರಹಗಳ ಮೂಲಕ ನೀವೂ ಕೈಜೋಡಿಸಿ.',
@@ -22,9 +24,9 @@ export const support = {
     ],
     waysHeading: 'ನೀವು ಹೇಗೆ ನೆರವಾಗಬಹುದು?',
     waysList: [
-      ['ಹಣ', 'ಒಮ್ಮೆ ಅಥವಾ ನಿಯಮಿತವಾಗಿ ದೇಣಿಗೆ ನೀಡಿ. ಸರ್ವರ್, ಡಿಜಿಟಲೀಕರಣ, ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಹೊಸ ಸಂಶೋಧನೆಗೆ ಇದು ನೆರವಾಗುತ್ತದೆ.', 'ದೇಣಿಗೆ ನೀಡುವ ವಿಧಾನ', '#give'],
-      ['ಒಂದು ಯೋಜನೆಯ ಹೊಣೆ', 'ವ್ಯಕ್ತಿ, ಕುಟುಂಬ ಅಥವಾ ಸಂಸ್ಥೆಯಾಗಿ ಒಂದು ತಾಣ ಅಥವಾ ಸಂಗ್ರಹವನ್ನು ದತ್ತು ಪಡೆದು ಅದರ ನಿರ್ವಹಣೆಯನ್ನು ಬೆಂಬಲಿಸಿ.', 'ಯೋಜನೆಗಳನ್ನು ನೋಡಿ', '/projects/'],
-      ['ಸಾಂಸ್ಥಿಕ ಮತ್ತು ಸಿಎಸ್‌ಆರ್ ಅನುದಾನ', 'ಬಹುವರ್ಷದ ಅನುದಾನ, ಉಪಕರಣ ಅಥವಾ ಸರ್ವರ್ ಸೌಲಭ್ಯ ದೀರ್ಘಕಾಲದ ಯೋಜನೆಗಳಿಗೆ ನೆಲೆ ಒದಗಿಸುತ್ತದೆ.', 'ನಮಗೆ ಬರೆಯಿರಿ', 'mailto:info@sanchaya.org?subject=ಸಂಚಯಕ್ಕೆ ಸಾಂಸ್ಥಿಕ ಬೆಂಬಲ'],
+      ['ಹಣ', 'ಒಮ್ಮೆ ಅಥವಾ ನಿಯಮಿತವಾಗಿ ದೇಣಿಗೆ ನೀಡಿ. ಸರ್ವರ್, ಡಿಜಿಟಲೀಕರಣ, ಭಾಷಾ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಹೊಸ ಸಂಶೋಧನೆಗೆ ಇದು ನೆರವಾಗುತ್ತದೆ.', 'ದೇಣಿಗೆ ನೀಡಿ', donateUrl],
+      ['ಒಂದು ಯೋಜನೆಯ ಹೊಣೆ', 'ವ್ಯಕ್ತಿ, ಕುಟುಂಬ ಅಥವಾ ಸಂಸ್ಥೆಯಾಗಿ ಒಂದು ತಾಣ ಅಥವಾ ಸಂಗ್ರಹವನ್ನು ದತ್ತು ಪಡೆದು ಅದರ ನಿರ್ವಹಣೆಯನ್ನು ಬೆಂಬಲಿಸಿ.', 'ಯೋಜನೆಗಾಗಿ ದೇಣಿಗೆ ನೀಡಿ', donateUrl],
+      ['ಸಾಂಸ್ಥಿಕ ಮತ್ತು ಸಿಎಸ್‌ಆರ್ ಅನುದಾನ', 'ಬಹುವರ್ಷದ ಅನುದಾನ, ಉಪಕರಣ ಅಥವಾ ಸರ್ವರ್ ಸೌಲಭ್ಯ ದೀರ್ಘಕಾಲದ ಯೋಜನೆಗಳಿಗೆ ನೆಲೆ ಒದಗಿಸುತ್ತದೆ.', 'ಅನುದಾನ ನೀಡಿ', donateUrl],
       ['ಸಮಯ ಮತ್ತು ಪರಿಣತಿ', 'ಕರಡು ತಿದ್ದಿ, ಲಿಪ್ಯಂತರಿಸಿ, ತಂತ್ರಾಂಶ ಬರೆಯಿರಿ, ವಿನ್ಯಾಸ ಮಾಡಿ ಅಥವಾ ಅನುವಾದಿಸಿ. ವಾರಕ್ಕೆ ಒಂದು ಗಂಟೆಯೂ ಉಪಯುಕ್ತ.', 'ಕೈಜೋಡಿಸಿ', '/contribute/'],
       ['ಪುಸ್ತಕ ಮತ್ತು ಸಂಗ್ರಹ', 'ಮನೆಯಲ್ಲಿ ಅಥವಾ ಸಂಸ್ಥೆಯಲ್ಲಿರುವ ಹಳೆಯ ಪುಸ್ತಕ, ಪತ್ರಿಕೆ, ದಾಖಲೆಗಳನ್ನು ಡಿಜಿಟಲೀಕರಣಕ್ಕೆ ಒದಗಿಸಿ.', 'ಸಹಭಾಗಿತ್ವದ ತತ್ವಗಳು', '/partnerships/'],
       ['ನಿಮ್ಮ ದನಿ', 'ತರಗತಿಯಲ್ಲಿ ಬಳಸಿ, ಸಂಶೋಧನೆಯಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿ, ಗೆಳೆಯರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ. ಬಳಕೆಯೇ ಈ ಕೆಲಸದ ದೊಡ್ಡ ಬಲ.', 'ಹಂಚಿಕೊಳ್ಳಲು ಒಂದು ಯೋಜನೆ ಆರಿಸಿ', '/projects/'],
@@ -56,9 +58,9 @@ export const support = {
     ],
     waysHeading: 'How you can help',
     waysList: [
-      ['Money', 'Give once or regularly. It helps with servers, digitisation, language technology and new research.', 'How to donate', '#give'],
-      ['Adopt a project', 'As a person, a family or an institution, take one site or collection under your care and support its upkeep.', 'Browse the projects', '/en/projects/'],
-      ['Institutional and CSR grants', 'Multi-year grants, equipment or server capacity give long-running projects firm ground.', 'Write to us', 'mailto:info@sanchaya.org?subject=Institutional support for Sanchaya'],
+      ['Money', 'Give once or regularly. It helps with servers, digitisation, language technology and new research.', 'Donate', donateUrl],
+      ['Adopt a project', 'As a person, a family or an institution, take one site or collection under your care and support its upkeep.', 'Donate for a project', donateUrl],
+      ['Institutional and CSR grants', 'Multi-year grants, equipment or server capacity give long-running projects firm ground.', 'Give a grant', donateUrl],
       ['Time and skills', 'Proofread, transcribe, code, design or translate. Even an hour a week is useful.', 'Get involved', '/en/contribute/'],
       ['Books and collections', 'Offer old books, magazines and papers held at home or in an institution for digitisation.', 'About partnerships', '/en/partnerships/'],
       ['Your voice', 'Use it in class, cite it in research, share it with friends. Being used is this work’s greatest strength.', 'Pick a project to share', '/en/projects/'],
