@@ -1,0 +1,29 @@
+/* The Karnata fonts on the homepages. Each font file holds only the letters of its own line: see scripts/karnata_fonts.py. */
+@font-face{font-family:karnata-kittel;src:url(/karnata-fonts/kittel.woff2);font-display:swap}
+@font-face{font-family:karnata-german;src:url(/karnata-fonts/german.woff2);font-display:swap}
+@font-face{font-family:karnata-wesleyan;src:url(/karnata-fonts/wesleyan.woff2);font-display:swap}
+@font-face{font-family:karnata-gtn;src:url(/karnata-fonts/gtn.woff2);font-weight:400 900;font-display:swap}
+@font-face{font-family:karnata-bandipur;src:url(/karnata-fonts/bandipur.woff2);font-display:swap}
+.karnata{background:var(--ink);color:#fff;padding:96px 0;margin:0 0 72px}
+.karnata h2{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.4;margin:0 0 .2em}
+.karnata p{color:#b4b4bd;max-width:720px;margin:0}
+.karnata .karnata-lead{font-size:clamp(1.1rem,2vw,1.35rem)}
+.karnata ul{container-type:inline-size;list-style:none;margin:48px 0 20px;padding:0;border-bottom:1px solid #3f3f46}
+.karnata li a{display:grid;gap:6px 32px;align-items:center;padding:18px 0;border-top:1px solid #3f3f46}
+.karnata .line{font-size:min(8cqw,3rem);line-height:1.55}
+.karnata .gtn{font-weight:500}
+.karnata .line.bandipur{font-size:4.5cqw}
+/* Sized from the list, not the window, because the project menu can sit beside it. --fit evens out how wide each font runs. */
+@container(min-width:700px){.karnata li a{grid-template-columns:minmax(0,1fr) 270px;padding:22px 0}.karnata .line,.karnata .line.bandipur{font-size:calc((100cqw - 302px)*.064*var(--fit,1))}.karnata .kittel{--fit:1.15}.karnata .wesleyan{--fit:.9}.karnata .gtn{--fit:.84}.karnata .bandipur{--fit:.62}}
+.karnata .face{color:#b4b4bd;font-size:.92rem;line-height:1.6}
+.karnata .face strong{display:block;color:#fff;font-weight:600}
+.karnata-foot{display:flex;justify-content:space-between;align-items:center;gap:40px;margin-top:44px}
+.karnata-foot p a{color:#fff;font-weight:600;white-space:nowrap}
+.karnata .button{background:#fff;color:var(--ink);flex:none}
+.karnata .makers{font-size:.85rem;margin-top:28px}
+.karnata a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(hover:hover){.karnata li a:hover strong,.karnata-foot p a:hover{text-decoration:underline}}
+.karnata h2:lang(en){line-height:1.2}
+@media(max-width:800px){.karnata{padding:64px 0}.karnata-foot{display:block}.karnata .button{margin-top:28px}}
+/* The dark project menu button floats over this dark section, so it gets a light edge. */
+.dock-tab:not(:focus-visible){outline:1px solid #ffffff40}

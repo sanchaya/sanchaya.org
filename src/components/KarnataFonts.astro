@@ -1,0 +1,27 @@
+---
+import '../styles/karnata.css';
+import fonts from '../data/karnata-fonts.json';
+const {lang='kn'}=Astro.props as {lang?:'kn'|'en'};
+const t=lang==='en'?{
+  title:'Karnata fonts',
+  lead:'Old Kannada printing types and the handwriting of G. T. Narayana Rao, redrawn as Unicode fonts that everyone can use freely.',
+  verse:'A vachana by Basavanna, one line in each font. It begins, “When you speak, let it be like a string of pearls.”',
+  why:'When the first font was released in 2022, Chiranjeevi Singh said that such revivals are few in Indian languages, and that there should be more.', report:'Read about the release (in Kannada)',
+  get:'Get the fonts', makers:'F. Kittel: Prashant Pandit, Sachin Shetty and Satish A. G. The other four: Arun C. Kallappanavar and contributors.',
+}:{
+  title:'ಕರ್ಣಾಟ ಫಾಂಟ್‌ಗಳು',
+  lead:'ಕನ್ನಡದ ಹಳೆಯ ಅಚ್ಚುಮೊಳೆಗಳು ಮತ್ತು ಜಿ. ಟಿ. ನಾರಾಯಣ ರಾವ್ ಅವರ ಕೈಬರಹ, ಎಲ್ಲರೂ ಮುಕ್ತವಾಗಿ ಬಳಸಬಹುದಾದ ಯುನಿಕೋಡ್ ಫಾಂಟ್‌ಗಳಾಗಿ.',
+  verse:'ಬಸವಣ್ಣನವರ ವಚನ, ಒಂದೊಂದು ಸಾಲು ಒಂದೊಂದು ಫಾಂಟ್‌ನಲ್ಲಿ.',
+  why:'ಭಾರತೀಯ ಭಾಷೆಗಳಲ್ಲಿ ಇಂತಹ ಮರುಸೃಷ್ಟಿಯ ಕೆಲಸ ಕಡಿಮೆ, ಅದು ಇನ್ನೂ ಹೆಚ್ಚಾಗಬೇಕು ಎಂದು 2022ರಲ್ಲಿ ಮೊದಲ ಫಾಂಟ್ ಬಿಡುಗಡೆ ಮಾಡಿದ ಚಿರಂಜೀವಿ ಸಿಂಗ್ ಹೇಳಿದರು.', report:'ಲೋಕಾರ್ಪಣೆಯ ವರದಿ ಓದಿ',
+  get:'ಫಾಂಟ್‌ಗಳನ್ನು ಪಡೆಯಿರಿ', makers:'ಎಫ್. ಕಿಟೆಲ್: ಪ್ರಶಾಂತ್ ಪಂಡಿತ್, ಸಚಿನ್ ಶೆಟ್ಟಿ, ಸತೀಶ್ ಎ. ಜಿ. ಉಳಿದ ನಾಲ್ಕು: ಅರುಣ್ ಸಿ. ಕಳ್ಳಪ್ಪನವರ್ ಮತ್ತು ಸಹಯೋಗಿಗಳು.',
+};
+---
+<section class="karnata" aria-labelledby="karnata-h"><div class="wrap">
+  <h2 id="karnata-h">{t.title}</h2><p class="karnata-lead">{t.lead}</p>
+  <ul>{fonts.map(f=><li><a href={`https://fonts.sanchaya.net/family/${f.page}`}>
+    <span class:list={["line",f.id]} lang="kn" style={`font-family:karnata-${f.id},var(--sans)`}>{f.line}</span>
+    <span class="face"><strong>{f[lang].name}</strong>{f[lang].from}</span></a></li>)}</ul>
+  <p class="verse">{t.verse}</p>
+  <div class="karnata-foot"><p>{t.why} <a href="/archive/ಕರ್ನಾಟ-ಎಫ಼್-ಕಿಟ್ಟೆಲ್-ಅಕ್/">{t.report} →</a></p><a class="button" href="https://fonts.sanchaya.net">{t.get} ↗</a></div>
+  <p class="makers">{t.makers}</p>
+</div></section>
