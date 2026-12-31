@@ -9,5 +9,4 @@ graft/
 __pycache__/
 public/ecosystem/projects.json
 public/ecosystem/projects.js
-public/storage/
 public/wp-content/uploads/

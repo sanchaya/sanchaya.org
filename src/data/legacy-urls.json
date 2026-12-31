@@ -6,19 +6,7 @@
     "wp_id": 230401
   },
   {
-    "legacy": "/?p=230401",
-    "destination": "/archive/karnata-f-kittel-font/",
-    "status": 301,
-    "wp_id": 230401
-  },
-  {
     "legacy": "/%e0%b2%95%e0%b2%b0%e0%b3%8d%e0%b2%a8%e0%b2%be%e0%b2%9f-%e0%b2%8e%e0%b2%ab%e0%b2%bc%e0%b3%8d-%e0%b2%95%e0%b2%bf%e0%b2%9f%e0%b3%8d%e0%b2%9f%e0%b3%86%e0%b2%b2%e0%b3%8d-%e0%b2%85%e0%b2%95%e0%b3%8d/",
-    "destination": "/archive/%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F-%E0%B2%8E%E0%B2%AB%E0%B2%BC%E0%B3%8D-%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 230431
-  },
-  {
-    "legacy": "/?p=230431",
     "destination": "/archive/%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F-%E0%B2%8E%E0%B2%AB%E0%B2%BC%E0%B3%8D-%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D/",
     "status": 301,
     "wp_id": 230431
@@ -30,19 +18,7 @@
     "wp_id": 230456
   },
   {
-    "legacy": "/?p=230456",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%82%E0%B2%97%E0%B2%A8%E0%B2%B8%E0%B3%81-%E0%B2%AC%E0%B2%BF-%E0%B2%8E%E0%B2%82-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%A4%E0%B2%BF%E0%B2%B7/",
-    "status": 301,
-    "wp_id": 230456
-  },
-  {
     "legacy": "/%e0%b2%95%e0%b2%bf%e0%b2%9f%e0%b3%8d%e0%b2%9f%e0%b3%86%e0%b2%b2%e0%b3%8d-%e0%b2%85%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b2%b0-%e0%b2%b5%e0%b2%bf%e0%b2%a8%e0%b3%8d%e0%b2%af%e0%b2%be%e0%b2%b8-%e0%b2%b2/",
-    "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8-%E0%B2%B2/",
-    "status": 301,
-    "wp_id": 230447
-  },
-  {
-    "legacy": "/?p=230447",
     "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8-%E0%B2%B2/",
     "status": 301,
     "wp_id": 230447
@@ -54,19 +30,7 @@
     "wp_id": 230460
   },
   {
-    "legacy": "/?p=230460",
-    "destination": "/archive/kannada-plamleaf-manuscript-digitization-workshop/",
-    "status": 301,
-    "wp_id": 230460
-  },
-  {
     "legacy": "/%e0%b2%aa%e0%b2%bf-%e0%b2%b5%e0%b2%bf-%e0%b2%a8%e0%b2%be%e0%b2%b0%e0%b2%be%e0%b2%af%e0%b2%a3-%e0%b2%85%e0%b2%b5%e0%b2%b0-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%b8%e0%b2%be%e0%b2%b9/",
-    "destination": "/archive/%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9/",
-    "status": 301,
-    "wp_id": 230464
-  },
-  {
-    "legacy": "/?p=230464",
     "destination": "/archive/%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9/",
     "status": 301,
     "wp_id": 230464
@@ -78,19 +42,7 @@
     "wp_id": 230470
   },
   {
-    "legacy": "/?p=230470",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%AE%E0%B2%A8%E0%B3%81%E0%B2%B7%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 230470
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%be%e0%b2%82%e0%b2%a7%e0%b3%80-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
-    "destination": "/archive/%E0%B2%97%E0%B2%BE%E0%B2%82%E0%B2%A7%E0%B3%80-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 230476
-  },
-  {
-    "legacy": "/?p=230476",
     "destination": "/archive/%E0%B2%97%E0%B2%BE%E0%B2%82%E0%B2%A7%E0%B3%80-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
     "status": 301,
     "wp_id": 230476
@@ -102,19 +54,7 @@
     "wp_id": 230480
   },
   {
-    "legacy": "/?p=230480",
-    "destination": "/archive/%E0%B2%AD%E0%B2%BE%E0%B2%B5%E0%B2%A8%E0%B2%BE-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 230480
-  },
-  {
     "legacy": "/%e0%b2%95%e0%b2%bf%e0%b2%9f%e0%b3%8d%e0%b2%9f%e0%b2%b2%e0%b3%8d-%e0%b2%95%e0%b3%8b%e0%b2%b6%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%87%e0%b2%a3%e0%b3%81%e0%b2%95%e0%b2%bf-%e0%b2%b9/",
-    "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%87%E0%B2%A3%E0%B3%81%E0%B2%95%E0%B2%BF-%E0%B2%B9/",
-    "status": 301,
-    "wp_id": 230011
-  },
-  {
-    "legacy": "/?p=230011",
     "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%87%E0%B2%A3%E0%B3%81%E0%B2%95%E0%B2%BF-%E0%B2%B9/",
     "status": 301,
     "wp_id": 230011
@@ -126,19 +66,7 @@
     "wp_id": 229964
   },
   {
-    "legacy": "/?p=229964",
-    "destination": "/archive/gift-serendipity-to-your-school/",
-    "status": 301,
-    "wp_id": 229964
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b3%8c%e0%b2%b0%e0%b3%80%e0%b2%b6%e0%b3%8d-%e0%b2%95%e0%b2%be%e0%b2%af%e0%b3%8d%e0%b2%95%e0%b2%bf%e0%b2%a3%e0%b2%bf-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
-    "destination": "/archive/%E0%B2%97%E0%B3%8C%E0%B2%B0%E0%B3%80%E0%B2%B6%E0%B3%8D-%E0%B2%95%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%A3%E0%B2%BF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 229928
-  },
-  {
-    "legacy": "/?p=229928",
     "destination": "/archive/%E0%B2%97%E0%B3%8C%E0%B2%B0%E0%B3%80%E0%B2%B6%E0%B3%8D-%E0%B2%95%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%A3%E0%B2%BF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
     "status": 301,
     "wp_id": 229928
@@ -150,19 +78,7 @@
     "wp_id": 229904
   },
   {
-    "legacy": "/?p=229904",
-    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B3%8A-%E0%B2%AC%E0%B2%BF-%E0%B2%8E%E0%B2%9A%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%A7%E0%B2%B0%E0%B2%B0-%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 229904
-  },
-  {
     "legacy": "/%e0%b2%95%e0%b3%81%e0%b2%a1%e0%b3%8d%e0%b2%aa%e0%b2%bf-%e0%b2%b5%e0%b2%be%e0%b2%b8%e0%b3%81%e0%b2%a6%e0%b3%87%e0%b2%b5-%e0%b2%b6%e0%b3%86%e0%b2%a3%e0%b3%88-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d/",
-    "destination": "/archive/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%8D%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BE%E0%B2%B8%E0%B3%81%E0%B2%A6%E0%B3%87%E0%B2%B5-%E0%B2%B6%E0%B3%86%E0%B2%A3%E0%B3%88-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 229900
-  },
-  {
-    "legacy": "/?p=229900",
     "destination": "/archive/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%8D%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BE%E0%B2%B8%E0%B3%81%E0%B2%A6%E0%B3%87%E0%B2%B5-%E0%B2%B6%E0%B3%86%E0%B2%A3%E0%B3%88-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D/",
     "status": 301,
     "wp_id": 229900
@@ -174,19 +90,7 @@
     "wp_id": 229882
   },
   {
-    "legacy": "/?p=229882",
-    "destination": "/archive/year-2020-for-kannada-digitization/",
-    "status": 301,
-    "wp_id": 229882
-  },
-  {
     "legacy": "/%e0%b2%a4%e0%b3%81%e0%b2%b3%e0%b3%81-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%95%e0%b3%8a%e0%b2%82%e0%b2%95%e0%b2%a3%e0%b2%bf-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d%e0%b2%a4%e0%b2%95/",
-    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%B3%E0%B3%81-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%95%E0%B2%A3%E0%B2%BF-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
-    "status": 301,
-    "wp_id": 229911
-  },
-  {
-    "legacy": "/?p=229911",
     "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%B3%E0%B3%81-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%95%E0%B2%A3%E0%B2%BF-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
     "status": 301,
     "wp_id": 229911
@@ -198,19 +102,7 @@
     "wp_id": 229831
   },
   {
-    "legacy": "/?p=229831",
-    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0-%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B3%81%E0%B2%9F-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3/",
-    "status": 301,
-    "wp_id": 229831
-  },
-  {
     "legacy": "/%e0%b2%85%e0%b2%b2%e0%b2%b0%e0%b3%8d-%e0%b2%b6%e0%b3%8d%e0%b2%b0%e0%b3%80-%e0%b2%b5%e0%b2%bf-%e0%b2%95%e0%b3%83%e0%b2%b7%e0%b3%8d%e0%b2%a3-%e0%b2%85%e0%b2%b5%e0%b2%b0-%e0%b2%95%e0%b2%a8%e0%b3%8d/",
-    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B2%B0%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%B5%E0%B2%BF-%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 229825
-  },
-  {
-    "legacy": "/?p=229825",
     "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B2%B0%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%B5%E0%B2%BF-%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D/",
     "status": 301,
     "wp_id": 229825
@@ -222,19 +114,7 @@
     "wp_id": 229779
   },
   {
-    "legacy": "/?p=229779",
-    "destination": "/archive/%E0%B2%B2%E0%B3%87%E0%B2%96%E0%B2%95%E0%B2%BF-%E0%B2%8E-%E0%B2%AA%E0%B2%BF-%E0%B2%AE%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BF-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%8E%E0%B2%B2%E0%B3%8D%E0%B2%B2-%E0%B2%AA/",
-    "status": 301,
-    "wp_id": 229779
-  },
-  {
     "legacy": "/%e0%b2%a8%e0%b2%97%e0%b3%81%e0%b2%b5-%e0%b2%a8%e0%b2%82%e0%b2%a6-%e0%b3%a7%e0%b3%af%e0%b3%ab%e0%b3%a6%e0%b2%b0-%e0%b2%a6%e0%b2%b6%e0%b2%95%e0%b2%a6-%e0%b2%ac%e0%b2%bf-%e0%b2%b0%e0%b2%82%e0%b2%97/",
-    "destination": "/archive/%E0%B2%A8%E0%B2%97%E0%B3%81%E0%B2%B5-%E0%B2%A8%E0%B2%82%E0%B2%A6-%E0%B3%A7%E0%B3%AF%E0%B3%AB%E0%B3%A6%E0%B2%B0-%E0%B2%A6%E0%B2%B6%E0%B2%95%E0%B2%A6-%E0%B2%AC%E0%B2%BF-%E0%B2%B0%E0%B2%82%E0%B2%97/",
-    "status": 301,
-    "wp_id": 229773
-  },
-  {
-    "legacy": "/?p=229773",
     "destination": "/archive/%E0%B2%A8%E0%B2%97%E0%B3%81%E0%B2%B5-%E0%B2%A8%E0%B2%82%E0%B2%A6-%E0%B3%A7%E0%B3%AF%E0%B3%AB%E0%B3%A6%E0%B2%B0-%E0%B2%A6%E0%B2%B6%E0%B2%95%E0%B2%A6-%E0%B2%AC%E0%B2%BF-%E0%B2%B0%E0%B2%82%E0%B2%97/",
     "status": 301,
     "wp_id": 229773
@@ -246,19 +126,7 @@
     "wp_id": 229769
   },
   {
-    "legacy": "/?p=229769",
-    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%AA%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%88%E0%B2%97-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 229769
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%b8%e0%b2%be%e0%b2%b9%e0%b2%bf%e0%b2%a4%e0%b3%8d%e0%b2%af-%e0%b2%b8%e0%b2%be%e0%b2%82%e0%b2%b8%e0%b3%8d/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%BE%E0%B2%82%E0%B2%B8%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 229763
-  },
-  {
-    "legacy": "/?p=229763",
     "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%BE%E0%B2%82%E0%B2%B8%E0%B3%8D/",
     "status": 301,
     "wp_id": 229763
@@ -270,19 +138,7 @@
     "wp_id": 229757
   },
   {
-    "legacy": "/?p=229757",
-    "destination": "/archive/%E0%B2%A1%E0%B2%BE-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%B5%E0%B2%BF-%E0%B2%AD%E0%B2%82%E0%B2%A1%E0%B2%BE%E0%B2%B0%E0%B2%BF%E0%B2%AF%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B3%83%E0%B2%A4%E0%B2%BF%E0%B2%97/",
-    "status": 301,
-    "wp_id": 229757
-  },
-  {
     "legacy": "/thank-you-nagarathna-memorial-grant-2019/",
-    "destination": "/archive/thank-you-nagarathna-memorial-grant-2019/",
-    "status": 301,
-    "wp_id": 229736
-  },
-  {
-    "legacy": "/?p=229736",
     "destination": "/archive/thank-you-nagarathna-memorial-grant-2019/",
     "status": 301,
     "wp_id": 229736
@@ -294,19 +150,7 @@
     "wp_id": 229703
   },
   {
-    "legacy": "/?p=229703",
-    "destination": "/archive/siddhaganga-magazine-digitization/",
-    "status": 301,
-    "wp_id": 229703
-  },
-  {
     "legacy": "/project/kavirajamarga-sanchaya/",
-    "destination": "/archive/kavirajamarga-sanchaya/",
-    "status": 301,
-    "wp_id": 229671
-  },
-  {
-    "legacy": "/?p=229671",
     "destination": "/archive/kavirajamarga-sanchaya/",
     "status": 301,
     "wp_id": 229671
@@ -318,19 +162,7 @@
     "wp_id": 229667
   },
   {
-    "legacy": "/?p=229667",
-    "destination": "/archive/janna-sanchaya/",
-    "status": 301,
-    "wp_id": 229667
-  },
-  {
     "legacy": "/project/ranna-sanchaya/",
-    "destination": "/archive/ranna-sanchaya/",
-    "status": 301,
-    "wp_id": 229663
-  },
-  {
-    "legacy": "/?p=229663",
     "destination": "/archive/ranna-sanchaya/",
     "status": 301,
     "wp_id": 229663
@@ -342,19 +174,7 @@
     "wp_id": 229659
   },
   {
-    "legacy": "/?p=229659",
-    "destination": "/archive/sarvajna-sanchaya/",
-    "status": 301,
-    "wp_id": 229659
-  },
-  {
     "legacy": "/project/daasa-sanchaya/",
-    "destination": "/archive/daasa-sanchaya/",
-    "status": 301,
-    "wp_id": 229647
-  },
-  {
-    "legacy": "/?p=229647",
     "destination": "/archive/daasa-sanchaya/",
     "status": 301,
     "wp_id": 229647
@@ -366,19 +186,7 @@
     "wp_id": 26923
   },
   {
-    "legacy": "/?p=26923",
-    "destination": "/archive/srigaurishankara-samagra-sahitya/",
-    "status": 301,
-    "wp_id": 26923
-  },
-  {
     "legacy": "/%e0%b2%9f%e0%b2%bf-%e0%b2%86%e0%b2%b0%e0%b3%8d-%e0%b2%85%e0%b2%a8%e0%b2%82%e0%b2%a4%e0%b2%b0%e0%b2%be%e0%b2%ae%e0%b3%81-%e0%b2%85%e0%b2%b5%e0%b2%b0-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d%e0%b2%a4/",
-    "destination": "/archive/%E0%B2%9F%E0%B2%BF-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%85%E0%B2%A8%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B2%BE%E0%B2%AE%E0%B3%81-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 229810
-  },
-  {
-    "legacy": "/?p=229810",
     "destination": "/archive/%E0%B2%9F%E0%B2%BF-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%85%E0%B2%A8%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B2%BE%E0%B2%AE%E0%B3%81-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4/",
     "status": 301,
     "wp_id": 229810
@@ -390,19 +198,7 @@
     "wp_id": 26911
   },
   {
-    "legacy": "/?p=26911",
-    "destination": "/archive/%E0%B2%B0%E0%B3%81%E0%B2%9C%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A4%E0%B3%81-%E0%B2%88%E0%B2%97-cc-by-sa-nc-%E0%B2%85%E0%B2%A1%E0%B2%BF-%E0%B2%87%E0%B2%82%E0%B2%9F%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B3%86/",
-    "status": 301,
-    "wp_id": 26911
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b3%8b%e0%b2%aa%e0%b2%be%e0%b2%b2%e0%b2%95%e0%b3%83%e0%b2%b7%e0%b3%8d%e0%b2%a3-%e0%b2%85%e0%b2%a1%e0%b2%bf%e0%b2%97%e0%b2%b0-%e0%b2%b8%e0%b2%be%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b2%bf/",
-    "destination": "/archive/%E0%B2%97%E0%B3%8B%E0%B2%AA%E0%B2%BE%E0%B2%B2%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%A1%E0%B2%BF%E0%B2%97%E0%B2%B0-%E0%B2%B8%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26903
-  },
-  {
-    "legacy": "/?p=26903",
     "destination": "/archive/%E0%B2%97%E0%B3%8B%E0%B2%AA%E0%B2%BE%E0%B2%B2%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%A1%E0%B2%BF%E0%B2%97%E0%B2%B0-%E0%B2%B8%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%BF/",
     "status": 301,
     "wp_id": 26903
@@ -414,19 +210,7 @@
     "wp_id": 26836
   },
   {
-    "legacy": "/?p=26836",
-    "destination": "/archive/how-we-use-donations/",
-    "status": 301,
-    "wp_id": 26836
-  },
-  {
     "legacy": "/how-to-support-digitization/",
-    "destination": "/archive/how-to-support-digitization/",
-    "status": 301,
-    "wp_id": 229697
-  },
-  {
-    "legacy": "/?p=229697",
     "destination": "/archive/how-to-support-digitization/",
     "status": 301,
     "wp_id": 229697
@@ -438,19 +222,7 @@
     "wp_id": 26811
   },
   {
-    "legacy": "/?p=26811",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26811
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%be%e0%b2%ae%e0%b2%be%e0%b2%a8%e0%b3%8d%e0%b2%af-%e0%b2%aa%e0%b3%8d%e0%b2%b0%e0%b2%b6%e0%b3%8d%e0%b2%a8%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b2%b0/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%BE%E0%B2%AE%E0%B2%BE%E0%B2%A8%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%B6%E0%B3%8D%E0%B2%A8%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26809
-  },
-  {
-    "legacy": "/?p=26809",
     "destination": "/archive/%E0%B2%B8%E0%B2%BE%E0%B2%AE%E0%B2%BE%E0%B2%A8%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%B6%E0%B3%8D%E0%B2%A8%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B0/",
     "status": 301,
     "wp_id": 26809
@@ -462,19 +234,7 @@
     "wp_id": 26700
   },
   {
-    "legacy": "/?p=26700",
-    "destination": "/archive/kannada-digitization-project/",
-    "status": 301,
-    "wp_id": 26700
-  },
-  {
     "legacy": "/support-us/",
-    "destination": "/archive/support-us/",
-    "status": 301,
-    "wp_id": 26509
-  },
-  {
-    "legacy": "/?p=26509",
     "destination": "/archive/support-us/",
     "status": 301,
     "wp_id": 26509
@@ -486,19 +246,7 @@
     "wp_id": 26384
   },
   {
-    "legacy": "/?p=26384",
-    "destination": "/archive/hejje-project/",
-    "status": 301,
-    "wp_id": 26384
-  },
-  {
     "legacy": "/project/vachana-sanchaya/",
-    "destination": "/archive/vachana-sanchaya/",
-    "status": 301,
-    "wp_id": 26383
-  },
-  {
-    "legacy": "/?p=26383",
     "destination": "/archive/vachana-sanchaya/",
     "status": 301,
     "wp_id": 26383
@@ -510,19 +258,7 @@
     "wp_id": 26381
   },
   {
-    "legacy": "/?p=26381",
-    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 26381
-  },
-  {
     "legacy": "/%e2%80%8d%e0%b2%b5%e0%b2%9a%e0%b2%a8-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b3%80%e0%b2%97-annotation-%e0%b2%b8%e0%b2%b2%e0%b2%95%e0%b2%b0%e0%b2%a3%e0%b3%86/",
-    "destination": "/archive/%E2%80%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-annotation-%E0%B2%B8%E0%B2%B2%E0%B2%95%E0%B2%B0%E0%B2%A3%E0%B3%86/",
-    "status": 301,
-    "wp_id": 26378
-  },
-  {
-    "legacy": "/?p=26378",
     "destination": "/archive/%E2%80%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-annotation-%E0%B2%B8%E0%B2%B2%E0%B2%95%E0%B2%B0%E0%B2%A3%E0%B3%86/",
     "status": 301,
     "wp_id": 26378
@@ -534,19 +270,7 @@
     "wp_id": 26377
   },
   {
-    "legacy": "/?p=26377",
-    "destination": "/archive/%E0%B2%AA%E0%B2%A6-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B2%A6%E0%B2%A6-%E0%B2%B8%E0%B3%81%E0%B2%A4%E0%B3%8D%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26377
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%82%e0%b2%aa%e0%b2%b0%e0%b3%8d%e0%b2%95%e0%b2%bf%e0%b2%b8%e0%b2%bf/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%B0%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%B8%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26353
-  },
-  {
-    "legacy": "/?p=26353",
     "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%B0%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%B8%E0%B2%BF/",
     "status": 301,
     "wp_id": 26353
@@ -558,19 +282,7 @@
     "wp_id": 26349
   },
   {
-    "legacy": "/?p=26349",
-    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AF%E0%B3%8B%E0%B2%9C%E0%B2%A8%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26349
-  },
-  {
     "legacy": "/%e0%b2%a8%e0%b2%ae%e0%b3%8d%e0%b2%ae-%e0%b2%af%e0%b3%8b%e0%b2%9c%e0%b2%a8%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81/%e0%b2%87-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d%e0%b2%a4%e0%b2%95%e0%b2%97%e0%b2%b3%e0%b3%81/",
-    "destination": "/archive/%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26347
-  },
-  {
-    "legacy": "/?p=26347",
     "destination": "/archive/%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3%E0%B3%81/",
     "status": 301,
     "wp_id": 26347
@@ -582,19 +294,7 @@
     "wp_id": 26345
   },
   {
-    "legacy": "/?p=26345",
-    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B2%E0%B3%8B%E0%B2%95%E0%B2%B2%E0%B3%88%E0%B2%B8%E0%B3%87%E0%B2%B7%E0%B2%A8%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 26345
-  },
-  {
     "legacy": "/%e0%b2%aa%e0%b3%8d%e0%b2%b0%e0%b2%95%e0%b2%9f%e0%b2%a3%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81/",
-    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%95%E0%B2%9F%E0%B2%A3%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26344
-  },
-  {
-    "legacy": "/?p=26344",
     "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%95%E0%B2%9F%E0%B2%A3%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
     "status": 301,
     "wp_id": 26344
@@ -606,19 +306,7 @@
     "wp_id": 26340
   },
   {
-    "legacy": "/?p=26340",
-    "destination": "/archive/%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 26340
-  },
-  {
     "legacy": "/%e0%b2%a8%e0%b2%ae%e0%b3%8d%e0%b2%ae-%e0%b2%ac%e0%b2%97%e0%b3%8d%e0%b2%97%e0%b3%86/",
-    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97%E0%B3%86/",
-    "status": 301,
-    "wp_id": 26338
-  },
-  {
-    "legacy": "/?p=26338",
     "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97%E0%B3%86/",
     "status": 301,
     "wp_id": 26338
@@ -630,19 +318,7 @@
     "wp_id": 26390
   },
   {
-    "legacy": "/?p=26390",
-    "destination": "/archive/%E2%80%8D%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%9F%E0%B2%BF%E0%B2%B7%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26390
-  },
-  {
     "legacy": "/%e0%b2%b5%e0%b2%9a%e0%b2%a8-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af%e0%b2%a6-%e0%b2%a6%e0%b2%bf%e0%b2%a8%e0%b2%95%e0%b3%8d%e0%b2%95%e0%b3%8a%e0%b2%82%e0%b2%a6%e0%b3%81-%e0%b2%b5%e0%b2%9a%e0%b2%a8/",
-    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6-%E0%B2%A6%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%A6%E0%B3%81-%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26391
-  },
-  {
-    "legacy": "/?p=26391",
     "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6-%E0%B2%A6%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%A6%E0%B3%81-%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
     "status": 301,
     "wp_id": 26391
@@ -654,19 +330,7 @@
     "wp_id": 26392
   },
   {
-    "legacy": "/?p=26392",
-    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%95%E0%B2%A3%E0%B2%9C-%E0%B2%A1%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26392
-  },
-  {
     "legacy": "/ancient-kannada-lives-online/",
-    "destination": "/archive/ancient-kannada-lives-online/",
-    "status": 301,
-    "wp_id": 26393
-  },
-  {
-    "legacy": "/?p=26393",
     "destination": "/archive/ancient-kannada-lives-online/",
     "status": 301,
     "wp_id": 26393
@@ -678,19 +342,7 @@
     "wp_id": 26396
   },
   {
-    "legacy": "/?p=26396",
-    "destination": "/archive/%E0%B2%AE%E0%B2%A8%E0%B2%A6-%E0%B2%B8%E0%B3%82%E0%B2%A4%E0%B2%95%E0%B2%B5%E0%B2%B3%E0%B2%BF%E0%B2%AF%E0%B3%81%E0%B2%B5%E0%B3%81%E0%B2%A6%E0%B3%81-%E0%B2%B9%E0%B3%87%E0%B2%97%E0%B3%86-%E0%B2%87/",
-    "status": 301,
-    "wp_id": 26396
-  },
-  {
     "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d%e0%b2%a4%e0%b2%95%e0%b2%97%e0%b2%b3-%e0%b2%a6%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b2%be%e0%b2%82%e0%b2%b6-%e0%b2%aa/",
-    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3-%E0%B2%A6%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%B6-%E0%B2%AA/",
-    "status": 301,
-    "wp_id": 26397
-  },
-  {
-    "legacy": "/?p=26397",
     "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3-%E0%B2%A6%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%B6-%E0%B2%AA/",
     "status": 301,
     "wp_id": 26397
@@ -702,19 +354,7 @@
     "wp_id": 26398
   },
   {
-    "legacy": "/?p=26398",
-    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%AC%E0%B2%82%E0%B2%A7%E0%B2%BF%E0%B2%B8%E0%B2%BF%E0%B2%A6-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
-    "status": 301,
-    "wp_id": 26398
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%ae%e0%b3%82%e0%b2%b9-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af-%e0%b2%a1%e0%b2%bf%e0%b2%9c%e0%b2%bf%e0%b2%9f%e0%b2%b2%e0%b3%8d-%e0%b2%b2%e0%b3%88%e0%b2%ac%e0%b3%8d%e0%b2%b0%e0%b2%b0/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26399
-  },
-  {
-    "legacy": "/?p=26399",
     "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0/",
     "status": 301,
     "wp_id": 26399
@@ -726,19 +366,7 @@
     "wp_id": 26400
   },
   {
-    "legacy": "/?p=26400",
-    "destination": "/archive/techies-to-help-make-digitised-kannada-books-accessible/",
-    "status": 301,
-    "wp_id": 26400
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%ae%e0%b3%82%e0%b2%b9-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af%e0%b2%95%e0%b3%8d%e0%b2%95%e0%b3%86-%e0%b2%ae%e0%b3%8a%e0%b2%ac%e0%b3%88%e0%b2%b2%e0%b3%8d%e2%80%8c%e0%b2%a8%e0%b2%bf%e0%b2%82/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B3%8A%E0%B2%AC%E0%B3%88%E0%B2%B2%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%BF%E0%B2%82/",
-    "status": 301,
-    "wp_id": 26401
-  },
-  {
-    "legacy": "/?p=26401",
     "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B3%8A%E0%B2%AC%E0%B3%88%E0%B2%B2%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%BF%E0%B2%82/",
     "status": 301,
     "wp_id": 26401
@@ -750,19 +378,7 @@
     "wp_id": 26402
   },
   {
-    "legacy": "/?p=26402",
-    "destination": "/archive/%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B3%8D%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B3%80%E0%B2%B5%E0%B3%82-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
-    "status": 301,
-    "wp_id": 26402
-  },
-  {
     "legacy": "/project/%e0%b2%b8%e0%b2%ae%e0%b3%82%e0%b2%b9-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 26328
-  },
-  {
-    "legacy": "/?p=26328",
     "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
     "status": 301,
     "wp_id": 26328
@@ -774,19 +390,7 @@
     "wp_id": 26403
   },
   {
-    "legacy": "/?p=26403",
-    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%B5%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%9C%E0%B2%A8%E0%B2%B0%E0%B2%BF%E0%B2%97%E0%B3%86-%E0%B2%AA%E0%B2%B0%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26403
-  },
-  {
     "legacy": "/now-read-vachanas-online/",
-    "destination": "/archive/now-read-vachanas-online/",
-    "status": 301,
-    "wp_id": 26407
-  },
-  {
-    "legacy": "/?p=26407",
     "destination": "/archive/now-read-vachanas-online/",
     "status": 301,
     "wp_id": 26407
@@ -798,19 +402,7 @@
     "wp_id": 26409
   },
   {
-    "legacy": "/?p=26409",
-    "destination": "/archive/conserving-linguistic-heritage-the-foss-way/",
-    "status": 301,
-    "wp_id": 26409
-  },
-  {
     "legacy": "/basavakalyan-development-board-to-support-online-vachana-research-tool/",
-    "destination": "/archive/basavakalyan-development-board-to-support-online-vachana-research-tool/",
-    "status": 301,
-    "wp_id": 26410
-  },
-  {
-    "legacy": "/?p=26410",
     "destination": "/archive/basavakalyan-development-board-to-support-online-vachana-research-tool/",
     "status": 301,
     "wp_id": 26410
@@ -822,19 +414,7 @@
     "wp_id": 26411
   },
   {
-    "legacy": "/?p=26411",
-    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%AC%E0%B2%B9%E0%B3%81%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26411
-  },
-  {
     "legacy": "/vachana-sanchaya-bringing-access-to-11th-century-kannada-literature/",
-    "destination": "/archive/vachana-sanchaya-bringing-access-to-11th-century-kannada-literature/",
-    "status": 301,
-    "wp_id": 26412
-  },
-  {
-    "legacy": "/?p=26412",
     "destination": "/archive/vachana-sanchaya-bringing-access-to-11th-century-kannada-literature/",
     "status": 301,
     "wp_id": 26412
@@ -846,19 +426,7 @@
     "wp_id": 26413
   },
   {
-    "legacy": "/?p=26413",
-    "destination": "/archive/open-source-project-brings-11th-century-kannada-verses-online/",
-    "status": 301,
-    "wp_id": 26413
-  },
-  {
     "legacy": "/digitize-any-book-in-the-public-domain/",
-    "destination": "/archive/digitize-any-book-in-the-public-domain/",
-    "status": 301,
-    "wp_id": 26414
-  },
-  {
-    "legacy": "/?p=26414",
     "destination": "/archive/digitize-any-book-in-the-public-domain/",
     "status": 301,
     "wp_id": 26414
@@ -870,19 +438,7 @@
     "wp_id": 26415
   },
   {
-    "legacy": "/?p=26415",
-    "destination": "/archive/vachana-sanchaya-11th-century-kannada-literature-to-enrich-wikisource/",
-    "status": 301,
-    "wp_id": 26415
-  },
-  {
     "legacy": "/%e0%b2%9c%e0%b2%be%e0%b2%b2%e0%b2%a4%e0%b2%be%e0%b2%a3%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b3%80%e0%b2%97-%e0%b2%b5%e0%b2%9a%e0%b2%a8%e0%b2%97%e0%b2%b3-%e0%b2%85%e0%b2%a8%e0%b3%81%e0%b2%b0%e0%b2%a3/",
-    "destination": "/archive/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BE%E0%B2%A3%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B0%E0%B2%A3/",
-    "status": 301,
-    "wp_id": 26416
-  },
-  {
-    "legacy": "/?p=26416",
     "destination": "/archive/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BE%E0%B2%A3%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B0%E0%B2%A3/",
     "status": 301,
     "wp_id": 26416
@@ -894,19 +450,7 @@
     "wp_id": 26417
   },
   {
-    "legacy": "/?p=26417",
-    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%B8%E0%B2%82%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%B9-%E0%B2%B9%E0%B3%8A%E0%B2%A4%E0%B3%8D%E0%B2%A4-%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B2%BF%E0%B2%B7/",
-    "status": 301,
-    "wp_id": 26417
-  },
-  {
     "legacy": "/vachana-site-gets-more-than-5-lakh-hits/",
-    "destination": "/archive/vachana-site-gets-more-than-5-lakh-hits/",
-    "status": 301,
-    "wp_id": 26418
-  },
-  {
-    "legacy": "/?p=26418",
     "destination": "/archive/vachana-site-gets-more-than-5-lakh-hits/",
     "status": 301,
     "wp_id": 26418
@@ -918,19 +462,7 @@
     "wp_id": 26419
   },
   {
-    "legacy": "/?p=26419",
-    "destination": "/archive/%E0%B2%85%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%87-%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26419
-  },
-  {
     "legacy": "/%e0%b2%85%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b2%af-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
-    "destination": "/archive/%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 26420
-  },
-  {
-    "legacy": "/?p=26420",
     "destination": "/archive/%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
     "status": 301,
     "wp_id": 26420
@@ -942,19 +474,7 @@
     "wp_id": 26422
   },
   {
-    "legacy": "/?p=26422",
-    "destination": "/archive/%E0%B2%AC%E0%B3%86%E0%B2%82%E0%B2%97%E0%B2%B3%E0%B3%82%E0%B2%B0%E0%B2%BF%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B0%E0%B2%BE%E0%B2%B7%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%AF/",
-    "status": 301,
-    "wp_id": 26422
-  },
-  {
     "legacy": "/%e0%b2%a7%e0%b2%be%e0%b2%b0%e0%b2%b5%e0%b2%be%e0%b2%a1-%e0%b2%b8%e0%b2%be%e0%b2%b9%e0%b2%bf%e0%b2%a4%e0%b3%8d%e0%b2%af-%e0%b2%b8%e0%b2%82%e0%b2%ad%e0%b3%8d%e0%b2%b0%e0%b2%ae-%e0%b2%97%e0%b3%8b/",
-    "destination": "/archive/%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B2%B5%E0%B2%BE%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%AD%E0%B3%8D%E0%B2%B0%E0%B2%AE-%E0%B2%97%E0%B3%8B/",
-    "status": 301,
-    "wp_id": 26423
-  },
-  {
-    "legacy": "/?p=26423",
     "destination": "/archive/%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B2%B5%E0%B2%BE%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%AD%E0%B3%8D%E0%B2%B0%E0%B2%AE-%E0%B2%97%E0%B3%8B/",
     "status": 301,
     "wp_id": 26423
@@ -966,19 +486,7 @@
     "wp_id": 26424
   },
   {
-    "legacy": "/?p=26424",
-    "destination": "/archive/%E0%B2%AD%E0%B2%BE%E0%B2%B0%E0%B2%A4%E0%B3%80%E0%B2%AF-%E0%B2%B5%E0%B2%BF%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%B8%E0%B3%8D%E0%B2%A5%E0%B3%86-%E0%B2%B6%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26424
-  },
-  {
     "legacy": "/%e0%b2%85%e0%b2%b0%e0%b3%8a%e0%b2%a8%e0%b3%8d-%e0%b2%b8%e0%b3%8d%e0%b2%b5%e0%b2%be%e0%b2%b0%e0%b3%8d%e0%b2%9f%e0%b3%8d%e0%b2%9c%e0%b3%8d-%e0%b2%b5%e0%b2%bf%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d/",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B3%8A%E0%B2%A8%E0%B3%8D-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%9C%E0%B3%8D-%E0%B2%B5%E0%B2%BF%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 26425
-  },
-  {
-    "legacy": "/?p=26425",
     "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B3%8A%E0%B2%A8%E0%B3%8D-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%9C%E0%B3%8D-%E0%B2%B5%E0%B2%BF%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D/",
     "status": 301,
     "wp_id": 26425
@@ -990,19 +498,7 @@
     "wp_id": 26426
   },
   {
-    "legacy": "/?p=26426",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26426
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a9/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9/",
-    "status": 301,
-    "wp_id": 26427
-  },
-  {
-    "legacy": "/?p=26427",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9/",
     "status": 301,
     "wp_id": 26427
@@ -1014,19 +510,7 @@
     "wp_id": 26428
   },
   {
-    "legacy": "/?p=26428",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-2/",
-    "status": 301,
-    "wp_id": 26428
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a9-3/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-3/",
-    "status": 301,
-    "wp_id": 26429
-  },
-  {
-    "legacy": "/?p=26429",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-3/",
     "status": 301,
     "wp_id": 26429
@@ -1038,19 +522,7 @@
     "wp_id": 26430
   },
   {
-    "legacy": "/?p=26430",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8/",
-    "status": 301,
-    "wp_id": 26430
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a7-rfi/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi/",
-    "status": 301,
-    "wp_id": 26431
-  },
-  {
-    "legacy": "/?p=26431",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi/",
     "status": 301,
     "wp_id": 26431
@@ -1062,19 +534,7 @@
     "wp_id": 26444
   },
   {
-    "legacy": "/?p=26444",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi-2/",
-    "status": 301,
-    "wp_id": 26444
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a6/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6/",
-    "status": 301,
-    "wp_id": 26445
-  },
-  {
-    "legacy": "/?p=26445",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6/",
     "status": 301,
     "wp_id": 26445
@@ -1086,19 +546,7 @@
     "wp_id": 26446
   },
   {
-    "legacy": "/?p=26446",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8/",
-    "status": 301,
-    "wp_id": 26446
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ae-%e0%b2%95/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95/",
-    "status": 301,
-    "wp_id": 26447
-  },
-  {
-    "legacy": "/?p=26447",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95/",
     "status": 301,
     "wp_id": 26447
@@ -1110,19 +558,7 @@
     "wp_id": 26448
   },
   {
-    "legacy": "/?p=26448",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc/",
-    "status": 301,
-    "wp_id": 26448
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ac-%e0%b2%b8/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8/",
-    "status": 301,
-    "wp_id": 26449
-  },
-  {
-    "legacy": "/?p=26449",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8/",
     "status": 301,
     "wp_id": 26449
@@ -1134,19 +570,7 @@
     "wp_id": 26450
   },
   {
-    "legacy": "/?p=26450",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95/",
-    "status": 301,
-    "wp_id": 26450
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%aa-%e0%b2%85/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85/",
-    "status": 301,
-    "wp_id": 26451
-  },
-  {
-    "legacy": "/?p=26451",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85/",
     "status": 301,
     "wp_id": 26451
@@ -1158,19 +582,7 @@
     "wp_id": 26452
   },
   {
-    "legacy": "/?p=26452",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8/",
-    "status": 301,
-    "wp_id": 26452
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a8-%e0%b2%a4/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26453
-  },
-  {
-    "legacy": "/?p=26453",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4/",
     "status": 301,
     "wp_id": 26453
@@ -1182,19 +594,7 @@
     "wp_id": 26454
   },
   {
-    "legacy": "/?p=26454",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA/",
-    "status": 301,
-    "wp_id": 26454
-  },
-  {
     "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81-%e0%b3%a9-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9%e0%b2%b0-%e0%b2%97%e0%b2%a3%e0%b2%b0/",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9%E0%B2%B0-%E0%B2%97%E0%B2%A3%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26455
-  },
-  {
-    "legacy": "/?p=26455",
     "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9%E0%B2%B0-%E0%B2%97%E0%B2%A3%E0%B2%B0/",
     "status": 301,
     "wp_id": 26455
@@ -1206,19 +606,7 @@
     "wp_id": 26456
   },
   {
-    "legacy": "/?p=26456",
-    "destination": "/archive/%E0%B2%87%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%AE%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF%E0%B2%AF%E0%B3%87/",
-    "status": 301,
-    "wp_id": 26456
-  },
-  {
     "legacy": "/%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a9-%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf-2/",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF-2/",
-    "status": 301,
-    "wp_id": 26457
-  },
-  {
-    "legacy": "/?p=26457",
     "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF-2/",
     "status": 301,
     "wp_id": 26457
@@ -1230,19 +618,7 @@
     "wp_id": 26458
   },
   {
-    "legacy": "/?p=26458",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8-3/",
-    "status": 301,
-    "wp_id": 26458
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a9-%e0%b2%95%e0%b2%b0%e0%b3%8d%e0%b2%a8-2/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8-2/",
-    "status": 301,
-    "wp_id": 26459
-  },
-  {
-    "legacy": "/?p=26459",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8-2/",
     "status": 301,
     "wp_id": 26459
@@ -1254,19 +630,7 @@
     "wp_id": 26460
   },
   {
-    "legacy": "/?p=26460",
-    "destination": "/archive/%E0%B2%85%E0%B2%A1%E0%B2%95-%E0%B2%AE%E0%B3%81%E0%B2%A6%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8/",
-    "status": 301,
-    "wp_id": 26460
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a9-%e0%b2%95%e0%b2%b0%e0%b3%8d%e0%b2%a8/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26461
-  },
-  {
-    "legacy": "/?p=26461",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8/",
     "status": 301,
     "wp_id": 26461
@@ -1278,19 +642,7 @@
     "wp_id": 26462
   },
   {
-    "legacy": "/?p=26462",
-    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8-2/",
-    "status": 301,
-    "wp_id": 26462
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a7-rfid-nfc-%e0%b2%a4%e0%b2%b3%e0%b3%81-2/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfid-nfc-%E0%B2%A4%E0%B2%B3%E0%B3%81-2/",
-    "status": 301,
-    "wp_id": 26463
-  },
-  {
-    "legacy": "/?p=26463",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfid-nfc-%E0%B2%A4%E0%B2%B3%E0%B3%81-2/",
     "status": 301,
     "wp_id": 26463
@@ -1302,19 +654,7 @@
     "wp_id": 26464
   },
   {
-    "legacy": "/?p=26464",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfid-nfc-%E0%B2%A4%E0%B2%B3%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26464
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a6-%e0%b2%ac%e0%b3%86%e0%b2%b3%e0%b3%86/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B3%86/",
-    "status": 301,
-    "wp_id": 26465
-  },
-  {
-    "legacy": "/?p=26465",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B3%86/",
     "status": 301,
     "wp_id": 26465
@@ -1326,19 +666,7 @@
     "wp_id": 26466
   },
   {
-    "legacy": "/?p=26466",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BE%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26466
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ae-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
-    "status": 301,
-    "wp_id": 26467
-  },
-  {
-    "legacy": "/?p=26467",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
     "status": 301,
     "wp_id": 26467
@@ -1350,19 +678,7 @@
     "wp_id": 26468
   },
   {
-    "legacy": "/?p=26468",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26468
-  },
-  {
     "legacy": "/%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af-%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%b0%e0%b3%82%e0%b2%aa/",
-    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%B0%E0%B3%82%E0%B2%AA/",
-    "status": 301,
-    "wp_id": 26469
-  },
-  {
-    "legacy": "/?p=26469",
     "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%B0%E0%B3%82%E0%B2%AA/",
     "status": 301,
     "wp_id": 26469
@@ -1374,19 +690,7 @@
     "wp_id": 26470
   },
   {
-    "legacy": "/?p=26470",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%82/",
-    "status": 301,
-    "wp_id": 26470
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ab-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
-    "status": 301,
-    "wp_id": 26471
-  },
-  {
-    "legacy": "/?p=26471",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
     "status": 301,
     "wp_id": 26471
@@ -1398,19 +702,7 @@
     "wp_id": 26472
   },
   {
-    "legacy": "/?p=26472",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 26472
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a9-%e0%b2%b8%e0%b3%8d%e0%b2%ae%e0%b2%be%e0%b2%b0/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BE%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26473
-  },
-  {
-    "legacy": "/?p=26473",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BE%E0%B2%B0/",
     "status": 301,
     "wp_id": 26473
@@ -1422,19 +714,7 @@
     "wp_id": 26474
   },
   {
-    "legacy": "/?p=26474",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B2%9C%E0%B2%A8%E0%B2%B5%E0%B2%B0%E0%B2%BF-%E0%B3%A8%E0%B3%AC-%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26474
-  },
-  {
     "legacy": "/%e0%b2%97%e0%b2%a3%e0%b2%b0%e0%b2%be%e0%b2%9c%e0%b3%8d%e0%b2%af%e0%b3%8b%e0%b2%a4%e0%b3%8d%e0%b2%b8%e0%b2%b5-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a8-%e0%b2%a4%e0%b3%86%e0%b2%b0%e0%b3%86%e0%b2%a6/",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%A6/",
-    "status": 301,
-    "wp_id": 26475
-  },
-  {
-    "legacy": "/?p=26475",
     "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%A6/",
     "status": 301,
     "wp_id": 26475
@@ -1446,19 +726,7 @@
     "wp_id": 26476
   },
   {
-    "legacy": "/?p=26476",
-    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26476
-  },
-  {
     "legacy": "/fuel-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1/",
-    "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
-    "status": 301,
-    "wp_id": 26477
-  },
-  {
-    "legacy": "/?p=26477",
     "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
     "status": 301,
     "wp_id": 26477
@@ -1470,19 +738,7 @@
     "wp_id": 26478
   },
   {
-    "legacy": "/?p=26478",
-    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%82%E0%B2%AC%E0%B3%81%E0%B2%97%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6-%E0%B2%B6%E0%B2%A4%E0%B2%BE%E0%B2%B5%E0%B2%A7%E0%B2%BE%E0%B2%A8/",
-    "status": 301,
-    "wp_id": 26478
-  },
-  {
     "legacy": "/%e0%b2%ae%e0%b3%8b%e0%b2%9d%e0%b2%bf%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%be%e0%b2%a6-%e0%b2%85%e0%b2%a8%e0%b3%81%e0%b2%b5%e0%b2%be%e0%b2%a6-%e0%b2%95%e0%b2%be%e0%b2%b0%e0%b3%8d%e0%b2%af-%e0%b2%88/",
-    "destination": "/archive/%E0%B2%AE%E0%B3%8B%E0%B2%9D%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%A6-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF-%E0%B2%88/",
-    "status": 301,
-    "wp_id": 26479
-  },
-  {
-    "legacy": "/?p=26479",
     "destination": "/archive/%E0%B2%AE%E0%B3%8B%E0%B2%9D%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%A6-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF-%E0%B2%88/",
     "status": 301,
     "wp_id": 26479
@@ -1494,19 +750,7 @@
     "wp_id": 26480
   },
   {
-    "legacy": "/?p=26480",
-    "destination": "/archive/%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%B7%E0%B2%BF%E0%B2%95-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B0%E0%B2%AE%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95/",
-    "status": 301,
-    "wp_id": 26480
-  },
-  {
     "legacy": "/%e0%b2%86%e0%b2%82%e0%b2%a1%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%af%e0%b3%8d%e0%b2%a1%e0%b3%8d%e2%80%8c%e0%b2%a8%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%a8%e0%b2%be%e0%b2%b5%e0%b3%81/",
-    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B5%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26481
-  },
-  {
-    "legacy": "/?p=26481",
     "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B5%E0%B3%81/",
     "status": 301,
     "wp_id": 26481
@@ -1518,19 +762,7 @@
     "wp_id": 26482
   },
   {
-    "legacy": "/?p=26482",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B8%E0%B2%82%E0%B2%AF%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%95%E0%B2%B0/",
-    "status": 301,
-    "wp_id": 26482
-  },
-  {
     "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a8-3/",
-    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8-3/",
-    "status": 301,
-    "wp_id": 26483
-  },
-  {
-    "legacy": "/?p=26483",
     "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8-3/",
     "status": 301,
     "wp_id": 26483
@@ -1542,19 +774,7 @@
     "wp_id": 26489
   },
   {
-    "legacy": "/?p=26489",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%95%E0%B2%B2%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-foss/",
-    "status": 301,
-    "wp_id": 26489
-  },
-  {
     "legacy": "/24-2/",
-    "destination": "/archive/24-2/",
-    "status": 301,
-    "wp_id": 26490
-  },
-  {
-    "legacy": "/?p=26490",
     "destination": "/archive/24-2/",
     "status": 301,
     "wp_id": 26490
@@ -1566,19 +786,7 @@
     "wp_id": 26491
   },
   {
-    "legacy": "/?p=26491",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B9%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%95%E0%B2%BF%E0%B2%82%E0%B2%97%E0%B3%8D/",
-    "status": 301,
-    "wp_id": 26491
-  },
-  {
     "legacy": "/23-2/",
-    "destination": "/archive/23-2/",
-    "status": 301,
-    "wp_id": 26492
-  },
-  {
-    "legacy": "/?p=26492",
     "destination": "/archive/23-2/",
     "status": 301,
     "wp_id": 26492
@@ -1590,19 +798,7 @@
     "wp_id": 26493
   },
   {
-    "legacy": "/?p=26493",
-    "destination": "/archive/22-2/",
-    "status": 301,
-    "wp_id": 26493
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ae-html5/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-html5/",
-    "status": 301,
-    "wp_id": 26494
-  },
-  {
-    "legacy": "/?p=26494",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-html5/",
     "status": 301,
     "wp_id": 26494
@@ -1614,19 +810,7 @@
     "wp_id": 26495
   },
   {
-    "legacy": "/?p=26495",
-    "destination": "/archive/21-2/",
-    "status": 301,
-    "wp_id": 26495
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ad-%e0%b2%b5%e0%b2%bf%e0%b2%95%e0%b2%bf%e0%b2%aa%e0%b3%80%e0%b2%a1%e0%b2%bf%e0%b2%af-%e0%b2%b8%e0%b3%8d%e0%b2%b5%e0%b2%a4/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-%E0%B2%B5%E0%B2%BF%E0%B2%95%E0%B2%BF%E0%B2%AA%E0%B3%80%E0%B2%A1%E0%B2%BF%E0%B2%AF-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26496
-  },
-  {
-    "legacy": "/?p=26496",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-%E0%B2%B5%E0%B2%BF%E0%B2%95%E0%B2%BF%E0%B2%AA%E0%B3%80%E0%B2%A1%E0%B2%BF%E0%B2%AF-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%A4/",
     "status": 301,
     "wp_id": 26496
@@ -1638,19 +822,7 @@
     "wp_id": 26497
   },
   {
-    "legacy": "/?p=26497",
-    "destination": "/archive/20-2/",
-    "status": 301,
-    "wp_id": 26497
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ac-%e0%b2%95%e0%b2%b2%e0%b2%be-%e0%b2%87%e0%b2%a4%e0%b2%bf%e0%b2%b9%e0%b2%be%e0%b2%b8%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%95%E0%B2%B2%E0%B2%BE-%E0%B2%87%E0%B2%A4%E0%B2%BF%E0%B2%B9%E0%B2%BE%E0%B2%B8%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2/",
-    "status": 301,
-    "wp_id": 26498
-  },
-  {
-    "legacy": "/?p=26498",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%95%E0%B2%B2%E0%B2%BE-%E0%B2%87%E0%B2%A4%E0%B2%BF%E0%B2%B9%E0%B2%BE%E0%B2%B8%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2/",
     "status": 301,
     "wp_id": 26498
@@ -1662,19 +834,7 @@
     "wp_id": 26499
   },
   {
-    "legacy": "/?p=26499",
-    "destination": "/archive/19-2/",
-    "status": 301,
-    "wp_id": 26499
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ab-%e0%b2%b9%e0%b2%be%e0%b2%b5%e0%b3%81%e0%b2%b0%e0%b2%be%e0%b2%a3%e0%b2%bf/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B9%E0%B2%BE%E0%B2%B5%E0%B3%81%E0%B2%B0%E0%B2%BE%E0%B2%A3%E0%B2%BF/",
-    "status": 301,
-    "wp_id": 26500
-  },
-  {
-    "legacy": "/?p=26500",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B9%E0%B2%BE%E0%B2%B5%E0%B3%81%E0%B2%B0%E0%B2%BE%E0%B2%A3%E0%B2%BF/",
     "status": 301,
     "wp_id": 26500
@@ -1686,19 +846,7 @@
     "wp_id": 26501
   },
   {
-    "legacy": "/?p=26501",
-    "destination": "/archive/18-2/",
-    "status": 301,
-    "wp_id": 26501
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%aa-%e0%b2%ac%e0%b3%8d%e0%b2%b2%e0%b2%be%e0%b2%97%e0%b2%bf%e0%b2%a8-%e0%b2%ac%e0%b2%be%e0%b2%97%e0%b2%bf%e0%b2%b2%e0%b3%81/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%A8-%E0%B2%AC%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%B2%E0%B3%81/",
-    "status": 301,
-    "wp_id": 26502
-  },
-  {
-    "legacy": "/?p=26502",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%A8-%E0%B2%AC%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%B2%E0%B3%81/",
     "status": 301,
     "wp_id": 26502
@@ -1710,19 +858,7 @@
     "wp_id": 26503
   },
   {
-    "legacy": "/?p=26503",
-    "destination": "/archive/17-2/",
-    "status": 301,
-    "wp_id": 26503
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a9-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%b8%e0%b3%8d%e0%b2%b5/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%B8%E0%B3%8D%E0%B2%B5/",
-    "status": 301,
-    "wp_id": 26504
-  },
-  {
-    "legacy": "/?p=26504",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%B8%E0%B3%8D%E0%B2%B5/",
     "status": 301,
     "wp_id": 26504
@@ -1734,19 +870,7 @@
     "wp_id": 26505
   },
   {
-    "legacy": "/?p=26505",
-    "destination": "/archive/16-2/",
-    "status": 301,
-    "wp_id": 26505
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a8-%e0%b2%b9%e0%b2%bf%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b2%b2-%e0%b2%9c%e0%b3%8a%e0%b2%a4%e0%b3%86-%e0%b2%b9%e0%b2%bf%e0%b2%a4/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B2-%E0%B2%9C%E0%B3%8A%E0%B2%A4%E0%B3%86-%E0%B2%B9%E0%B2%BF%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26506
-  },
-  {
-    "legacy": "/?p=26506",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B2-%E0%B2%9C%E0%B3%8A%E0%B2%A4%E0%B3%86-%E0%B2%B9%E0%B2%BF%E0%B2%A4/",
     "status": 301,
     "wp_id": 26506
@@ -1758,19 +882,7 @@
     "wp_id": 26507
   },
   {
-    "legacy": "/?p=26507",
-    "destination": "/archive/15-2/",
-    "status": 301,
-    "wp_id": 26507
-  },
-  {
     "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7-puppy-linux-%e0%b2%ad%e0%b2%b0%e0%b2%b5%e0%b2%b8%e0%b3%86%e0%b2%af-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%a4/",
-    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-puppy-linux-%E0%B2%AD%E0%B2%B0%E0%B2%B5%E0%B2%B8%E0%B3%86%E0%B2%AF-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
-    "status": 301,
-    "wp_id": 26508
-  },
-  {
-    "legacy": "/?p=26508",
     "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-puppy-linux-%E0%B2%AD%E0%B2%B0%E0%B2%B5%E0%B2%B8%E0%B3%86%E0%B2%AF-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
     "status": 301,
     "wp_id": 26508
@@ -1782,9 +894,2420 @@
     "wp_id": 26351
   },
   {
+    "legacy": "/%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d/",
+    "destination": "/archive/%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 16
+  },
+  {
+    "legacy": "/fuel-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%a4%e0%b2%be%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%bf%e0%b2%95-%e0%b2%aa%e0%b2%a6%e0%b2%95%e0%b3%8b%e0%b2%b6%e0%b2%a6-%e0%b2%8f/",
+    "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95-%E0%B2%AA%E0%B2%A6%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6-%E0%B2%8F/",
+    "status": 301,
+    "wp_id": 20
+  },
+  {
+    "legacy": "/%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b2%95%e0%b2%be%e0%b2%b0%e0%b3%8d%e0%b2%af%e0%b2%95%e0%b3%8d%e0%b2%b0%e0%b2%ae%e0%b2%a6-%e0%b2%ac%e0%b2%97%e0%b3%8d%e0%b2%97/",
+    "destination": "/archive/%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B0%E0%B2%AE%E0%B2%A6-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97/",
+    "status": 301,
+    "wp_id": 29
+  },
+  {
+    "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%95%e0%b2%82%e0%b2%aa%e0%b3%8d%e0%b2%af%e0%b3%82%e0%b2%9f%e0%b2%b0%e0%b3%8d-%e0%b2%aa%e0%b2%a6%e0%b2%95%e0%b3%8b%e0%b2%b6-%e0%b2%85%e0%b2%b5/",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%82%E0%B2%AA%E0%B3%8D%E0%B2%AF%E0%B3%82%E0%B2%9F%E0%B2%B0%E0%B3%8D-%E0%B2%AA%E0%B2%A6%E0%B2%95%E0%B3%8B%E0%B2%B6-%E0%B2%85%E0%B2%B5/",
+    "status": 301,
+    "wp_id": 32
+  },
+  {
+    "legacy": "/fuel-kannada-workshop-on-kannada-computing-terminology/",
+    "destination": "/archive/fuel-kannada-workshop-on-kannada-computing-terminology/",
+    "status": 301,
+    "wp_id": 34
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a8/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8/",
+    "status": 301,
+    "wp_id": 56
+  },
+  {
+    "legacy": "/2-2/",
+    "destination": "/archive/2-2/",
+    "status": 301,
+    "wp_id": 64
+  },
+  {
+    "legacy": "/3-2/",
+    "destination": "/archive/3-2/",
+    "status": 301,
+    "wp_id": 71
+  },
+  {
+    "legacy": "/6-2/",
+    "destination": "/archive/6-2/",
+    "status": 301,
+    "wp_id": 80
+  },
+  {
+    "legacy": "/7-2/",
+    "destination": "/archive/7-2/",
+    "status": 301,
+    "wp_id": 82
+  },
+  {
+    "legacy": "/8-2/",
+    "destination": "/archive/8-2/",
+    "status": 301,
+    "wp_id": 85
+  },
+  {
+    "legacy": "/9-2/",
+    "destination": "/archive/9-2/",
+    "status": 301,
+    "wp_id": 87
+  },
+  {
+    "legacy": "/10-2/",
+    "destination": "/archive/10-2/",
+    "status": 301,
+    "wp_id": 89
+  },
+  {
+    "legacy": "/11-2/",
+    "destination": "/archive/11-2/",
+    "status": 301,
+    "wp_id": 93
+  },
+  {
+    "legacy": "/12-2/",
+    "destination": "/archive/12-2/",
+    "status": 301,
+    "wp_id": 95
+  },
+  {
+    "legacy": "/13-2/",
+    "destination": "/archive/13-2/",
+    "status": 301,
+    "wp_id": 98
+  },
+  {
+    "legacy": "/14-2/",
+    "destination": "/archive/14-2/",
+    "status": 301,
+    "wp_id": 103
+  },
+  {
+    "legacy": "/together-with-kannada-technology/",
+    "destination": "/archive/together-with-kannada-technology/",
+    "status": 301,
+    "wp_id": 468
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%8a%e0%b2%a6%e0%b2%b2-%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b2%ae%e0%b3%81%e0%b2%97%e0%b2%bf%e0%b2%a6%e0%b2%bf%e0%b2%a6%e0%b3%86/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%AE%E0%B3%81%E0%B2%97%E0%B2%BF%E0%B2%A6%E0%B2%BF%E0%B2%A6%E0%B3%86/",
+    "status": 301,
+    "wp_id": 469
+  },
+  {
+    "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%95%e0%b2%b0%e0%b3%8d%e0%b2%a8%e0%b2%be%e0%b2%9f%e0%b2%95-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%a8%e0%b2%97%e0%b2%b0%e0%b2%be/",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F%E0%B2%95-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A8%E0%B2%97%E0%B2%B0%E0%B2%BE/",
+    "status": 301,
+    "wp_id": 470
+  },
+  {
+    "legacy": "/%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%9c%e0%b3%8d%e0%b2%9e%e0%b2%be%e0%b2%a8%e0%b2%a6%e0%b2%bf%e0%b2%82%e0%b2%a6%e0%b2%be%e0%b2%9a%e0%b3%86%e0%b2%97%e0%b3%86-%e0%b2%b6%e0%b2%b6/",
+    "destination": "/archive/%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8%E0%B2%A6%E0%B2%BF%E0%B2%82%E0%B2%A6%E0%B2%BE%E0%B2%9A%E0%B3%86%E0%B2%97%E0%B3%86-%E0%B2%B6%E0%B2%B6/",
+    "status": 301,
+    "wp_id": 471
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%9c%e0%b3%8d%e0%b2%9e%e0%b2%be%e0%b2%a8-%e0%b2%85%e0%b2%ad%e0%b2%bf%e0%b2%b5%e0%b3%83%e0%b2%a6%e0%b3%8d/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%85%E0%B2%AD%E0%B2%BF%E0%B2%B5%E0%B3%83%E0%B2%A6%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 472
+  },
+  {
+    "legacy": "/%e0%b2%86%e0%b2%82%e0%b2%a1%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%af%e0%b3%8d%e0%b2%a1%e0%b3%8d%e2%80%8c%e0%b2%a8%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1/",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 473
+  },
+  {
+    "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%82%e0%b2%b6%e0%b2%97%e0%b2%b3%e0%b3%81/",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%82%E0%B2%B6%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 474
+  },
+  {
+    "legacy": "/%e0%b2%a4%e0%b3%86%e0%b2%b0%e0%b3%86%e0%b2%af%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%b8%e0%b3%81%e0%b2%82%e0%b2%a6%e0%b2%b0-%e0%b2%85%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b2%b0%e0%b2%97%e0%b2%b3%e0%b3%81/",
+    "destination": "/archive/%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%AF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B8%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B2%B0-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 475
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%8a%e0%b2%a6%e0%b2%b2-%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b2%b5%e0%b3%87%e0%b2%b3%e0%b2%be%e0%b2%aa%e0%b2%9f%e0%b3%8d%e0%b2%9f%e0%b2%bf/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%B5%E0%B3%87%E0%B2%B3%E0%B2%BE%E0%B2%AA%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 476
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81-%e0%b2%87-%e0%b2%aa%e0%b3%81%e0%b2%b8%e0%b3%8d%e0%b2%a4%e0%b2%95-%e0%b3%a8%e0%b3%a6-2/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B3%A8%E0%B3%A6-2/",
+    "status": 301,
+    "wp_id": 478
+  },
+  {
+    "legacy": "/%e0%b2%b8%e0%b2%82%e0%b2%aa%e0%b2%be%e0%b2%a6%e0%b2%95%e0%b3%80%e0%b2%af-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a7/",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%BE%E0%B2%A6%E0%B2%95%E0%B3%80%E0%B2%AF-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A7/",
+    "status": 301,
+    "wp_id": 479
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%81%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b3%81%e0%b2%a1%e0%b2%bf-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a7/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81%E0%B2%A1%E0%B2%BF-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A7/",
+    "status": 301,
+    "wp_id": 480
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3-%e0%b2%b8%e0%b3%8d%e0%b2%b5%e0%b2%be%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b3%8b%e0%b2%a4/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B3%8B%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 481
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%aa-%e0%b2%a8%e0%b2%bf%e0%b2%ae%e0%b3%8d%e0%b2%ae-%e0%b2%9c%e0%b2%be%e0%b2%b2%e0%b2%a4%e0%b2%be%e0%b2%a3%e0%b2%95%e0%b3%8d%e0%b2%95%e0%b3%86/",
+    "destination": "/archive/14-2/",
+    "status": 301,
+    "wp_id": 103
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a9-%e0%b2%af%e0%b3%8b%e0%b2%9c%e0%b2%a8%e0%b2%be-%e0%b2%a8%e0%b2%bf%e0%b2%b0%e0%b3%8d%e0%b2%b5%e0%b2%b9%e0%b2%a3%e0%b3%86-%e0%b2%a4/",
+    "destination": "/archive/13-2/",
+    "status": 301,
+    "wp_id": 98
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a8-%e0%b2%b5%e0%b2%bf-%e0%b2%8e%e0%b2%b2%e0%b3%8d-%e0%b2%b8%e0%b2%bf-%e0%b2%ae%e0%b3%80%e0%b2%a1%e0%b2%bf%e0%b2%af%e0%b2%be-%e0%b2%aa%e0%b3%8d/",
+    "destination": "/archive/12-2/",
+    "status": 301,
+    "wp_id": 95
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a7-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%82%e0%b2%b6%e0%b2%95%e0%b3%8d/",
+    "destination": "/archive/11-2/",
+    "status": 301,
+    "wp_id": 93
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7%e0%b3%a6-%e0%b2%97%e0%b2%bf%e0%b2%82%e0%b2%aa%e0%b3%8d-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%9a%e0%b2%bf%e0%b2%a4%e0%b3%8d%e0%b2%b0/",
+    "destination": "/archive/10-2/",
+    "status": 301,
+    "wp_id": 89
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%af-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%b9%e0%b2%be%e0%b2%97%e0%b3%82-%e0%b2%b8%e0%b3%8d%e0%b2%b5%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d/",
+    "destination": "/archive/9-2/",
+    "status": 301,
+    "wp_id": 87
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ae-%e0%b2%85%e0%b2%a8%e0%b2%82%e0%b2%a4-%e0%b2%b8%e0%b2%be%e0%b2%a7%e0%b3%8d%e0%b2%af%e0%b2%a4%e0%b3%86%e0%b2%97%e0%b2%b3-%e0%b2%b9%e0%b3%86%e0%b2%ac/",
+    "destination": "/archive/8-2/",
+    "status": 301,
+    "wp_id": 85
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ad-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1%e0%b2%95%e0%b3%8d%e0%b2%95%e0%b3%86-ocr-%e0%b2%87%e0%b2%a6%e0%b3%81-%e0%b2%b8%e0%b2%be%e0%b2%a7%e0%b3%8d/",
+    "destination": "/archive/7-2/",
+    "status": 301,
+    "wp_id": 82
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ac-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%82%e0%b2%b6-%e0%b2%85%e0%b2%ad%e0%b2%bf%e0%b2%b5%e0%b3%83%e0%b2%a6%e0%b3%8d%e0%b2%a7/",
+    "destination": "/archive/6-2/",
+    "status": 301,
+    "wp_id": 80
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%ab-%e0%b2%b8%e0%b3%81%e0%b2%b0%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b3%86%e0%b2%af-%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b2%b5%e0%b3%88%e0%b2%af%e0%b2%95%e0%b3%8d/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B8%E0%B3%81%E0%B2%B0%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%86%E0%B2%AF-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B2%B5%E0%B3%88%E0%B2%AF%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 491
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%aa-%e0%b2%ab%e0%b3%88%e0%b2%b0%e0%b3%8d%e0%b2%ab%e0%b2%be%e0%b2%95%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%a4/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AB%E0%B3%88%E0%B2%B0%E0%B3%8D%E0%B2%AB%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 492
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a9-%e0%b2%95%e0%b2%bf%e0%b2%9f%e0%b2%95%e0%b2%bf%e0%b2%af%e0%b2%bf%e0%b2%82%e0%b2%a6-%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%9c/",
+    "destination": "/archive/3-2/",
+    "status": 301,
+    "wp_id": 71
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a8-%e0%b2%95%e0%b3%8d%e0%b2%af%e0%b2%be%e0%b2%a5%e0%b3%86%e0%b2%a1%e0%b3%8d%e0%b2%b0%e0%b2%b2%e0%b3%8d-%e0%b2%85%e0%b2%82%e0%b2%a1%e0%b3%8d-%e0%b2%ac/",
+    "destination": "/archive/2-2/",
+    "status": 301,
+    "wp_id": 64
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b2%e0%b3%86-%e0%b3%a7-%e0%b2%a1%e0%b3%86%e0%b2%ac%e0%b2%bf%e0%b2%af%e0%b2%a8%e0%b3%8d-%e0%b2%b2%e0%b2%bf%e0%b2%a8%e0%b2%95%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%92/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%A1%E0%B3%86%E0%B2%AC%E0%B2%BF%E0%B2%AF%E0%B2%A8%E0%B3%8D-%E0%B2%B2%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%92/",
+    "status": 301,
+    "wp_id": 495
+  },
+  {
+    "legacy": "/hejje-together-with-kannada-technology/",
+    "destination": "/archive/hejje-together-with-kannada-technology/",
+    "status": 301,
+    "wp_id": 547
+  },
+  {
+    "legacy": "/%e0%b2%a4%e0%b3%86%e0%b2%b0%e0%b3%86%e0%b2%af%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%b8%e0%b3%81%e0%b2%82%e0%b2%a6%e0%b2%b0-%e0%b2%85%e0%b2%95%e0%b3%8d%e0%b2%b7%e0%b2%b0%e0%b2%97%e0%b2%b3-2/",
+    "destination": "/archive/%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%AF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B8%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B2%B0-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 475
+  },
+  {
+    "legacy": "/%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%9c%e0%b3%8d%e0%b2%9e%e0%b2%be%e0%b2%a8%e0%b2%a6%e0%b2%bf%e0%b2%82%e0%b2%a6%e0%b2%be%e0%b2%9a%e0%b3%86%e0%b2%97%e0%b3%86-%e0%b2%b6%e0%b2%b6-2/",
+    "destination": "/archive/%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8%E0%B2%A6%E0%B2%BF%E0%B2%82%E0%B2%A6%E0%B2%BE%E0%B2%9A%E0%B3%86%E0%B2%97%E0%B3%86-%E0%B2%B6%E0%B2%B6/",
+    "status": 301,
+    "wp_id": 471
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%81%e0%b2%95%e0%b3%8d%e0%b2%a4-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%9c%e0%b3%8d%e0%b2%9e%e0%b2%be%e0%b2%a8-%e0%b2%85%e0%b2%ad%e0%b2%bf%e0%b2%b5%e0%b3%83%e0%b2%a6-2/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%85%E0%B2%AD%E0%B2%BF%E0%B2%B5%E0%B3%83%E0%B2%A6%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 472
+  },
+  {
+    "legacy": "/%e0%b2%86%e0%b2%82%e0%b2%a1%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%af%e0%b3%8d%e0%b2%a1%e0%b3%8d%e2%80%8c%e0%b2%a8%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-2/",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 473
+  },
+  {
+    "legacy": "/%e0%b2%ae%e0%b3%8a%e0%b2%a6%e0%b2%b2-%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b2%ae%e0%b3%81%e0%b2%97%e0%b2%bf%e0%b2%a6%e0%b2%bf%e0%b2%a6%e0%b3%86-2/",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%AE%E0%B3%81%E0%B2%97%E0%B2%BF%E0%B2%A6%E0%B2%BF%E0%B2%A6%E0%B3%86/",
+    "status": 301,
+    "wp_id": 469
+  },
+  {
+    "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%a4%e0%b2%82%e0%b2%a4%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%82%e0%b2%b6%e0%b2%97%e0%b2%b3%e0%b3%81-2/",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%82%E0%B2%B6%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 474
+  },
+  {
+    "legacy": "/%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%95%e0%b2%b0%e0%b3%8d%e0%b2%a8%e0%b2%be%e0%b2%9f%e0%b2%95-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%a8%e0%b2%97%e0%b2%b0%e0%b2%be-2/",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F%E0%B2%95-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A8%E0%B2%97%E0%B2%B0%E0%B2%BE/",
+    "status": 301,
+    "wp_id": 470
+  },
+  {
+    "legacy": "/1-2/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%A1%E0%B3%86%E0%B2%AC%E0%B2%BF%E0%B2%AF%E0%B2%A8%E0%B3%8D-%E0%B2%B2%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%92/",
+    "status": 301,
+    "wp_id": 495
+  },
+  {
+    "legacy": "/4-2/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AB%E0%B3%88%E0%B2%B0%E0%B3%8D%E0%B2%AB%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 492
+  },
+  {
+    "legacy": "/5-2/",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B8%E0%B3%81%E0%B2%B0%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%86%E0%B2%AF-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B2%B5%E0%B3%88%E0%B2%AF%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 491
+  },
+  {
+    "legacy": "/%e0%b2%aa%e0%b2%a6-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
+    "destination": "/archive/%E0%B2%AA%E0%B2%A6-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B2%A6%E0%B2%A6-%E0%B2%B8%E0%B3%81%E0%B2%A4%E0%B3%8D%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26377
+  },
+  {
+    "legacy": "/karnata-f-kittel-font/",
+    "destination": "/archive/karnata-f-kittel-font/",
+    "status": 301,
+    "wp_id": 230401
+  },
+  {
+    "legacy": "/arivina-alegalu/",
+    "destination": "/archive/arivina-alegalu/",
+    "status": 301,
+    "wp_id": 582
+  },
+  {
+    "legacy": "/project/%e0%b2%a6%e0%b2%be%e0%b2%b8-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af/",
+    "destination": "/archive/%E0%B2%A6%E0%B2%BE%E0%B2%B8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 424
+  },
+  {
+    "legacy": "/project/hejje/",
+    "destination": "/archive/hejje/",
+    "status": 301,
+    "wp_id": 672
+  },
+  {
+    "legacy": "/%e0%b2%b8%e0%b2%ae%e0%b3%82%e0%b2%b9-%e0%b2%b8%e0%b2%82%e0%b2%9a%e0%b2%af%e0%b2%a6%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf-%e0%b2%95%e0%b2%a8%e0%b3%8d%e0%b2%a8%e0%b2%a1-%e0%b2%aa%e0%b3%81%e0%b2%b8/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/%e0%b2%b9%e0%b3%8a%e0%b2%b8%e0%b2%a4%e0%b3%81-%e0%b2%b9%e0%b3%8a%e0%b2%b8%e0%b3%8d%e0%b2%a4%e0%b2%bf%e0%b2%b2%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/%e0%b2%b5%e0%b2%b8%e0%b3%81%e0%b2%a6%e0%b3%87%e0%b2%82%e0%b2%a6%e0%b3%8d%e0%b2%b0-%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86%e0%b2%af%e0%b2%b2%e0%b3%8d%e0%b2%b2%e0%b2%bf/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a8/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/fuel-initiative/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/%e0%b2%85%e0%b2%b0%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%a8-%e0%b2%85%e0%b2%b2%e0%b3%86%e0%b2%97%e0%b2%b3%e0%b3%81-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a8-2/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/%e0%b2%b9%e0%b3%86%e0%b2%9c%e0%b3%8d%e0%b2%9c%e0%b3%86-%e0%b3%a8%e0%b3%a6%e0%b3%a7%e0%b3%a8-2/",
+    "destination": "/archive/",
+    "status": 301
+  },
+  {
+    "legacy": "/?p=230401",
+    "destination": "/archive/karnata-f-kittel-font/",
+    "status": 301,
+    "wp_id": 230401
+  },
+  {
+    "legacy": "/?p=230431",
+    "destination": "/archive/%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F-%E0%B2%8E%E0%B2%AB%E0%B2%BC%E0%B3%8D-%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 230431
+  },
+  {
+    "legacy": "/?p=230456",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%82%E0%B2%97%E0%B2%A8%E0%B2%B8%E0%B3%81-%E0%B2%AC%E0%B2%BF-%E0%B2%8E%E0%B2%82-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%A4%E0%B2%BF%E0%B2%B7/",
+    "status": 301,
+    "wp_id": 230456
+  },
+  {
+    "legacy": "/?p=230447",
+    "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B3%86%E0%B2%B2%E0%B3%8D-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8-%E0%B2%B2/",
+    "status": 301,
+    "wp_id": 230447
+  },
+  {
+    "legacy": "/?p=230460",
+    "destination": "/archive/kannada-plamleaf-manuscript-digitization-workshop/",
+    "status": 301,
+    "wp_id": 230460
+  },
+  {
+    "legacy": "/?p=230464",
+    "destination": "/archive/%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9/",
+    "status": 301,
+    "wp_id": 230464
+  },
+  {
+    "legacy": "/?p=230470",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%AE%E0%B2%A8%E0%B3%81%E0%B2%B7%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 230470
+  },
+  {
+    "legacy": "/?p=230476",
+    "destination": "/archive/%E0%B2%97%E0%B2%BE%E0%B2%82%E0%B2%A7%E0%B3%80-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 230476
+  },
+  {
+    "legacy": "/?p=230480",
+    "destination": "/archive/%E0%B2%AD%E0%B2%BE%E0%B2%B5%E0%B2%A8%E0%B2%BE-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 230480
+  },
+  {
+    "legacy": "/?p=230011",
+    "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%87%E0%B2%A3%E0%B3%81%E0%B2%95%E0%B2%BF-%E0%B2%B9/",
+    "status": 301,
+    "wp_id": 230011
+  },
+  {
+    "legacy": "/?p=229964",
+    "destination": "/archive/gift-serendipity-to-your-school/",
+    "status": 301,
+    "wp_id": 229964
+  },
+  {
+    "legacy": "/?p=229928",
+    "destination": "/archive/%E0%B2%97%E0%B3%8C%E0%B2%B0%E0%B3%80%E0%B2%B6%E0%B3%8D-%E0%B2%95%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%A3%E0%B2%BF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 229928
+  },
+  {
+    "legacy": "/?p=229904",
+    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B3%8A-%E0%B2%AC%E0%B2%BF-%E0%B2%8E%E0%B2%9A%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%A7%E0%B2%B0%E0%B2%B0-%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 229904
+  },
+  {
+    "legacy": "/?p=229900",
+    "destination": "/archive/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%8D%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BE%E0%B2%B8%E0%B3%81%E0%B2%A6%E0%B3%87%E0%B2%B5-%E0%B2%B6%E0%B3%86%E0%B2%A3%E0%B3%88-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229900
+  },
+  {
+    "legacy": "/?p=229882",
+    "destination": "/archive/year-2020-for-kannada-digitization/",
+    "status": 301,
+    "wp_id": 229882
+  },
+  {
+    "legacy": "/?p=229911",
+    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%B3%E0%B3%81-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%95%E0%B2%A3%E0%B2%BF-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
+    "status": 301,
+    "wp_id": 229911
+  },
+  {
+    "legacy": "/?p=229831",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0-%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B3%81%E0%B2%9F-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3/",
+    "status": 301,
+    "wp_id": 229831
+  },
+  {
+    "legacy": "/?p=229825",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B2%B0%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%B5%E0%B2%BF-%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229825
+  },
+  {
+    "legacy": "/?p=229779",
+    "destination": "/archive/%E0%B2%B2%E0%B3%87%E0%B2%96%E0%B2%95%E0%B2%BF-%E0%B2%8E-%E0%B2%AA%E0%B2%BF-%E0%B2%AE%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BF-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%8E%E0%B2%B2%E0%B3%8D%E0%B2%B2-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 229779
+  },
+  {
+    "legacy": "/?p=229773",
+    "destination": "/archive/%E0%B2%A8%E0%B2%97%E0%B3%81%E0%B2%B5-%E0%B2%A8%E0%B2%82%E0%B2%A6-%E0%B3%A7%E0%B3%AF%E0%B3%AB%E0%B3%A6%E0%B2%B0-%E0%B2%A6%E0%B2%B6%E0%B2%95%E0%B2%A6-%E0%B2%AC%E0%B2%BF-%E0%B2%B0%E0%B2%82%E0%B2%97/",
+    "status": 301,
+    "wp_id": 229773
+  },
+  {
+    "legacy": "/?p=229769",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%AA%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%88%E0%B2%97-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229769
+  },
+  {
+    "legacy": "/?p=229763",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%BE%E0%B2%82%E0%B2%B8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229763
+  },
+  {
+    "legacy": "/?p=229757",
+    "destination": "/archive/%E0%B2%A1%E0%B2%BE-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%B5%E0%B2%BF-%E0%B2%AD%E0%B2%82%E0%B2%A1%E0%B2%BE%E0%B2%B0%E0%B2%BF%E0%B2%AF%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B3%83%E0%B2%A4%E0%B2%BF%E0%B2%97/",
+    "status": 301,
+    "wp_id": 229757
+  },
+  {
+    "legacy": "/?p=229736",
+    "destination": "/archive/thank-you-nagarathna-memorial-grant-2019/",
+    "status": 301,
+    "wp_id": 229736
+  },
+  {
+    "legacy": "/?p=229703",
+    "destination": "/archive/siddhaganga-magazine-digitization/",
+    "status": 301,
+    "wp_id": 229703
+  },
+  {
+    "legacy": "/?p=229671",
+    "destination": "/archive/kavirajamarga-sanchaya/",
+    "status": 301,
+    "wp_id": 229671
+  },
+  {
+    "legacy": "/?p=229667",
+    "destination": "/archive/janna-sanchaya/",
+    "status": 301,
+    "wp_id": 229667
+  },
+  {
+    "legacy": "/?p=229663",
+    "destination": "/archive/ranna-sanchaya/",
+    "status": 301,
+    "wp_id": 229663
+  },
+  {
+    "legacy": "/?p=229659",
+    "destination": "/archive/sarvajna-sanchaya/",
+    "status": 301,
+    "wp_id": 229659
+  },
+  {
+    "legacy": "/?p=229647",
+    "destination": "/archive/daasa-sanchaya/",
+    "status": 301,
+    "wp_id": 229647
+  },
+  {
+    "legacy": "/?p=26923",
+    "destination": "/archive/srigaurishankara-samagra-sahitya/",
+    "status": 301,
+    "wp_id": 26923
+  },
+  {
+    "legacy": "/?p=229810",
+    "destination": "/archive/%E0%B2%9F%E0%B2%BF-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%85%E0%B2%A8%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B2%BE%E0%B2%AE%E0%B3%81-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 229810
+  },
+  {
+    "legacy": "/?p=26911",
+    "destination": "/archive/%E0%B2%B0%E0%B3%81%E0%B2%9C%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A4%E0%B3%81-%E0%B2%88%E0%B2%97-cc-by-sa-nc-%E0%B2%85%E0%B2%A1%E0%B2%BF-%E0%B2%87%E0%B2%82%E0%B2%9F%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26911
+  },
+  {
+    "legacy": "/?p=26903",
+    "destination": "/archive/%E0%B2%97%E0%B3%8B%E0%B2%AA%E0%B2%BE%E0%B2%B2%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%A1%E0%B2%BF%E0%B2%97%E0%B2%B0-%E0%B2%B8%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26903
+  },
+  {
+    "legacy": "/?p=26836",
+    "destination": "/archive/how-we-use-donations/",
+    "status": 301,
+    "wp_id": 26836
+  },
+  {
+    "legacy": "/?p=229697",
+    "destination": "/archive/how-to-support-digitization/",
+    "status": 301,
+    "wp_id": 229697
+  },
+  {
+    "legacy": "/?p=26811",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26811
+  },
+  {
+    "legacy": "/?p=26809",
+    "destination": "/archive/%E0%B2%B8%E0%B2%BE%E0%B2%AE%E0%B2%BE%E0%B2%A8%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%B6%E0%B3%8D%E0%B2%A8%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26809
+  },
+  {
+    "legacy": "/?p=26700",
+    "destination": "/archive/kannada-digitization-project/",
+    "status": 301,
+    "wp_id": 26700
+  },
+  {
+    "legacy": "/?p=26509",
+    "destination": "/archive/support-us/",
+    "status": 301,
+    "wp_id": 26509
+  },
+  {
+    "legacy": "/?p=26384",
+    "destination": "/archive/hejje-project/",
+    "status": 301,
+    "wp_id": 26384
+  },
+  {
+    "legacy": "/?p=26383",
+    "destination": "/archive/vachana-sanchaya/",
+    "status": 301,
+    "wp_id": 26383
+  },
+  {
+    "legacy": "/?p=26381",
+    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26381
+  },
+  {
+    "legacy": "/?p=26378",
+    "destination": "/archive/%E2%80%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-annotation-%E0%B2%B8%E0%B2%B2%E0%B2%95%E0%B2%B0%E0%B2%A3%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26378
+  },
+  {
+    "legacy": "/?p=26377",
+    "destination": "/archive/%E0%B2%AA%E0%B2%A6-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B2%A6%E0%B2%A6-%E0%B2%B8%E0%B3%81%E0%B2%A4%E0%B3%8D%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26377
+  },
+  {
+    "legacy": "/?p=26353",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%B0%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%B8%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26353
+  },
+  {
+    "legacy": "/?p=26349",
+    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AF%E0%B3%8B%E0%B2%9C%E0%B2%A8%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26349
+  },
+  {
+    "legacy": "/?p=26347",
+    "destination": "/archive/%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26347
+  },
+  {
+    "legacy": "/?p=26345",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B2%E0%B3%8B%E0%B2%95%E0%B2%B2%E0%B3%88%E0%B2%B8%E0%B3%87%E0%B2%B7%E0%B2%A8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26345
+  },
+  {
+    "legacy": "/?p=26344",
+    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%95%E0%B2%9F%E0%B2%A3%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26344
+  },
+  {
+    "legacy": "/?p=26340",
+    "destination": "/archive/%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26340
+  },
+  {
+    "legacy": "/?p=26338",
+    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26338
+  },
+  {
+    "legacy": "/?p=26390",
+    "destination": "/archive/%E2%80%8D%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%9F%E0%B2%BF%E0%B2%B7%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26390
+  },
+  {
+    "legacy": "/?p=26391",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6-%E0%B2%A6%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%A6%E0%B3%81-%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26391
+  },
+  {
+    "legacy": "/?p=26392",
+    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%95%E0%B2%A3%E0%B2%9C-%E0%B2%A1%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26392
+  },
+  {
+    "legacy": "/?p=26393",
+    "destination": "/archive/ancient-kannada-lives-online/",
+    "status": 301,
+    "wp_id": 26393
+  },
+  {
+    "legacy": "/?p=26396",
+    "destination": "/archive/%E0%B2%AE%E0%B2%A8%E0%B2%A6-%E0%B2%B8%E0%B3%82%E0%B2%A4%E0%B2%95%E0%B2%B5%E0%B2%B3%E0%B2%BF%E0%B2%AF%E0%B3%81%E0%B2%B5%E0%B3%81%E0%B2%A6%E0%B3%81-%E0%B2%B9%E0%B3%87%E0%B2%97%E0%B3%86-%E0%B2%87/",
+    "status": 301,
+    "wp_id": 26396
+  },
+  {
+    "legacy": "/?p=26397",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3-%E0%B2%A6%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%B6-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26397
+  },
+  {
+    "legacy": "/?p=26398",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%AC%E0%B2%82%E0%B2%A7%E0%B2%BF%E0%B2%B8%E0%B2%BF%E0%B2%A6-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26398
+  },
+  {
+    "legacy": "/?p=26399",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26399
+  },
+  {
+    "legacy": "/?p=26400",
+    "destination": "/archive/techies-to-help-make-digitised-kannada-books-accessible/",
+    "status": 301,
+    "wp_id": 26400
+  },
+  {
+    "legacy": "/?p=26401",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B3%8A%E0%B2%AC%E0%B3%88%E0%B2%B2%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%BF%E0%B2%82/",
+    "status": 301,
+    "wp_id": 26401
+  },
+  {
+    "legacy": "/?p=26402",
+    "destination": "/archive/%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B3%8D%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B3%80%E0%B2%B5%E0%B3%82-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26402
+  },
+  {
+    "legacy": "/?p=26328",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26328
+  },
+  {
+    "legacy": "/?p=26403",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%B5%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%9C%E0%B2%A8%E0%B2%B0%E0%B2%BF%E0%B2%97%E0%B3%86-%E0%B2%AA%E0%B2%B0%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26403
+  },
+  {
+    "legacy": "/?p=26407",
+    "destination": "/archive/now-read-vachanas-online/",
+    "status": 301,
+    "wp_id": 26407
+  },
+  {
+    "legacy": "/?p=26409",
+    "destination": "/archive/conserving-linguistic-heritage-the-foss-way/",
+    "status": 301,
+    "wp_id": 26409
+  },
+  {
+    "legacy": "/?p=26410",
+    "destination": "/archive/basavakalyan-development-board-to-support-online-vachana-research-tool/",
+    "status": 301,
+    "wp_id": 26410
+  },
+  {
+    "legacy": "/?p=26411",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%AC%E0%B2%B9%E0%B3%81%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26411
+  },
+  {
+    "legacy": "/?p=26412",
+    "destination": "/archive/vachana-sanchaya-bringing-access-to-11th-century-kannada-literature/",
+    "status": 301,
+    "wp_id": 26412
+  },
+  {
+    "legacy": "/?p=26413",
+    "destination": "/archive/open-source-project-brings-11th-century-kannada-verses-online/",
+    "status": 301,
+    "wp_id": 26413
+  },
+  {
+    "legacy": "/?p=26414",
+    "destination": "/archive/digitize-any-book-in-the-public-domain/",
+    "status": 301,
+    "wp_id": 26414
+  },
+  {
+    "legacy": "/?p=26415",
+    "destination": "/archive/vachana-sanchaya-11th-century-kannada-literature-to-enrich-wikisource/",
+    "status": 301,
+    "wp_id": 26415
+  },
+  {
+    "legacy": "/?p=26416",
+    "destination": "/archive/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BE%E0%B2%A3%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B0%E0%B2%A3/",
+    "status": 301,
+    "wp_id": 26416
+  },
+  {
+    "legacy": "/?p=26417",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%B8%E0%B2%82%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%B9-%E0%B2%B9%E0%B3%8A%E0%B2%A4%E0%B3%8D%E0%B2%A4-%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B2%BF%E0%B2%B7/",
+    "status": 301,
+    "wp_id": 26417
+  },
+  {
+    "legacy": "/?p=26418",
+    "destination": "/archive/vachana-site-gets-more-than-5-lakh-hits/",
+    "status": 301,
+    "wp_id": 26418
+  },
+  {
+    "legacy": "/?p=26419",
+    "destination": "/archive/%E0%B2%85%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%87-%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26419
+  },
+  {
+    "legacy": "/?p=26420",
+    "destination": "/archive/%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26420
+  },
+  {
+    "legacy": "/?p=26422",
+    "destination": "/archive/%E0%B2%AC%E0%B3%86%E0%B2%82%E0%B2%97%E0%B2%B3%E0%B3%82%E0%B2%B0%E0%B2%BF%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B0%E0%B2%BE%E0%B2%B7%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26422
+  },
+  {
+    "legacy": "/?p=26423",
+    "destination": "/archive/%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B2%B5%E0%B2%BE%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%AD%E0%B3%8D%E0%B2%B0%E0%B2%AE-%E0%B2%97%E0%B3%8B/",
+    "status": 301,
+    "wp_id": 26423
+  },
+  {
+    "legacy": "/?p=26424",
+    "destination": "/archive/%E0%B2%AD%E0%B2%BE%E0%B2%B0%E0%B2%A4%E0%B3%80%E0%B2%AF-%E0%B2%B5%E0%B2%BF%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%B8%E0%B3%8D%E0%B2%A5%E0%B3%86-%E0%B2%B6%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26424
+  },
+  {
+    "legacy": "/?p=26425",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B3%8A%E0%B2%A8%E0%B3%8D-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%9C%E0%B3%8D-%E0%B2%B5%E0%B2%BF%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26425
+  },
+  {
+    "legacy": "/?p=26426",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26426
+  },
+  {
+    "legacy": "/?p=26427",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9/",
+    "status": 301,
+    "wp_id": 26427
+  },
+  {
+    "legacy": "/?p=26428",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-2/",
+    "status": 301,
+    "wp_id": 26428
+  },
+  {
+    "legacy": "/?p=26429",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-3/",
+    "status": 301,
+    "wp_id": 26429
+  },
+  {
+    "legacy": "/?p=26430",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8/",
+    "status": 301,
+    "wp_id": 26430
+  },
+  {
+    "legacy": "/?p=26431",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi/",
+    "status": 301,
+    "wp_id": 26431
+  },
+  {
+    "legacy": "/?p=26444",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi-2/",
+    "status": 301,
+    "wp_id": 26444
+  },
+  {
+    "legacy": "/?p=26445",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6/",
+    "status": 301,
+    "wp_id": 26445
+  },
+  {
+    "legacy": "/?p=26446",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26446
+  },
+  {
+    "legacy": "/?p=26447",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26447
+  },
+  {
+    "legacy": "/?p=26448",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc/",
+    "status": 301,
+    "wp_id": 26448
+  },
+  {
+    "legacy": "/?p=26449",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26449
+  },
+  {
+    "legacy": "/?p=26450",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26450
+  },
+  {
+    "legacy": "/?p=26451",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85/",
+    "status": 301,
+    "wp_id": 26451
+  },
+  {
+    "legacy": "/?p=26452",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26452
+  },
+  {
+    "legacy": "/?p=26453",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26453
+  },
+  {
+    "legacy": "/?p=26454",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26454
+  },
+  {
+    "legacy": "/?p=26455",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9%E0%B2%B0-%E0%B2%97%E0%B2%A3%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26455
+  },
+  {
+    "legacy": "/?p=26456",
+    "destination": "/archive/%E0%B2%87%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%AE%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF%E0%B2%AF%E0%B3%87/",
+    "status": 301,
+    "wp_id": 26456
+  },
+  {
+    "legacy": "/?p=26457",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF-2/",
+    "status": 301,
+    "wp_id": 26457
+  },
+  {
+    "legacy": "/?p=26458",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8-3/",
+    "status": 301,
+    "wp_id": 26458
+  },
+  {
+    "legacy": "/?p=26459",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8-2/",
+    "status": 301,
+    "wp_id": 26459
+  },
+  {
+    "legacy": "/?p=26460",
+    "destination": "/archive/%E0%B2%85%E0%B2%A1%E0%B2%95-%E0%B2%AE%E0%B3%81%E0%B2%A6%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26460
+  },
+  {
+    "legacy": "/?p=26461",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26461
+  },
+  {
+    "legacy": "/?p=26462",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8-2/",
+    "status": 301,
+    "wp_id": 26462
+  },
+  {
+    "legacy": "/?p=26463",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfid-nfc-%E0%B2%A4%E0%B2%B3%E0%B3%81-2/",
+    "status": 301,
+    "wp_id": 26463
+  },
+  {
+    "legacy": "/?p=26464",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfid-nfc-%E0%B2%A4%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26464
+  },
+  {
+    "legacy": "/?p=26465",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%AC%E0%B3%86%E0%B2%B3%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26465
+  },
+  {
+    "legacy": "/?p=26466",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BE%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26466
+  },
+  {
+    "legacy": "/?p=26467",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26467
+  },
+  {
+    "legacy": "/?p=26468",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26468
+  },
+  {
+    "legacy": "/?p=26469",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%B0%E0%B3%82%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26469
+  },
+  {
+    "legacy": "/?p=26470",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%82/",
+    "status": 301,
+    "wp_id": 26470
+  },
+  {
+    "legacy": "/?p=26471",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26471
+  },
+  {
+    "legacy": "/?p=26472",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26472
+  },
+  {
+    "legacy": "/?p=26473",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8%E0%B3%8D%E0%B2%AE%E0%B2%BE%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26473
+  },
+  {
+    "legacy": "/?p=26474",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B2%9C%E0%B2%A8%E0%B2%B5%E0%B2%B0%E0%B2%BF-%E0%B3%A8%E0%B3%AC-%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26474
+  },
+  {
+    "legacy": "/?p=26475",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%A6/",
+    "status": 301,
+    "wp_id": 26475
+  },
+  {
+    "legacy": "/?p=26476",
+    "destination": "/archive/%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26476
+  },
+  {
+    "legacy": "/?p=26477",
+    "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26477
+  },
+  {
+    "legacy": "/?p=26478",
+    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%82%E0%B2%AC%E0%B3%81%E0%B2%97%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6-%E0%B2%B6%E0%B2%A4%E0%B2%BE%E0%B2%B5%E0%B2%A7%E0%B2%BE%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26478
+  },
+  {
+    "legacy": "/?p=26479",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8B%E0%B2%9D%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%A6-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF-%E0%B2%88/",
+    "status": 301,
+    "wp_id": 26479
+  },
+  {
+    "legacy": "/?p=26480",
+    "destination": "/archive/%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%B7%E0%B2%BF%E0%B2%95-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B0%E0%B2%AE%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26480
+  },
+  {
+    "legacy": "/?p=26481",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B5%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26481
+  },
+  {
+    "legacy": "/?p=26482",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B8%E0%B2%82%E0%B2%AF%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%95%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26482
+  },
+  {
+    "legacy": "/?p=26483",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8-3/",
+    "status": 301,
+    "wp_id": 26483
+  },
+  {
+    "legacy": "/?p=26489",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%95%E0%B2%B2%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-foss/",
+    "status": 301,
+    "wp_id": 26489
+  },
+  {
+    "legacy": "/?p=26490",
+    "destination": "/archive/24-2/",
+    "status": 301,
+    "wp_id": 26490
+  },
+  {
+    "legacy": "/?p=26491",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B9%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%95%E0%B2%BF%E0%B2%82%E0%B2%97%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26491
+  },
+  {
+    "legacy": "/?p=26492",
+    "destination": "/archive/23-2/",
+    "status": 301,
+    "wp_id": 26492
+  },
+  {
+    "legacy": "/?p=26493",
+    "destination": "/archive/22-2/",
+    "status": 301,
+    "wp_id": 26493
+  },
+  {
+    "legacy": "/?p=26494",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-html5/",
+    "status": 301,
+    "wp_id": 26494
+  },
+  {
+    "legacy": "/?p=26495",
+    "destination": "/archive/21-2/",
+    "status": 301,
+    "wp_id": 26495
+  },
+  {
+    "legacy": "/?p=26496",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-%E0%B2%B5%E0%B2%BF%E0%B2%95%E0%B2%BF%E0%B2%AA%E0%B3%80%E0%B2%A1%E0%B2%BF%E0%B2%AF-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26496
+  },
+  {
+    "legacy": "/?p=26497",
+    "destination": "/archive/20-2/",
+    "status": 301,
+    "wp_id": 26497
+  },
+  {
+    "legacy": "/?p=26498",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%95%E0%B2%B2%E0%B2%BE-%E0%B2%87%E0%B2%A4%E0%B2%BF%E0%B2%B9%E0%B2%BE%E0%B2%B8%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2/",
+    "status": 301,
+    "wp_id": 26498
+  },
+  {
+    "legacy": "/?p=26499",
+    "destination": "/archive/19-2/",
+    "status": 301,
+    "wp_id": 26499
+  },
+  {
+    "legacy": "/?p=26500",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B9%E0%B2%BE%E0%B2%B5%E0%B3%81%E0%B2%B0%E0%B2%BE%E0%B2%A3%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26500
+  },
+  {
+    "legacy": "/?p=26501",
+    "destination": "/archive/18-2/",
+    "status": 301,
+    "wp_id": 26501
+  },
+  {
+    "legacy": "/?p=26502",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%A8-%E0%B2%AC%E0%B2%BE%E0%B2%97%E0%B2%BF%E0%B2%B2%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26502
+  },
+  {
+    "legacy": "/?p=26503",
+    "destination": "/archive/17-2/",
+    "status": 301,
+    "wp_id": 26503
+  },
+  {
+    "legacy": "/?p=26504",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%B8%E0%B3%8D%E0%B2%B5/",
+    "status": 301,
+    "wp_id": 26504
+  },
+  {
+    "legacy": "/?p=26505",
+    "destination": "/archive/16-2/",
+    "status": 301,
+    "wp_id": 26505
+  },
+  {
+    "legacy": "/?p=26506",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B2-%E0%B2%9C%E0%B3%8A%E0%B2%A4%E0%B3%86-%E0%B2%B9%E0%B2%BF%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26506
+  },
+  {
+    "legacy": "/?p=26507",
+    "destination": "/archive/15-2/",
+    "status": 301,
+    "wp_id": 26507
+  },
+  {
+    "legacy": "/?p=26508",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-puppy-linux-%E0%B2%AD%E0%B2%B0%E0%B2%B5%E0%B2%B8%E0%B3%86%E0%B2%AF-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26508
+  },
+  {
     "legacy": "/?p=26351",
     "destination": "/archive/homepage/",
     "status": 301,
     "wp_id": 26351
+  },
+  {
+    "legacy": "/?p=16",
+    "destination": "/archive/%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 16
+  },
+  {
+    "legacy": "/?p=20",
+    "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95-%E0%B2%AA%E0%B2%A6%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6-%E0%B2%8F/",
+    "status": 301,
+    "wp_id": 20
+  },
+  {
+    "legacy": "/?p=29",
+    "destination": "/archive/%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B0%E0%B2%AE%E0%B2%A6-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97/",
+    "status": 301,
+    "wp_id": 29
+  },
+  {
+    "legacy": "/?p=32",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%82%E0%B2%AA%E0%B3%8D%E0%B2%AF%E0%B3%82%E0%B2%9F%E0%B2%B0%E0%B3%8D-%E0%B2%AA%E0%B2%A6%E0%B2%95%E0%B3%8B%E0%B2%B6-%E0%B2%85%E0%B2%B5/",
+    "status": 301,
+    "wp_id": 32
+  },
+  {
+    "legacy": "/?p=34",
+    "destination": "/archive/fuel-kannada-workshop-on-kannada-computing-terminology/",
+    "status": 301,
+    "wp_id": 34
+  },
+  {
+    "legacy": "/?p=56",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8/",
+    "status": 301,
+    "wp_id": 56
+  },
+  {
+    "legacy": "/?p=64",
+    "destination": "/archive/2-2/",
+    "status": 301,
+    "wp_id": 64
+  },
+  {
+    "legacy": "/?p=68",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A8-3/",
+    "status": 301,
+    "wp_id": 26483
+  },
+  {
+    "legacy": "/?p=71",
+    "destination": "/archive/3-2/",
+    "status": 301,
+    "wp_id": 71
+  },
+  {
+    "legacy": "/?p=72",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B8%E0%B2%82%E0%B2%AF%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%95%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26482
+  },
+  {
+    "legacy": "/?p=74",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B2%BE%E0%B2%B5%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26481
+  },
+  {
+    "legacy": "/?p=80",
+    "destination": "/archive/6-2/",
+    "status": 301,
+    "wp_id": 80
+  },
+  {
+    "legacy": "/?p=82",
+    "destination": "/archive/7-2/",
+    "status": 301,
+    "wp_id": 82
+  },
+  {
+    "legacy": "/?p=85",
+    "destination": "/archive/8-2/",
+    "status": 301,
+    "wp_id": 85
+  },
+  {
+    "legacy": "/?p=87",
+    "destination": "/archive/9-2/",
+    "status": 301,
+    "wp_id": 87
+  },
+  {
+    "legacy": "/?p=89",
+    "destination": "/archive/10-2/",
+    "status": 301,
+    "wp_id": 89
+  },
+  {
+    "legacy": "/?p=93",
+    "destination": "/archive/11-2/",
+    "status": 301,
+    "wp_id": 93
+  },
+  {
+    "legacy": "/?p=95",
+    "destination": "/archive/12-2/",
+    "status": 301,
+    "wp_id": 95
+  },
+  {
+    "legacy": "/?p=98",
+    "destination": "/archive/13-2/",
+    "status": 301,
+    "wp_id": 98
+  },
+  {
+    "legacy": "/?p=103",
+    "destination": "/archive/14-2/",
+    "status": 301,
+    "wp_id": 103
+  },
+  {
+    "legacy": "/?p=133",
+    "destination": "/archive/%E0%B2%85%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%87-%E0%B2%A8%E0%B2%BF%E0%B2%B0%E0%B3%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26419
+  },
+  {
+    "legacy": "/?p=139",
+    "destination": "/archive/16-2/",
+    "status": 301,
+    "wp_id": 26505
+  },
+  {
+    "legacy": "/?p=148",
+    "destination": "/archive/vachana-site-gets-more-than-5-lakh-hits/",
+    "status": 301,
+    "wp_id": 26418
+  },
+  {
+    "legacy": "/?p=151",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%B8%E0%B2%82%E0%B2%97%E0%B3%8D%E0%B2%B0%E0%B2%B9-%E0%B2%B9%E0%B3%8A%E0%B2%A4%E0%B3%8D%E0%B2%A4-%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B2%BF%E0%B2%B7/",
+    "status": 301,
+    "wp_id": 26417
+  },
+  {
+    "legacy": "/?p=154",
+    "destination": "/archive/%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BE%E0%B2%A3%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%97%E0%B2%B3-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B0%E0%B2%A3/",
+    "status": 301,
+    "wp_id": 26416
+  },
+  {
+    "legacy": "/?p=156",
+    "destination": "/archive/vachana-sanchaya-11th-century-kannada-literature-to-enrich-wikisource/",
+    "status": 301,
+    "wp_id": 26415
+  },
+  {
+    "legacy": "/?p=158",
+    "destination": "/archive/digitize-any-book-in-the-public-domain/",
+    "status": 301,
+    "wp_id": 26414
+  },
+  {
+    "legacy": "/?p=160",
+    "destination": "/archive/open-source-project-brings-11th-century-kannada-verses-online/",
+    "status": 301,
+    "wp_id": 26413
+  },
+  {
+    "legacy": "/?p=162",
+    "destination": "/archive/vachana-sanchaya-bringing-access-to-11th-century-kannada-literature/",
+    "status": 301,
+    "wp_id": 26412
+  },
+  {
+    "legacy": "/?p=164",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%AC%E0%B2%B9%E0%B3%81%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26411
+  },
+  {
+    "legacy": "/?p=166",
+    "destination": "/archive/basavakalyan-development-board-to-support-online-vachana-research-tool/",
+    "status": 301,
+    "wp_id": 26410
+  },
+  {
+    "legacy": "/?p=168",
+    "destination": "/archive/19-2/",
+    "status": 301,
+    "wp_id": 26499
+  },
+  {
+    "legacy": "/?p=172",
+    "destination": "/archive/conserving-linguistic-heritage-the-foss-way/",
+    "status": 301,
+    "wp_id": 26409
+  },
+  {
+    "legacy": "/?p=178",
+    "destination": "/archive/now-read-vachanas-online/",
+    "status": 301,
+    "wp_id": 26407
+  },
+  {
+    "legacy": "/?p=182",
+    "destination": "/archive/%E0%B2%A7%E0%B2%BE%E0%B2%B0%E0%B2%B5%E0%B2%BE%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%AD%E0%B3%8D%E0%B2%B0%E0%B2%AE-%E0%B2%97%E0%B3%8B/",
+    "status": 301,
+    "wp_id": 26423
+  },
+  {
+    "legacy": "/?p=184",
+    "destination": "/archive/20-2/",
+    "status": 301,
+    "wp_id": 26497
+  },
+  {
+    "legacy": "/?p=185",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%B5%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%9C%E0%B2%A8%E0%B2%B0%E0%B2%BF%E0%B2%97%E0%B3%86-%E0%B2%AA%E0%B2%B0%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26403
+  },
+  {
+    "legacy": "/?p=195",
+    "destination": "/archive/%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B3%8D%E0%B2%9C%E0%B2%BE%E0%B2%B2%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A8%E0%B3%80%E0%B2%B5%E0%B3%82-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26402
+  },
+  {
+    "legacy": "/?p=196",
+    "destination": "/archive/21-2/",
+    "status": 301,
+    "wp_id": 26495
+  },
+  {
+    "legacy": "/?p=198",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B3%8A%E0%B2%AC%E0%B3%88%E0%B2%B2%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%BF%E0%B2%82/",
+    "status": 301,
+    "wp_id": 26401
+  },
+  {
+    "legacy": "/?p=206",
+    "destination": "/archive/techies-to-help-make-digitised-kannada-books-accessible/",
+    "status": 301,
+    "wp_id": 26400
+  },
+  {
+    "legacy": "/?p=214",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26399
+  },
+  {
+    "legacy": "/?p=231",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B9%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%95%E0%B2%BF%E0%B2%82%E0%B2%97%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26491
+  },
+  {
+    "legacy": "/?p=240",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%95%E0%B2%B2%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-foss/",
+    "status": 301,
+    "wp_id": 26489
+  },
+  {
+    "legacy": "/?p=312",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%AC%E0%B2%82%E0%B2%A7%E0%B2%BF%E0%B2%B8%E0%B2%BF%E0%B2%A6-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26398
+  },
+  {
+    "legacy": "/?p=325",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26454
+  },
+  {
+    "legacy": "/?p=327",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26453
+  },
+  {
+    "legacy": "/?p=329",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26452
+  },
+  {
+    "legacy": "/?p=331",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85/",
+    "status": 301,
+    "wp_id": 26451
+  },
+  {
+    "legacy": "/?p=333",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26450
+  },
+  {
+    "legacy": "/?p=335",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26449
+  },
+  {
+    "legacy": "/?p=337",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc/",
+    "status": 301,
+    "wp_id": 26448
+  },
+  {
+    "legacy": "/?p=339",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26447
+  },
+  {
+    "legacy": "/?p=341",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26446
+  },
+  {
+    "legacy": "/?p=343",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6/",
+    "status": 301,
+    "wp_id": 26445
+  },
+  {
+    "legacy": "/?p=345",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi-2/",
+    "status": 301,
+    "wp_id": 26444
+  },
+  {
+    "legacy": "/?p=347",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi/",
+    "status": 301,
+    "wp_id": 26431
+  },
+  {
+    "legacy": "/?p=349",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8/",
+    "status": 301,
+    "wp_id": 26430
+  },
+  {
+    "legacy": "/?p=351",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3-%E0%B2%A6%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%BE%E0%B2%82%E0%B2%B6-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26397
+  },
+  {
+    "legacy": "/?p=353",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-2/",
+    "status": 301,
+    "wp_id": 26428
+  },
+  {
+    "legacy": "/?p=355",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9/",
+    "status": 301,
+    "wp_id": 26427
+  },
+  {
+    "legacy": "/?p=357",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26426
+  },
+  {
+    "legacy": "/?p=362",
+    "destination": "/archive/%E0%B2%AE%E0%B2%A8%E0%B2%A6-%E0%B2%B8%E0%B3%82%E0%B2%A4%E0%B2%95%E0%B2%B5%E0%B2%B3%E0%B2%BF%E0%B2%AF%E0%B3%81%E0%B2%B5%E0%B3%81%E0%B2%A6%E0%B3%81-%E0%B2%B9%E0%B3%87%E0%B2%97%E0%B3%86-%E0%B2%87/",
+    "status": 301,
+    "wp_id": 26396
+  },
+  {
+    "legacy": "/?p=378",
+    "destination": "/archive/%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%AF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26420
+  },
+  {
+    "legacy": "/?p=426",
+    "destination": "/archive/%E0%B2%AC%E0%B3%86%E0%B2%82%E0%B2%97%E0%B2%B3%E0%B3%82%E0%B2%B0%E0%B2%BF%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B0%E0%B2%BE%E0%B2%B7%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26422
+  },
+  {
+    "legacy": "/?p=427",
+    "destination": "/archive/%E0%B2%AD%E0%B2%BE%E0%B2%B0%E0%B2%A4%E0%B3%80%E0%B2%AF-%E0%B2%B5%E0%B2%BF%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%B8%E0%B3%8D%E0%B2%A5%E0%B3%86-%E0%B2%B6%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26424
+  },
+  {
+    "legacy": "/?p=428",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B3%8A%E0%B2%A8%E0%B3%8D-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%9F%E0%B3%8D%E0%B2%9C%E0%B3%8D-%E0%B2%B5%E0%B2%BF%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26425
+  },
+  {
+    "legacy": "/?p=429",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26426
+  },
+  {
+    "legacy": "/?p=430",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9/",
+    "status": 301,
+    "wp_id": 26427
+  },
+  {
+    "legacy": "/?p=431",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-2/",
+    "status": 301,
+    "wp_id": 26428
+  },
+  {
+    "legacy": "/?p=432",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-3/",
+    "status": 301,
+    "wp_id": 26429
+  },
+  {
+    "legacy": "/?p=433",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A8/",
+    "status": 301,
+    "wp_id": 26430
+  },
+  {
+    "legacy": "/?p=434",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi/",
+    "status": 301,
+    "wp_id": 26431
+  },
+  {
+    "legacy": "/?p=435",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A7-rfi-2/",
+    "status": 301,
+    "wp_id": 26444
+  },
+  {
+    "legacy": "/?p=436",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6/",
+    "status": 301,
+    "wp_id": 26445
+  },
+  {
+    "legacy": "/?p=437",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26446
+  },
+  {
+    "legacy": "/?p=438",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AE-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26447
+  },
+  {
+    "legacy": "/?p=439",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AD-olpc/",
+    "status": 301,
+    "wp_id": 26448
+  },
+  {
+    "legacy": "/?p=440",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AC-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26449
+  },
+  {
+    "legacy": "/?p=441",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26450
+  },
+  {
+    "legacy": "/?p=442",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%85/",
+    "status": 301,
+    "wp_id": 26451
+  },
+  {
+    "legacy": "/?p=443",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A9-%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26452
+  },
+  {
+    "legacy": "/?p=444",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A8-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26453
+  },
+  {
+    "legacy": "/?p=445",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26454
+  },
+  {
+    "legacy": "/?p=446",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9%E0%B2%B0-%E0%B2%97%E0%B2%A3%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26455
+  },
+  {
+    "legacy": "/?p=447",
+    "destination": "/archive/%E0%B2%87%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81-%E0%B2%AE%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B3%86-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF%E0%B2%AF%E0%B3%87/",
+    "status": 301,
+    "wp_id": 26456
+  },
+  {
+    "legacy": "/?p=448",
+    "destination": "/archive/%E0%B2%85%E0%B2%A1%E0%B2%95-%E0%B2%AE%E0%B3%81%E0%B2%A6%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%B5%E0%B2%BF%E0%B2%A8%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8/",
+    "status": 301,
+    "wp_id": 26460
+  },
+  {
+    "legacy": "/?p=449",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%B0%E0%B3%82%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 26469
+  },
+  {
+    "legacy": "/?p=450",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B3%A9-%E0%B2%9C%E0%B2%A8%E0%B2%B5%E0%B2%B0%E0%B2%BF-%E0%B3%A8%E0%B3%AC-%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26474
+  },
+  {
+    "legacy": "/?p=451",
+    "destination": "/archive/fuel-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 26477
+  },
+  {
+    "legacy": "/?p=452",
+    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%82%E0%B2%AC%E0%B3%81%E0%B2%97%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6-%E0%B2%B6%E0%B2%A4%E0%B2%BE%E0%B2%B5%E0%B2%A7%E0%B2%BE%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26478
+  },
+  {
+    "legacy": "/?p=453",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8B%E0%B2%9D%E0%B2%BF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%A6-%E0%B2%85%E0%B2%A8%E0%B3%81%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF-%E0%B2%88/",
+    "status": 301,
+    "wp_id": 26479
+  },
+  {
+    "legacy": "/?p=454",
+    "destination": "/archive/%E0%B2%B5%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%B7%E0%B2%BF%E0%B2%95-%E0%B2%95%E0%B2%BE%E0%B2%B0%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B0%E0%B2%AE%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95/",
+    "status": 301,
+    "wp_id": 26480
+  },
+  {
+    "legacy": "/?p=458",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A6-%E0%B2%95%E0%B2%B2%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-foss/",
+    "status": 301,
+    "wp_id": 26489
+  },
+  {
+    "legacy": "/?p=459",
+    "destination": "/archive/%E0%B2%B9%E0%B3%8A%E0%B2%B8-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AF-%E0%B2%B9%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%95%E0%B2%BF%E0%B2%82%E0%B2%97%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26491
+  },
+  {
+    "legacy": "/?p=460",
+    "destination": "/archive/22-2/",
+    "status": 301,
+    "wp_id": 26493
+  },
+  {
+    "legacy": "/?p=461",
+    "destination": "/archive/21-2/",
+    "status": 301,
+    "wp_id": 26495
+  },
+  {
+    "legacy": "/?p=462",
+    "destination": "/archive/20-2/",
+    "status": 301,
+    "wp_id": 26497
+  },
+  {
+    "legacy": "/?p=463",
+    "destination": "/archive/19-2/",
+    "status": 301,
+    "wp_id": 26499
+  },
+  {
+    "legacy": "/?p=464",
+    "destination": "/archive/18-2/",
+    "status": 301,
+    "wp_id": 26501
+  },
+  {
+    "legacy": "/?p=465",
+    "destination": "/archive/17-2/",
+    "status": 301,
+    "wp_id": 26503
+  },
+  {
+    "legacy": "/?p=466",
+    "destination": "/archive/16-2/",
+    "status": 301,
+    "wp_id": 26505
+  },
+  {
+    "legacy": "/?p=467",
+    "destination": "/archive/15-2/",
+    "status": 301,
+    "wp_id": 26507
+  },
+  {
+    "legacy": "/?p=468",
+    "destination": "/archive/together-with-kannada-technology/",
+    "status": 301,
+    "wp_id": 468
+  },
+  {
+    "legacy": "/?p=469",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%AE%E0%B3%81%E0%B2%97%E0%B2%BF%E0%B2%A6%E0%B2%BF%E0%B2%A6%E0%B3%86/",
+    "status": 301,
+    "wp_id": 469
+  },
+  {
+    "legacy": "/?p=470",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F%E0%B2%95-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A8%E0%B2%97%E0%B2%B0%E0%B2%BE/",
+    "status": 301,
+    "wp_id": 470
+  },
+  {
+    "legacy": "/?p=471",
+    "destination": "/archive/%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8%E0%B2%A6%E0%B2%BF%E0%B2%82%E0%B2%A6%E0%B2%BE%E0%B2%9A%E0%B3%86%E0%B2%97%E0%B3%86-%E0%B2%B6%E0%B2%B6/",
+    "status": 301,
+    "wp_id": 471
+  },
+  {
+    "legacy": "/?p=472",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%85%E0%B2%AD%E0%B2%BF%E0%B2%B5%E0%B3%83%E0%B2%A6%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 472
+  },
+  {
+    "legacy": "/?p=473",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 473
+  },
+  {
+    "legacy": "/?p=474",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%82%E0%B2%B6%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 474
+  },
+  {
+    "legacy": "/?p=475",
+    "destination": "/archive/%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%AF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B8%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B2%B0-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 475
+  },
+  {
+    "legacy": "/?p=476",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%B5%E0%B3%87%E0%B2%B3%E0%B2%BE%E0%B2%AA%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 476
+  },
+  {
+    "legacy": "/?p=478",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B3%A8%E0%B3%A6-2/",
+    "status": 301,
+    "wp_id": 478
+  },
+  {
+    "legacy": "/?p=479",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%BE%E0%B2%A6%E0%B2%95%E0%B3%80%E0%B2%AF-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A7/",
+    "status": 301,
+    "wp_id": 479
+  },
+  {
+    "legacy": "/?p=480",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B3%81%E0%B2%A1%E0%B2%BF-%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A7/",
+    "status": 301,
+    "wp_id": 480
+  },
+  {
+    "legacy": "/?p=481",
+    "destination": "/archive/%E0%B2%85%E0%B2%B0%E0%B2%BF%E0%B2%B5%E0%B2%BF%E0%B2%A8-%E0%B2%85%E0%B2%B2%E0%B3%86%E0%B2%97%E0%B2%B3-%E0%B2%B8%E0%B3%8D%E0%B2%B5%E0%B2%BE%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B3%8B%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 481
+  },
+  {
+    "legacy": "/?p=482",
+    "destination": "/archive/14-2/",
+    "status": 301,
+    "wp_id": 103
+  },
+  {
+    "legacy": "/?p=483",
+    "destination": "/archive/13-2/",
+    "status": 301,
+    "wp_id": 98
+  },
+  {
+    "legacy": "/?p=484",
+    "destination": "/archive/12-2/",
+    "status": 301,
+    "wp_id": 95
+  },
+  {
+    "legacy": "/?p=485",
+    "destination": "/archive/11-2/",
+    "status": 301,
+    "wp_id": 93
+  },
+  {
+    "legacy": "/?p=486",
+    "destination": "/archive/10-2/",
+    "status": 301,
+    "wp_id": 89
+  },
+  {
+    "legacy": "/?p=487",
+    "destination": "/archive/9-2/",
+    "status": 301,
+    "wp_id": 87
+  },
+  {
+    "legacy": "/?p=488",
+    "destination": "/archive/8-2/",
+    "status": 301,
+    "wp_id": 85
+  },
+  {
+    "legacy": "/?p=489",
+    "destination": "/archive/7-2/",
+    "status": 301,
+    "wp_id": 82
+  },
+  {
+    "legacy": "/?p=490",
+    "destination": "/archive/6-2/",
+    "status": 301,
+    "wp_id": 80
+  },
+  {
+    "legacy": "/?p=491",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B8%E0%B3%81%E0%B2%B0%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%86%E0%B2%AF-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B2%B5%E0%B3%88%E0%B2%AF%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 491
+  },
+  {
+    "legacy": "/?p=492",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AB%E0%B3%88%E0%B2%B0%E0%B3%8D%E0%B2%AB%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 492
+  },
+  {
+    "legacy": "/?p=493",
+    "destination": "/archive/3-2/",
+    "status": 301,
+    "wp_id": 71
+  },
+  {
+    "legacy": "/?p=494",
+    "destination": "/archive/2-2/",
+    "status": 301,
+    "wp_id": 64
+  },
+  {
+    "legacy": "/?p=495",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%A1%E0%B3%86%E0%B2%AC%E0%B2%BF%E0%B2%AF%E0%B2%A8%E0%B3%8D-%E0%B2%B2%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%92/",
+    "status": 301,
+    "wp_id": 495
+  },
+  {
+    "legacy": "/?p=547",
+    "destination": "/archive/hejje-together-with-kannada-technology/",
+    "status": 301,
+    "wp_id": 547
+  },
+  {
+    "legacy": "/?p=548",
+    "destination": "/archive/%E0%B2%A4%E0%B3%86%E0%B2%B0%E0%B3%86%E0%B2%AF%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%B8%E0%B3%81%E0%B2%82%E0%B2%A6%E0%B2%B0-%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%B0%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 475
+  },
+  {
+    "legacy": "/?p=549",
+    "destination": "/archive/%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8%E0%B2%A6%E0%B2%BF%E0%B2%82%E0%B2%A6%E0%B2%BE%E0%B2%9A%E0%B3%86%E0%B2%97%E0%B3%86-%E0%B2%B6%E0%B2%B6/",
+    "status": 301,
+    "wp_id": 471
+  },
+  {
+    "legacy": "/?p=550",
+    "destination": "/archive/%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%9C%E0%B3%8D%E0%B2%9E%E0%B2%BE%E0%B2%A8-%E0%B2%85%E0%B2%AD%E0%B2%BF%E0%B2%B5%E0%B3%83%E0%B2%A6%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 472
+  },
+  {
+    "legacy": "/?p=551",
+    "destination": "/archive/%E0%B2%86%E0%B2%82%E0%B2%A1%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%A1%E0%B3%8D%E2%80%8C%E0%B2%A8%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1/",
+    "status": 301,
+    "wp_id": 473
+  },
+  {
+    "legacy": "/?p=560",
+    "destination": "/archive/%E0%B2%AE%E0%B3%8A%E0%B2%A6%E0%B2%B2-%E0%B2%B9%E0%B3%86%E0%B2%9C%E0%B3%8D%E0%B2%9C%E0%B3%86-%E0%B2%AE%E0%B3%81%E0%B2%97%E0%B2%BF%E0%B2%A6%E0%B2%BF%E0%B2%A6%E0%B3%86/",
+    "status": 301,
+    "wp_id": 469
+  },
+  {
+    "legacy": "/?p=562",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%A4%E0%B2%82%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BE%E0%B2%82%E0%B2%B6%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 474
+  },
+  {
+    "legacy": "/?p=563",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%95%E0%B2%B0%E0%B3%8D%E0%B2%A8%E0%B2%BE%E0%B2%9F%E0%B2%95-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%A8%E0%B2%97%E0%B2%B0%E0%B2%BE/",
+    "status": 301,
+    "wp_id": 470
+  },
+  {
+    "legacy": "/?p=606",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7-%E0%B2%A1%E0%B3%86%E0%B2%AC%E0%B2%BF%E0%B2%AF%E0%B2%A8%E0%B3%8D-%E0%B2%B2%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%92/",
+    "status": 301,
+    "wp_id": 495
+  },
+  {
+    "legacy": "/?p=607",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AA-%E0%B2%AB%E0%B3%88%E0%B2%B0%E0%B3%8D%E0%B2%AB%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B3%8D-%E0%B2%AE%E0%B3%81%E0%B2%95%E0%B3%8D%E0%B2%A4-%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 492
+  },
+  {
+    "legacy": "/?p=608",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%AB-%E0%B2%B8%E0%B3%81%E0%B2%B0%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%86%E0%B2%AF-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B2%B5%E0%B3%88%E0%B2%AF%E0%B2%95%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 491
+  },
+  {
+    "legacy": "/?p=609",
+    "destination": "/archive/15-2/",
+    "status": 301,
+    "wp_id": 26507
+  },
+  {
+    "legacy": "/?p=610",
+    "destination": "/archive/17-2/",
+    "status": 301,
+    "wp_id": 26503
+  },
+  {
+    "legacy": "/?p=611",
+    "destination": "/archive/18-2/",
+    "status": 301,
+    "wp_id": 26501
+  },
+  {
+    "legacy": "/?p=612",
+    "destination": "/archive/22-2/",
+    "status": 301,
+    "wp_id": 26493
+  },
+  {
+    "legacy": "/?p=615",
+    "destination": "/archive/%E0%B3%A8%E0%B3%A6%E0%B3%A7%E0%B3%A9-%E0%B2%97%E0%B2%A3%E0%B2%B0%E0%B2%BE%E0%B2%9C%E0%B3%8D%E0%B2%AF%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%B8%E0%B2%B5-%E0%B2%85%E0%B2%B2%E0%B3%86-%E0%B3%A7%E0%B3%A9-3/",
+    "status": 301,
+    "wp_id": 26429
+  },
+  {
+    "legacy": "/?p=25954",
+    "destination": "/archive/ancient-kannada-lives-online/",
+    "status": 301,
+    "wp_id": 26393
+  },
+  {
+    "legacy": "/?p=25957",
+    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-%E0%B2%95%E0%B2%A3%E0%B2%9C-%E0%B2%A1%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26392
+  },
+  {
+    "legacy": "/?p=25965",
+    "destination": "/archive/%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6-%E0%B2%A6%E0%B2%BF%E0%B2%A8%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%A6%E0%B3%81-%E0%B2%B5%E0%B2%9A%E0%B2%A8/",
+    "status": 301,
+    "wp_id": 26391
+  },
+  {
+    "legacy": "/?p=26094",
+    "destination": "/archive/%E2%80%8D%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%9F%E0%B2%BF%E0%B2%B7%E0%B3%8D-%E0%B2%B2%E0%B3%88%E0%B2%AC%E0%B3%8D%E0%B2%B0%E0%B2%B0%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26390
+  },
+  {
+    "legacy": "/?p=26102",
+    "destination": "/archive/%E2%80%8D%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B3%80%E0%B2%97-annotation-%E0%B2%B8%E0%B2%B2%E0%B2%95%E0%B2%B0%E0%B2%A3%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26378
+  },
+  {
+    "legacy": "/?p=26111",
+    "destination": "/archive/%E0%B2%AA%E0%B2%A6-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%AA%E0%B2%A6%E0%B2%A6-%E0%B2%B8%E0%B3%81%E0%B2%A4%E0%B3%8D%E0%B2%A4/",
+    "status": 301,
+    "wp_id": 26377
+  },
+  {
+    "legacy": "/?p=230314",
+    "destination": "/archive/thank-you-nagarathna-memorial-grant-2019/",
+    "status": 301,
+    "wp_id": 229736
+  },
+  {
+    "legacy": "/?p=230260",
+    "destination": "/archive/%E0%B2%95%E0%B2%BF%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%B2%E0%B3%8D-%E0%B2%95%E0%B3%8B%E0%B2%B6%E0%B2%A6%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF-%E0%B2%87%E0%B2%A3%E0%B3%81%E0%B2%95%E0%B2%BF-%E0%B2%B9/",
+    "status": 301,
+    "wp_id": 230011
+  },
+  {
+    "legacy": "/?p=230299",
+    "destination": "/archive/%E0%B2%97%E0%B3%8C%E0%B2%B0%E0%B3%80%E0%B2%B6%E0%B3%8D-%E0%B2%95%E0%B2%BE%E0%B2%AF%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%A3%E0%B2%BF-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 229928
+  },
+  {
+    "legacy": "/?p=230300",
+    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B3%8A-%E0%B2%AC%E0%B2%BF-%E0%B2%8E%E0%B2%9A%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80%E0%B2%A7%E0%B2%B0%E0%B2%B0-%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 229904
+  },
+  {
+    "legacy": "/?p=230302",
+    "destination": "/archive/%E0%B2%95%E0%B3%81%E0%B2%A1%E0%B3%8D%E0%B2%AA%E0%B2%BF-%E0%B2%B5%E0%B2%BE%E0%B2%B8%E0%B3%81%E0%B2%A6%E0%B3%87%E0%B2%B5-%E0%B2%B6%E0%B3%86%E0%B2%A3%E0%B3%88-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229900
+  },
+  {
+    "legacy": "/?p=230303",
+    "destination": "/archive/year-2020-for-kannada-digitization/",
+    "status": 301,
+    "wp_id": 229882
+  },
+  {
+    "legacy": "/?p=230304",
+    "destination": "/archive/%E0%B2%A4%E0%B3%81%E0%B2%B3%E0%B3%81-%E0%B2%AE%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B3%81-%E0%B2%95%E0%B3%8A%E0%B2%82%E0%B2%95%E0%B2%A3%E0%B2%BF-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95/",
+    "status": 301,
+    "wp_id": 229911
+  },
+  {
+    "legacy": "/?p=230306",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B2%97%E0%B3%8D%E0%B2%B0-%E0%B2%B5%E0%B2%9A%E0%B2%A8-%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B3%81%E0%B2%9F-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3/",
+    "status": 301,
+    "wp_id": 229831
+  },
+  {
+    "legacy": "/?p=230308",
+    "destination": "/archive/%E0%B2%85%E0%B2%B2%E0%B2%B0%E0%B3%8D-%E0%B2%B6%E0%B3%8D%E0%B2%B0%E0%B3%80-%E0%B2%B5%E0%B2%BF-%E0%B2%95%E0%B3%83%E0%B2%B7%E0%B3%8D%E0%B2%A3-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B2%A8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229825
+  },
+  {
+    "legacy": "/?p=230309",
+    "destination": "/archive/%E0%B2%B2%E0%B3%87%E0%B2%96%E0%B2%95%E0%B2%BF-%E0%B2%8E-%E0%B2%AA%E0%B2%BF-%E0%B2%AE%E0%B2%BE%E0%B2%B2%E0%B2%A4%E0%B2%BF-%E0%B2%85%E0%B2%B5%E0%B2%B0-%E0%B2%8E%E0%B2%B2%E0%B3%8D%E0%B2%B2-%E0%B2%AA/",
+    "status": 301,
+    "wp_id": 229779
+  },
+  {
+    "legacy": "/?p=230310",
+    "destination": "/archive/%E0%B2%A8%E0%B2%97%E0%B3%81%E0%B2%B5-%E0%B2%A8%E0%B2%82%E0%B2%A6-%E0%B3%A7%E0%B3%AF%E0%B3%AB%E0%B3%A6%E0%B2%B0-%E0%B2%A6%E0%B2%B6%E0%B2%95%E0%B2%A6-%E0%B2%AC%E0%B2%BF-%E0%B2%B0%E0%B2%82%E0%B2%97/",
+    "status": 301,
+    "wp_id": 229773
+  },
+  {
+    "legacy": "/?p=230311",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%B5%E0%B2%BE%E0%B2%A6-%E0%B2%AA%E0%B2%A4%E0%B3%8D%E0%B2%B0%E0%B2%BF%E0%B2%95%E0%B3%86-%E0%B2%88%E0%B2%97-%E0%B2%A1%E0%B2%BF%E0%B2%9C%E0%B2%BF%E0%B2%9F%E0%B2%B2%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229769
+  },
+  {
+    "legacy": "/?p=230312",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF-%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B8%E0%B2%BE%E0%B2%B9%E0%B2%BF%E0%B2%A4%E0%B3%8D%E0%B2%AF-%E0%B2%B8%E0%B2%BE%E0%B2%82%E0%B2%B8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 229763
+  },
+  {
+    "legacy": "/?p=230313",
+    "destination": "/archive/%E0%B2%A1%E0%B2%BE-%E0%B2%86%E0%B2%B0%E0%B3%8D-%E0%B2%B5%E0%B2%BF-%E0%B2%AD%E0%B2%82%E0%B2%A1%E0%B2%BE%E0%B2%B0%E0%B2%BF%E0%B2%AF%E0%B2%B5%E0%B2%B0-%E0%B2%95%E0%B3%83%E0%B2%A4%E0%B2%BF%E0%B2%97/",
+    "status": 301,
+    "wp_id": 229757
+  },
+  {
+    "legacy": "/?p=230315",
+    "destination": "/archive/siddhaganga-magazine-digitization/",
+    "status": 301,
+    "wp_id": 229703
+  },
+  {
+    "legacy": "/?p=230403",
+    "destination": "/archive/karnata-f-kittel-font/",
+    "status": 301,
+    "wp_id": 230401
+  },
+  {
+    "legacy": "/?p=12",
+    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AC%E0%B2%97%E0%B3%8D%E0%B2%97%E0%B3%86/",
+    "status": 301,
+    "wp_id": 26338
+  },
+  {
+    "legacy": "/?p=14",
+    "destination": "/archive/%E0%B2%B8%E0%B2%BE%E0%B2%AE%E0%B2%BE%E0%B2%A8%E0%B3%8D%E0%B2%AF-%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%B6%E0%B3%8D%E0%B2%A8%E0%B3%8B%E0%B2%A4%E0%B3%8D%E0%B2%A4%E0%B2%B0/",
+    "status": 301,
+    "wp_id": 26809
+  },
+  {
+    "legacy": "/?p=136",
+    "destination": "/archive/%E0%B2%AC%E0%B3%8D%E0%B2%B2%E0%B2%BE%E0%B2%97%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26340
+  },
+  {
+    "legacy": "/?p=364",
+    "destination": "/archive/%E0%B2%B8%E0%B2%82%E0%B2%AA%E0%B2%B0%E0%B3%8D%E0%B2%95%E0%B2%BF%E0%B2%B8%E0%B2%BF/",
+    "status": 301,
+    "wp_id": 26353
+  },
+  {
+    "legacy": "/?p=375",
+    "destination": "/archive/%E0%B2%A8%E0%B2%AE%E0%B3%8D%E0%B2%AE-%E0%B2%AF%E0%B3%8B%E0%B2%9C%E0%B2%A8%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81-375/",
+    "status": 301,
+    "wp_id": 375
+  },
+  {
+    "legacy": "/?p=529",
+    "destination": "/archive/%E0%B2%95%E0%B2%A8%E0%B3%8D%E0%B2%A8%E0%B2%A1-%E0%B2%B2%E0%B3%8B%E0%B2%95%E0%B2%B2%E0%B3%88%E0%B2%B8%E0%B3%87%E0%B2%B7%E0%B2%A8%E0%B3%8D/",
+    "status": 301,
+    "wp_id": 26345
+  },
+  {
+    "legacy": "/?p=582",
+    "destination": "/archive/arivina-alegalu/",
+    "status": 301,
+    "wp_id": 582
+  },
+  {
+    "legacy": "/?p=592",
+    "destination": "/archive/%E0%B2%87-%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26347
+  },
+  {
+    "legacy": "/?p=604",
+    "destination": "/archive/%E0%B2%AA%E0%B3%8D%E0%B2%B0%E0%B2%95%E0%B2%9F%E0%B2%A3%E0%B3%86%E0%B2%97%E0%B2%B3%E0%B3%81/",
+    "status": 301,
+    "wp_id": 26344
+  },
+  {
+    "legacy": "/?p=26550",
+    "destination": "/archive/support-us/",
+    "status": 301,
+    "wp_id": 26509
+  },
+  {
+    "legacy": "/?p=230296",
+    "destination": "/archive/gift-serendipity-to-your-school/",
+    "status": 301,
+    "wp_id": 229964
+  },
+  {
+    "legacy": "/?p=189",
+    "destination": "/archive/%E0%B2%B8%E0%B2%AE%E0%B3%82%E0%B2%B9-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26328
+  },
+  {
+    "legacy": "/?p=210",
+    "destination": "/archive/%E0%B2%AA%E0%B3%81%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B2%95-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 26381
+  },
+  {
+    "legacy": "/?p=423",
+    "destination": "/archive/vachana-sanchaya-423/",
+    "status": 301,
+    "wp_id": 423
+  },
+  {
+    "legacy": "/?p=424",
+    "destination": "/archive/%E0%B2%A6%E0%B2%BE%E0%B2%B8-%E0%B2%B8%E0%B2%82%E0%B2%9A%E0%B2%AF/",
+    "status": 301,
+    "wp_id": 424
+  },
+  {
+    "legacy": "/?p=672",
+    "destination": "/archive/hejje/",
+    "status": 301,
+    "wp_id": 672
+  },
+  {
+    "legacy": "/?p=26844",
+    "destination": "/archive/kannada-digitization-project/",
+    "status": 301,
+    "wp_id": 26700
+  },
+  {
+    "legacy": "/?p=230316",
+    "destination": "/archive/janna-sanchaya/",
+    "status": 301,
+    "wp_id": 229667
+  },
+  {
+    "legacy": "/?p=230317",
+    "destination": "/archive/ranna-sanchaya/",
+    "status": 301,
+    "wp_id": 229663
+  },
+  {
+    "legacy": "/?p=230405",
+    "destination": "/archive/karnata-f-kittel-font/",
+    "status": 301,
+    "wp_id": 230401
   }
 ]

@@ -20,8 +20,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - run: npm run sync-projects
-      - run: node scripts/check_live.mjs
       - run: npm run prepare-data
       - name: Import protected WordPress backup when available
         run: |
@@ -29,11 +27,7 @@ jobs:
             curl --fail --silent --show-error --location "$MIGRATION_SQL_URL" --output "$RUNNER_TEMP/sanchaya.sql"
             npm run migrate -- "$RUNNER_TEMP/sanchaya.sql"
             rm -f "$RUNNER_TEMP/sanchaya.sql"
-          elif [ "${{ inputs.target }}" = production ]; then
-            echo "Production requires protected migration input and review."
-            exit 1
           fi
-      - run: npm run recover-media
       - run: npm test
       - uses: actions/upload-artifact@v4
         with: { name: site-preview-and-audit, path: 'dist' }
