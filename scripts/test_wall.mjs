@@ -15,6 +15,18 @@ async function check(path, viewport) {
   const framed = await pick('.tile[data-embed]'), carded = await pick('.tile:not([data-embed])');
   assert(framed && carded, 'needs one framable and one refusing project');
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, 'horizontal overflow');
+  if (viewport.width >= 1100) {  // the menu starts open beside the page, and closing it is remembered
+    const beside = () => page.evaluate(() => document.querySelector('main').getBoundingClientRect().left >= document.querySelector('#dock-panel').getBoundingClientRect().right && !document.querySelector('#dock-panel').inert);
+    assert.equal(await beside(), true);
+    await page.click('#dock-close'); await page.reload({ waitUntil: 'domcontentloaded' });
+    assert.equal(await page.locator('#dock-panel').evaluate(el => el.inert), true, 'closed menu is remembered');
+    await page.click('#dock-tab'); await page.reload({ waitUntil: 'domcontentloaded' });
+    assert.equal(await beside(), true);
+    await page.fill('#dock-search', framed.split('-')[0]); await page.click(`#dock [data-open="${framed}"]`);
+    await page.locator('#v-body iframe').waitFor();
+    assert.equal(await page.locator('#viewer').evaluate(el => el.getBoundingClientRect().left), 0, 'an open project gets the full width');
+    await page.click('#v-close'); assert.equal(await beside(), true);
+  } else assert.equal(await page.locator('#dock-panel').evaluate(el => el.inert), true);
 
   await page.click(`.tile[data-open="${framed}"]`);
   await page.locator('#v-body iframe').waitFor();
