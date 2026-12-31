@@ -21,3 +21,14 @@
 .timeline-note{border-top:1px solid var(--line);padding:32px 0;max-width:800px;color:var(--muted)}
 .timeline-note h2{font-size:1.1rem;color:var(--ink)}
 @media(max-width:800px){.year{grid-template-columns:1fr;gap:16px;padding:32px 0}.year>h2{position:static;font-size:2.1rem}.starts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+/* Sanchaya's introduction, above the timeline. */
+.intro{display:grid;grid-template-columns:1fr 1.6fr;gap:24px 64px;padding-top:40px;padding-bottom:64px}
+.intro h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.5;margin:0}
+.intro h2:lang(en){line-height:1.3}
+.intro p{font-size:1.08rem;line-height:1.85;margin:0 0 1.2em}
+.intro .intro-lead{font-size:1.3rem;font-weight:600;line-height:1.7}
+.intro dl{margin:0 0 1.4em;border-top:1px solid var(--line)}
+.intro dl div{display:grid;grid-template-columns:11rem 1fr;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line);line-height:1.7}
+.intro dt{font-weight:600;color:var(--purple)}
+.intro dd{margin:0}
+@media(max-width:800px){.intro,.intro dl div{grid-template-columns:1fr}}
