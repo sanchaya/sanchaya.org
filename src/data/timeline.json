@@ -1,0 +1,338 @@
+[
+ {
+  "date": "2010",
+  "source": "https://reports.sanchifoundation.org/",
+  "en": {
+   "title": "Sanchaya begins",
+   "text": "A community effort to bring open-source software work for Kannada together in one place."
+  },
+  "kn": {
+   "title": "ಸಂಚಯದ ಆರಂಭ",
+   "text": "ಕನ್ನಡದ ಮುಕ್ತ ತಂತ್ರಾಂಶ ಕೆಲಸಗಳನ್ನು ಒಂದೆಡೆ ತರುವ ಸಮುದಾಯದ ಪ್ರಯತ್ನ."
+  }
+ },
+ {
+  "date": "2011-08",
+  "source": "/archive/ಅರಿವಿನ-ಅಲೆಗಳು/",
+  "en": {
+   "title": "Arivina Alegalu, the first series",
+   "text": "From 1 to 14 August, free-software users and engineers wrote Kannada articles to mark Independence Day."
+  },
+  "kn": {
+   "title": "ಅರಿವಿನ ಅಲೆಗಳು: ಮೊದಲ ಸರಣಿ",
+   "text": "ಸ್ವಾತಂತ್ರ್ಯೋತ್ಸವದ ಅಂಗವಾಗಿ ಆಗಸ್ಟ್ 1ರಿಂದ 14ರವರೆಗೆ ಮುಕ್ತ ತಂತ್ರಾಂಶ ಬಳಕೆದಾರರು ಮತ್ತು ತಂತ್ರಜ್ಞರು ಕನ್ನಡದಲ್ಲಿ ಬರೆದ ಲೇಖನಗಳು."
+  }
+ },
+ {
+  "date": "2012-01-22",
+  "source": "https://archive.org/details/hejje-sanchaya-event-2012",
+  "en": {
+   "title": "Hejje: Kannada and technology, side by side",
+   "text": "A day of talks by writers, engineers and translators on using Kannada in everyday technology."
+  },
+  "kn": {
+   "title": "ಹೆಜ್ಜೆ: ಕನ್ನಡ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದ ಜೊತೆ ಜೊತೆಗೆ",
+   "text": "ದಿನನಿತ್ಯದ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಕನ್ನಡ ಬಳಸುವ ಬಗ್ಗೆ ಲೇಖಕರು, ತಂತ್ರಜ್ಞರು ಮತ್ತು ಅನುವಾದಕರು ಮಾತನಾಡಿದ ಒಂದು ದಿನದ ಕಾರ್ಯಕ್ರಮ."
+  }
+ },
+ {
+  "date": "2013-01-07",
+  "source": "/archive/ಸಂಚಯ-ಹೊಸ-ರೂಪ/",
+  "en": {
+   "title": "Beyond software",
+   "text": "Sanchaya widens its work from software to science and technology writing in Kannada."
+  },
+  "kn": {
+   "title": "ತಂತ್ರಾಂಶದಿಂದಾಚೆಗೆ",
+   "text": "ಸಂಚಯದ ಕೆಲಸ ತಂತ್ರಾಂಶದಿಂದ ಕನ್ನಡದ ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಬರಹಗಳಿಗೂ ವಿಸ್ತರಿಸಿತು."
+  }
+ },
+ {
+  "date": "2013-07-16",
+  "source": "https://github.com/sanchaya/vachanasanchaya",
+  "en": {
+   "title": "First code for Vachana Sanchaya",
+   "text": "Work starts on a site that makes the vachanas searchable word by word."
+  },
+  "kn": {
+   "title": "ವಚನ ಸಂಚಯದ ಮೊದಲ ಕೋಡ್",
+   "text": "ವಚನಗಳನ್ನು ಪದ ಪದವಾಗಿ ಹುಡುಕಲು ಅನುವಾಗುವ ತಾಣದ ಕೆಲಸ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2014-03-04",
+  "source": "/archive/vachana-site-gets-more-than-5-lakh-hits/",
+  "en": {
+   "title": "Five lakh hits for Vachana Sanchaya",
+   "text": "The Hindu reports more than five lakh hits in the first couple of months after launch."
+  },
+  "kn": {
+   "title": "ವಚನ ಸಂಚಯಕ್ಕೆ ಐದು ಲಕ್ಷ ಹಿಟ್‌ಗಳು",
+   "text": "ಬಿಡುಗಡೆಯಾದ ಮೊದಲ ಒಂದೆರಡು ತಿಂಗಳಲ್ಲೇ ಐದು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಹಿಟ್‌ಗಳು ಬಂದವೆಂದು ದಿ ಹಿಂದೂ ವರದಿ ಮಾಡಿತು."
+  }
+ },
+ {
+  "date": "2014-10-22",
+  "source": "https://github.com/sanchaya/text-research-app",
+  "en": {
+   "title": "One research tool for many poets",
+   "text": "The Vachana site is rebuilt as a tool for other literature. Dasa literature is added first."
+  },
+  "kn": {
+   "title": "ಹಲವು ಕವಿಗಳಿಗೆ ಒಂದೇ ಸಂಶೋಧನಾ ಸಲಕರಣೆ",
+   "text": "ವಚನ ತಾಣದ ವಿನ್ಯಾಸವನ್ನು ಇತರ ಸಾಹಿತ್ಯಕ್ಕೂ ಬಳಸುವ ಕೆಲಸ ಆರಂಭ. ಮೊದಲು ದಾಸ ಸಾಹಿತ್ಯ."
+  }
+ },
+ {
+  "date": "2014-12-19",
+  "source": "/archive/conserving-linguistic-heritage-the-foss-way/",
+  "en": {
+   "title": "Presented at Swatantra 2014, Kerala",
+   "text": "The Kannada text research work is shown at the Fifth International Free Software Conference."
+  },
+  "kn": {
+   "title": "ಕೇರಳದ ಸ್ವತಂತ್ರ 2014ರಲ್ಲಿ ಪ್ರಸ್ತುತಿ",
+   "text": "ಐದನೇ ಅಂತರರಾಷ್ಟ್ರೀಯ ಮುಕ್ತ ತಂತ್ರಾಂಶ ಸಮ್ಮೇಳನದಲ್ಲಿ ಕನ್ನಡ ಪಠ್ಯ ಸಂಶೋಧನೆಯ ಕೆಲಸದ ಪರಿಚಯ."
+  }
+ },
+ {
+  "date": "2015-01-22",
+  "source": "/archive/ಸಮೂಹ-ಸಂಚಯ/",
+  "en": {
+   "title": "Samooha Sanchaya opens to volunteers",
+   "text": "The first task: put the titles of over 2,000 Osmania University library books into Kannada script."
+  },
+  "kn": {
+   "title": "ಸಮೂಹ ಸಂಚಯ: ಸಮುದಾಯದ ಕೈಜೋಡಣೆ",
+   "text": "ಮೊದಲ ಕೆಲಸ: ಉಸ್ಮಾನಿಯಾ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿಯ 2,000ಕ್ಕೂ ಹೆಚ್ಚು ಪುಸ್ತಕಗಳ ಹೆಸರುಗಳನ್ನು ಕನ್ನಡ ಲಿಪಿಗೆ ತರುವುದು."
+  }
+ },
+ {
+  "date": "2015-02-11",
+  "source": "/archive/ಸಮೂಹ-ಸಂಚಯ-ಡಿಜಿಟಲ್-ಲೈಬ್ರರ/",
+  "en": {
+   "title": "Volunteers finish in about a week",
+   "text": "All the book details are in Kannada after seven or eight days, and checking begins."
+  },
+  "kn": {
+   "title": "ಸುಮಾರು ಒಂದು ವಾರದಲ್ಲಿ ಕೆಲಸ ಪೂರ್ಣ",
+   "text": "ಏಳೆಂಟು ದಿನಗಳಲ್ಲಿ ಎಲ್ಲ ಪುಸ್ತಕಗಳ ವಿವರಗಳು ಕನ್ನಡಕ್ಕೆ ಬಂದವು. ನಂತರ ಪರಿಶೀಲನೆ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2016-08-14",
+  "source": "/archive/ಕನ್ನಡ-ಪುಸ್ತಕಗಳ-ದತ್ತಾಂಶ-ಪ/",
+  "en": {
+   "title": "Books move to the Internet Archive",
+   "text": "The team uploads books that are out of copyright, and volunteers correct author and publisher names."
+  },
+  "kn": {
+   "title": "ಪುಸ್ತಕಗಳು ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ಗೆ",
+   "text": "ಕಾಪಿರೈಟ್ ಇಲ್ಲದ ಪುಸ್ತಕಗಳನ್ನು ತಂಡ ಸೇರಿಸಿತು. ಲೇಖಕರು ಮತ್ತು ಪ್ರಕಾಶಕರ ಹೆಸರುಗಳ ತಪ್ಪುಗಳನ್ನು ಸ್ವಯಂಸೇವಕರು ತಿದ್ದಿದರು."
+  }
+ },
+ {
+  "date": "2017-05-14",
+  "source": "/archive/ಪುಸ್ತಕ-ಸಂಚಯದಲ್ಲೀಗ-ಕಣಜ-ಡಿ/",
+  "en": {
+   "title": "Kanaja library books in Pustaka Sanchaya",
+   "text": "Books from the Kanaja digital library become searchable alongside the rest."
+  },
+  "kn": {
+   "title": "ಪುಸ್ತಕ ಸಂಚಯದಲ್ಲಿ ಕಣಜದ ಪುಸ್ತಕಗಳು",
+   "text": "ಕಣಜ ಡಿಜಿಟಲ್ ಲೈಬ್ರರಿಯ ಪುಸ್ತಕಗಳನ್ನೂ ಇಲ್ಲಿಯೇ ಹುಡುಕಬಹುದಾಯಿತು."
+  }
+ },
+ {
+  "date": "2017-05-15",
+  "source": "/archive/ವಚನ-ಸಂಚಯದ-ದಿನಕ್ಕೊಂದು-ವಚನ/",
+  "en": {
+   "title": "A vachana a day, on any site",
+   "text": "Version 2.0 of the widget that shows a daily vachana on blogs and websites."
+  },
+  "kn": {
+   "title": "ದಿನಕ್ಕೊಂದು ವಚನ, ಯಾವುದೇ ತಾಣದಲ್ಲಿ",
+   "text": "ಬ್ಲಾಗ್ ಮತ್ತು ಜಾಲತಾಣಗಳಲ್ಲಿ ದಿನಕ್ಕೊಂದು ವಚನ ತೋರಿಸುವ ವಿಜೆಟ್‌ನ 2.0 ಆವೃತ್ತಿ."
+  }
+ },
+ {
+  "date": "2018-09-01",
+  "source": "https://github.com/sanchaya/padasanchaya",
+  "en": {
+   "title": "First code for Pada Sanchaya",
+   "text": "Work starts on looking up a Kannada word across dictionaries."
+  },
+  "kn": {
+   "title": "ಪದ ಸಂಚಯದ ಮೊದಲ ಕೋಡ್",
+   "text": "ಕನ್ನಡ ಪದವೊಂದನ್ನು ನಿಘಂಟುಗಳಲ್ಲಿ ಹುಡುಕುವ ತಾಣದ ಕೆಲಸ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2019-08-04",
+  "source": "/archive/kannada-digitization-project/",
+  "en": {
+   "title": "Scanning Kannada books",
+   "text": "Book digitisation under the Servants of Knowledge community project, with Sanchi Foundation behind it."
+  },
+  "kn": {
+   "title": "ಕನ್ನಡ ಪುಸ್ತಕಗಳ ಡಿಜಿಟಲೀಕರಣ",
+   "text": "ಜ್ಞಾನದ ಸೇವಕರು (Servants of Knowledge) ಸಮುದಾಯ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ, ಸಂಚಿ ಫೌಂಡೇಶನ್ ಬೆಂಬಲದೊಂದಿಗೆ ಪುಸ್ತಕಗಳ ಡಿಜಿಟಲೀಕರಣ."
+  }
+ },
+ {
+  "date": "2019-11-14",
+  "source": "/archive/ಗೋಪಾಲಕೃಷ್ಣ-ಅಡಿಗರ-ಸಾಕ್ಷಿ/",
+  "en": {
+   "title": "Sakshi, edited by Gopalakrishna Adiga",
+   "text": "Issues of the literary magazine go online on the Internet Archive."
+  },
+  "kn": {
+   "title": "ಗೋಪಾಲಕೃಷ್ಣ ಅಡಿಗರ ‘ಸಾಕ್ಷಿ’",
+   "text": "ಸಾಹಿತ್ಯ ಪತ್ರಿಕೆಯ ಸಂಚಿಕೆಗಳು ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ನಲ್ಲಿ ಲಭ್ಯ."
+  }
+ },
+ {
+  "date": "2020-12-02",
+  "source": "/archive/ಸಮಗ್ರ-ವಚನ-ಸಂಪುಟ-ಪುಸ್ತಕಗಳ/",
+  "en": {
+   "title": "Samagra Vachana Samputa, all 15 volumes",
+   "text": "The full set is scanned and made searchable in Unicode."
+  },
+  "kn": {
+   "title": "ಸಮಗ್ರ ವಚನ ಸಂಪುಟದ 15 ಸಂಪುಟಗಳು",
+   "text": "ಎಲ್ಲ ಸಂಪುಟಗಳ ಡಿಜಿಟಲೀಕರಣ. ಪುಸ್ತಕಗಳ ಒಳಗೆ ಯುನಿಕೋಡ್‌ನಲ್ಲಿ ಹುಡುಕಬಹುದು."
+  }
+ },
+ {
+  "date": "2020-12-15",
+  "source": "/archive/ತುಳು-ಮತ್ತು-ಕೊಂಕಣಿ-ಪುಸ್ತಕ/",
+  "en": {
+   "title": "Sites for Tulu and Konkani books",
+   "text": "Books already on the Internet Archive get a home of their own in each language."
+  },
+  "kn": {
+   "title": "ತುಳು ಮತ್ತು ಕೊಂಕಣಿ ಪುಸ್ತಕಗಳಿಗೆ ತಾಣಗಳು",
+   "text": "ಇಂಟರ್ನೆಟ್ ಆರ್ಕೈವ್‌ನಲ್ಲಿದ್ದ ಪುಸ್ತಕಗಳಿಗೆ ಎರಡೂ ಭಾಷೆಗಳಲ್ಲಿ ಒಂದೊಂದು ತಾಣ."
+  }
+ },
+ {
+  "date": "2021-04-10",
+  "source": "/archive/ಗೌರೀಶ್-ಕಾಯ್ಕಿಣಿ-ಸಂಚಯ/",
+  "en": {
+   "title": "The works of Gaurish Kaikini",
+   "text": "His collected writing goes online, shared by his son Jayant Kaikini."
+  },
+  "kn": {
+   "title": "ಗೌರೀಶ ಕಾಯ್ಕಿಣಿ ಸಂಚಯ",
+   "text": "ಅವರ ಸಮಗ್ರ ಸಾಹಿತ್ಯ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ. ಇದನ್ನು ಲಭ್ಯವಾಗಿಸಿದವರು ಪುತ್ರ ಜಯಂತ ಕಾಯ್ಕಿಣಿ."
+  }
+ },
+ {
+  "date": "2022-08-15",
+  "source": "/archive/ಗಾಂಧೀ-ಸಂಚಯ/",
+  "en": {
+   "title": "Gandhi Sanchaya",
+   "text": "Books published by the Karnataka Gandhi Smaraka Nidhi, digitised under Servants of Knowledge."
+  },
+  "kn": {
+   "title": "ಗಾಂಧೀ ಸಂಚಯ",
+   "text": "ಕರ್ನಾಟಕ ಗಾಂಧಿ ಸ್ಮಾರಕ ನಿಧಿಯ ಪ್ರಕಟಣೆಗಳು ಡಿಜಿಟಲ್ ರೂಪದಲ್ಲಿ, Servants of Knowledge ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ."
+  }
+ },
+ {
+  "date": "2022-09-27",
+  "source": "/archive/kannada-plamleaf-manuscript-digitization-workshop/",
+  "en": {
+   "title": "Palm-leaf conservation workshop",
+   "text": "A workshop on caring for palm-leaf manuscripts."
+  },
+  "kn": {
+   "title": "ತಾಳೆಗರಿ ಸಂರಕ್ಷಣೆ ಕಾರ್ಯಾಗಾರ",
+   "text": "ತಾಳೆಗರಿ ಹಸ್ತಪ್ರತಿಗಳ ಸಂರಕ್ಷಣೆ ಕುರಿತ ಕಾರ್ಯಾಗಾರ."
+  }
+ },
+ {
+  "date": "2022-11",
+  "source": "/archive/ಕರ್ನಾಟ-ಎಫ಼್-ಕಿಟ್ಟೆಲ್-ಅಕ್/",
+  "en": {
+   "title": "Karnata F. Kittel typeface released",
+   "text": "A Basel Mission Press type from the 1800s, redrawn by Prashanth Pandit and released with members of the Kittel family."
+  },
+  "kn": {
+   "title": "ಕರ್ಣಾಟ ಎಫ್. ಕಿಟೆಲ್ ಅಕ್ಷರ ವಿನ್ಯಾಸ ಲೋಕಾರ್ಪಣೆ",
+   "text": "1800ರ ದಶಕದ ಬಾಸೆಲ್ ಮಿಷನ್ ಪ್ರೆಸ್ ಅಚ್ಚುಮೊಳೆಯನ್ನು ಪ್ರಶಾಂತ ಪಂಡಿತ್ ಮರುಸೃಷ್ಟಿಸಿದರು. ಕಿಟೆಲ್ ಪರಿವಾರದ ಸದಸ್ಯರೂ ಲೋಕಾರ್ಪಣೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿದರು."
+  }
+ },
+ {
+  "date": "2023-10-03",
+  "source": "https://github.com/sanchaya/shaili",
+  "en": {
+   "title": "First code for Shaili Sanchaya",
+   "text": "Work starts on tools for reviving historical Kannada typefaces."
+  },
+  "kn": {
+   "title": "ಶೈಲಿ ಸಂಚಯದ ಮೊದಲ ಕೋಡ್",
+   "text": "ಹಳೆಯ ಕನ್ನಡ ಅಚ್ಚುಮೊಳೆಗಳ ಮರುಸೃಷ್ಟಿಗೆ ನೆರವಾಗುವ ಸಲಕರಣೆಗಳ ಕೆಲಸ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2024-06",
+  "source": "https://reports.sanchifoundation.org/",
+  "en": {
+   "title": "With the Karnataka Archaeology Department",
+   "text": "A portal for the department, listed in the joint report for 2024–25."
+  },
+  "kn": {
+   "title": "ಕರ್ನಾಟಕ ಪ್ರಾಚ್ಯವಸ್ತು ಇಲಾಖೆಯೊಂದಿಗೆ",
+   "text": "ಇಲಾಖೆಯ ಪ್ರಕಟಣೆಗಳಿಗೆ ತಾಣ. 2024–25ರ ಜಂಟಿ ವರದಿಯಲ್ಲಿ ದಾಖಲಾಗಿದೆ."
+  }
+ },
+ {
+  "date": "2025-11-17",
+  "source": "https://github.com/sanchaya/karnata-gtn-typeface",
+  "en": {
+   "title": "Karnata GTN typeface, first beta",
+   "text": "A variable font based on the handwriting of G. T. Narayana Rao is published for testing."
+  },
+  "kn": {
+   "title": "ಕರ್ನಾಟ ಜಿಟಿಎನ್ ಅಕ್ಷರ ವಿನ್ಯಾಸ: ಮೊದಲ ಬೀಟಾ",
+   "text": "ಜಿ. ಟಿ. ನಾರಾಯಣ ರಾವ್ ಅವರ ಕೈಬರಹ ಆಧರಿಸಿದ ಅಕ್ಷರ ವಿನ್ಯಾಸ ಪರೀಕ್ಷೆಗೆ ಲಭ್ಯ."
+  }
+ },
+ {
+  "date": "2026-07-27",
+  "source": "https://github.com/sanchaya/karnata-sanchaya",
+  "en": {
+   "title": "First code for the Karnataka Historical Atlas",
+   "text": "Work starts on a map of Karnataka’s history."
+  },
+  "kn": {
+   "title": "ಕರ್ನಾಟಕ ಇತಿಹಾಸ ಭೂಪಟದ ಮೊದಲ ಕೋಡ್",
+   "text": "ಕರ್ನಾಟಕದ ಇತಿಹಾಸವನ್ನು ಭೂಪಟದಲ್ಲಿ ತೋರಿಸುವ ತಾಣದ ಕೆಲಸ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "source": "https://github.com/sanchaya/radiosanchaya",
+  "en": {
+   "title": "Radio, TV, cinema, podcasts and news",
+   "text": "Five directories of Kannada media begin on the same day."
+  },
+  "kn": {
+   "title": "ರೇಡಿಯೋ, ಟಿವಿ, ಸಿನಿಮಾ, ಪಾಡ್‌ಕಾಸ್ಟ್ ಮತ್ತು ಸುದ್ದಿ",
+   "text": "ಕನ್ನಡ ಮಾಧ್ಯಮಗಳ ಐದು ತಾಣಗಳ ಕೆಲಸ ಒಂದೇ ದಿನ ಆರಂಭ."
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "source": "https://github.com/sanchaya/sanchaya.org",
+  "en": {
+   "title": "Every project on one wall",
+   "text": "This portal is rebuilt so that all the projects open from one address."
+  },
+  "kn": {
+   "title": "ಎಲ್ಲ ಯೋಜನೆಗಳು, ಒಂದೇ ತಾಣದಲ್ಲಿ",
+   "text": "ಎಲ್ಲ ಯೋಜನೆಗಳೂ ಒಂದೇ ವಿಳಾಸದಿಂದ ತೆರೆಯುವಂತೆ ಈ ಪೋರ್ಟಲ್‌ನ ಮರುನಿರ್ಮಾಣ."
+  }
+ }
+]

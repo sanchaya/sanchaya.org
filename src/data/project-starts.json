@@ -1,0 +1,478 @@
+{
+ "vachana-sanchaya": {
+  "date": "2013-07-16",
+  "repo": "vachanasanchaya"
+ },
+ "daasa-sanchaya": {
+  "date": "2014-10-22",
+  "repo": "text-research-app"
+ },
+ "samooha-sanchaya-net": {
+  "date": "2014-12-10",
+  "repo": "samoohasanchaya"
+ },
+ "pustaka-sanchaya": {
+  "date": "2015-01-18",
+  "repo": "pustakasanchaya"
+ },
+ "pada-sanchaya": {
+  "date": "2018-09-01",
+  "repo": "padasanchaya"
+ },
+ "digital-sanchaya": {
+  "date": "2019-08-04",
+  "post": "kannada-digitization-project"
+ },
+ "ocr-sanchaya-net": {
+  "date": "2019-09-10",
+  "repo": "ocrsanchaya"
+ },
+ "janna-sanchaya-net": {
+  "date": "2019-12-12",
+  "post": "janna-sanchaya"
+ },
+ "kaviraja-sanchaya-net": {
+  "date": "2019-12-12",
+  "post": "kavirajamarga-sanchaya"
+ },
+ "ranna-sanchaya-net": {
+  "date": "2019-12-12",
+  "post": "ranna-sanchaya"
+ },
+ "sarvajna-sanchaya-net": {
+  "date": "2019-12-12",
+  "post": "sarvajna-sanchaya"
+ },
+ "gtn-sanchaya-net": {
+  "date": "2020-10-09",
+  "repo": "gtn"
+ },
+ "pavem-sanchaya-net": {
+  "date": "2020-10-09",
+  "repo": "pavem"
+ },
+ "apmalathi-sanchaya-net": {
+  "date": "2020-10-10",
+  "repo": "apmalathi"
+ },
+ "kasturi-sanchaya-net": {
+  "date": "2020-10-10",
+  "repo": "kasturi"
+ },
+ "oln-sanchaya-net": {
+  "date": "2020-10-10",
+  "repo": "oln"
+ },
+ "tranantharamu-sanchaya-net": {
+  "date": "2020-10-10",
+  "repo": "tra"
+ },
+ "ssacc-sanchaya-net": {
+  "date": "2020-10-31",
+  "repo": "ssacc"
+ },
+ "kamat-sanchaya-net": {
+  "date": "2020-11-06",
+  "repo": "kamat"
+ },
+ "mvenkataswamy-sanchaya-net": {
+  "date": "2020-11-06",
+  "repo": "mvenkataswamy"
+ },
+ "yakshagana-sanchaya-net": {
+  "date": "2020-12-01",
+  "repo": "yakshagana"
+ },
+ "kanaka-sanchaya-net": {
+  "date": "2020-12-08",
+  "repo": "kanaka"
+ },
+ "konkani-sanchaya-net": {
+  "date": "2020-12-15",
+  "repo": "konkani"
+ },
+ "tulu-sanchaya-net": {
+  "date": "2020-12-15",
+  "repo": "tulu"
+ },
+ "isbn-sanchaya-net": {
+  "date": "2021-01-11",
+  "post": "year-2020-for-kannada-digitization"
+ },
+ "patrike-sanchaya": {
+  "date": "2021-01-11",
+  "post": "year-2020-for-kannada-digitization"
+ },
+ "havanur-sanchaya-net": {
+  "date": "2021-02-05",
+  "repo": "havanur"
+ },
+ "bhshridhar-sanchaya-net": {
+  "date": "2021-02-13",
+  "repo": "bhshridhar"
+ },
+ "kaanana-sanchaya-net": {
+  "date": "2021-02-15",
+  "repo": "kaanana"
+ },
+ "ondanemaale-sanchaya-net": {
+  "date": "2021-02-17",
+  "repo": "ondanemaale"
+ },
+ "arebashe-sanchaya-net": {
+  "date": "2021-02-21",
+  "repo": "arebashe"
+ },
+ "kaikini-sanchaya-net": {
+  "date": "2021-03-22",
+  "repo": "kaikini"
+ },
+ "hosatu-sanchaya-net": {
+  "date": "2021-03-27",
+  "repo": "hosatu"
+ },
+ "antaranga-sanchaya-net": {
+  "date": "2021-03-30",
+  "repo": "antaranga"
+ },
+ "kvsubbanna-sanchaya-net": {
+  "date": "2021-04-01",
+  "repo": "kvsubbanna"
+ },
+ "maathukathe-sanchaya-net": {
+  "date": "2021-04-01",
+  "repo": "maathukathe"
+ },
+ "rvbhandari-sanchaya-net": {
+  "date": "2021-04-02",
+  "repo": "rvbhandari"
+ },
+ "fonts-sanchaya": {
+  "date": "2021-05-18",
+  "repo": "fonts"
+ },
+ "odia-sanchaya-net": {
+  "date": "2021-05-24",
+  "repo": "odia"
+ },
+ "gamakashankara-sanchaya-net": {
+  "date": "2021-06-05",
+  "repo": "gamakashankara"
+ },
+ "gandhi-sanchaya-net": {
+  "date": "2022-07-17",
+  "repo": "gandhi"
+ },
+ "bhavana-sanchaya-net": {
+  "date": "2022-07-19",
+  "repo": "bhavana"
+ },
+ "hosamanushya-sanchaya-net": {
+  "date": "2022-08-18",
+  "repo": "hosamanushya"
+ },
+ "pvn-sanchaya-net": {
+  "date": "2022-08-24",
+  "repo": "pvn"
+ },
+ "dsn-sanchaya-net": {
+  "date": "2022-09-19",
+  "repo": "dsn"
+ },
+ "honganasu-sanchaya-net": {
+  "date": "2022-11-01",
+  "repo": "honganasu"
+ },
+ "kutuhali-sanchaya-net": {
+  "date": "2022-11-02",
+  "repo": "kuthuhali"
+ },
+ "siddhaganga-sanchaya-net": {
+  "date": "2022-12-08",
+  "repo": "siddhaganga"
+ },
+ "sindhi-sanchaya-net": {
+  "date": "2022-12-19",
+  "repo": "sindhi"
+ },
+ "karmaveera-sanchaya-net": {
+  "date": "2023-01-02",
+  "repo": "karmaveera"
+ },
+ "lochana-sanchaya-net": {
+  "date": "2023-01-12",
+  "repo": "lochana"
+ },
+ "dharmathadka-sanchaya-net": {
+  "date": "2023-03-26",
+  "repo": "dharmathadka"
+ },
+ "sochara-sanchaya-net": {
+  "date": "2023-07-05",
+  "repo": "sochara"
+ },
+ "kvn-sanchaya-net": {
+  "date": "2023-08-14",
+  "repo": "kvn"
+ },
+ "bisilabadhuku-sanchaya-net": {
+  "date": "2023-09-03",
+  "repo": "bisilabadhuku"
+ },
+ "kadanakuppe-sanchaya-net": {
+  "date": "2023-09-06",
+  "repo": "kadanakuppe"
+ },
+ "cpnagaraj-sanchaya-net": {
+  "date": "2023-09-10",
+  "repo": "cpnagaraj"
+ },
+ "niranjana-sanchaya-net": {
+  "date": "2023-09-10",
+  "repo": "niranjana"
+ },
+ "vijayasubbaraj-sanchaya-net": {
+  "date": "2023-09-10",
+  "repo": "vijayasubbaraj"
+ },
+ "shaili-sanchaya-net": {
+  "date": "2023-10-03",
+  "repo": "shaili"
+ },
+ "achala-sanchaya-net": {
+  "date": "2023-11-09",
+  "repo": "achala"
+ },
+ "kuh-sanchaya-net": {
+  "date": "2024-01-04",
+  "repo": "kuh"
+ },
+ "ramjandarga-sanchaya-net": {
+  "date": "2024-01-21",
+  "repo": "ramjandarga"
+ },
+ "ksk-sanchaya-net": {
+  "date": "2024-02-19",
+  "repo": "ksk"
+ },
+ "cftri-sanchaya-net": {
+  "date": "2024-03-05",
+  "repo": "cftri"
+ },
+ "marakini-sanchaya-net": {
+  "date": "2024-03-11",
+  "repo": "marakini"
+ },
+ "nammamanasa-sanchaya-net": {
+  "date": "2024-03-20",
+  "repo": "nammamanasa"
+ },
+ "kanavi-sanchaya-net": {
+  "date": "2024-05-17",
+  "repo": "kanavi"
+ },
+ "hdc-sanchaya-net": {
+  "date": "2024-06-05",
+  "repo": "hdc"
+ },
+ "archaeology-sanchaya-net": {
+  "date": "2024-06-07",
+  "repo": "archaeology.kar"
+ },
+ "sutra-sanchaya-net": {
+  "date": "2024-06-07",
+  "repo": "sutra"
+ },
+ "kannadasahityaranga-sanchaya-net": {
+  "date": "2024-08-27",
+  "repo": "kannadasahityaranga"
+ },
+ "savitha-sanchaya-net": {
+  "date": "2024-09-13",
+  "repo": "savitha"
+ },
+ "shirahatti-sanchaya-net": {
+  "date": "2024-12-18",
+  "repo": "shirahatti"
+ },
+ "shantanaik-sanchaya-net": {
+  "date": "2024-12-28",
+  "repo": "shantanaik"
+ },
+ "galaganatha-sanchaya-net": {
+  "date": "2025-01-30",
+  "repo": "galaganatha"
+ },
+ "woodeypkrishna-sanchaya-net": {
+  "date": "2025-02-27",
+  "repo": "woodeypkrishna"
+ },
+ "padmashreedhar-sanchaya-net": {
+  "date": "2025-06-18",
+  "repo": "padmashreedhar"
+ },
+ "panchama-sanchaya": {
+  "date": "2025-06-18",
+  "repo": "panchama"
+ },
+ "naguvananda-sanchaya-net": {
+  "date": "2025-06-20",
+  "repo": "naguvananda"
+ },
+ "gkrishnappa-sanchaya-net": {
+  "date": "2025-08-18",
+  "repo": "gkrishnappa"
+ },
+ "basavarajaswamy-sanchaya-net": {
+  "date": "2025-08-19",
+  "repo": "basavarajaswamy"
+ },
+ "shilpakale-sanchaya-net": {
+  "date": "2025-08-20",
+  "repo": "shilpakale"
+ },
+ "lalitakale-sanchaya-net": {
+  "date": "2025-10-09",
+  "repo": "lalitakale"
+ },
+ "jayashrisukale-sanchaya-net": {
+  "date": "2025-10-23",
+  "repo": "jayashrisukale"
+ },
+ "ithihasadarshana-sanchaya-net": {
+  "date": "2026-01-22",
+  "repo": "ithihasadarshana"
+ },
+ "rlakshminarayana-sanchaya-net": {
+  "date": "2026-02-26",
+  "repo": "rlakshminarayana"
+ },
+ "grantha-sanchaya-net": {
+  "date": "2026-03-29",
+  "repo": "grantha"
+ },
+ "converter-sanchaya-net": {
+  "date": "2026-04-06",
+  "repo": "kannada-font-converter"
+ },
+ "typetest-sanchaya-net": {
+  "date": "2026-04-10",
+  "repo": "typetest-kannada"
+ },
+ "deevatige-sanchaya-net": {
+  "date": "2026-04-21",
+  "repo": "deevatige"
+ },
+ "munjavu-sanchaya-net": {
+  "date": "2026-04-21",
+  "repo": "munjavu"
+ },
+ "chandassu-sanchaya-net": {
+  "date": "2026-04-25",
+  "repo": "chandassu"
+ },
+ "vyakarana-sanchaya-net": {
+  "date": "2026-04-25",
+  "repo": "kannada-grammar"
+ },
+ "samvaada-sanchaya-net": {
+  "date": "2026-05-08",
+  "repo": "samvaada-maasika"
+ },
+ "trainocr-sanchaya-net": {
+  "date": "2026-06-26",
+  "repo": "tesseract-training-kannada"
+ },
+ "font-quality-inspector": {
+  "date": "2026-06-29",
+  "repo": "font-quality-inspector"
+ },
+ "kannada-keyboard": {
+  "date": "2026-07-10",
+  "repo": "karnata-keyboard"
+ },
+ "arthamag-sanchaya-net": {
+  "date": "2026-07-20",
+  "repo": "arthamag"
+ },
+ "karnata-sanchaya": {
+  "date": "2026-07-27",
+  "repo": "karnata-sanchaya"
+ },
+ "prashasti-sanchaya-net": {
+  "date": "2026-08-06",
+  "repo": "prashasti"
+ },
+ "typekannada-sanchaya-net": {
+  "date": "2026-08-09",
+  "repo": "typing-kannada"
+ },
+ "mungaru-sanchaya-net": {
+  "date": "2026-09-11",
+  "repo": "mungaru"
+ },
+ "transcribe-sanchaya-net": {
+  "date": "2026-10-14",
+  "repo": "transcribe"
+ },
+ "janapadavichara-sanchaya-net": {
+  "date": "2026-10-15",
+  "repo": "janapadavichara"
+ },
+ "gaurilankesh-sanchaya-net": {
+  "date": "2026-11-13",
+  "repo": "gaurilankesh"
+ },
+ "sankula-sanchaya-net": {
+  "date": "2026-11-21",
+  "repo": "sankula"
+ },
+ "kaibaraha-sanchaya-net": {
+  "date": "2026-11-27",
+  "repo": "kaibaraha"
+ },
+ "cinema-sanchaya-net": {
+  "date": "2026-12-02",
+  "repo": "chitrasanchaya"
+ },
+ "news-sanchaya-net": {
+  "date": "2026-12-02",
+  "repo": "newssanchaya"
+ },
+ "podcast-sanchaya-net": {
+  "date": "2026-12-02",
+  "repo": "podcastsanchaya"
+ },
+ "radio-sanchaya": {
+  "date": "2026-12-02",
+  "repo": "radiosanchaya"
+ },
+ "tv-sanchaya": {
+  "date": "2026-12-02",
+  "repo": "tvsanchaya"
+ },
+ "bhasha-sanchaya": {
+  "date": "2026-12-10",
+  "repo": "bhashasanchaya"
+ },
+ "classical-kannada-sanchaya": {
+  "date": "2026-12-13",
+  "repo": "classical-kannada"
+ },
+ "tulu-sahitya-academy-sanchaya": {
+  "date": "2026-12-25",
+  "repo": "tulusahityaacademy"
+ },
+ "kannada-oduga": {
+  "date": "2026-12-27",
+  "repo": "kannada-line-ocr"
+ },
+ "moju-sanchaya": {
+  "date": "2026-12-29",
+  "repo": "moju-sanchaya"
+ },
+ "ekikarana-sanchaya": {
+  "date": "2026-12-30",
+  "repo": "ekikarana-sanchaya"
+ }
+}

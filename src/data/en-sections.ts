@@ -1,5 +1,4 @@
 export const sections = {
-  story: ['Our journey','Sanchaya began in 2010 as a community initiative connecting Kannada and technology. The work grew into searchable literary collections, book discovery, transcription, archives and historical typeface revival.'],
   impact: ['Impact','Our work expands access to Kannada knowledge through searchable literature, digital archives, language tools and typeface revival.'],
   archive: ['Articles and publications','Historical public WordPress material is retained in its original language, with publication dates and attribution.'],
   reports: ['Reports','Read the published reports documenting digital heritage work and collaborations.'],
