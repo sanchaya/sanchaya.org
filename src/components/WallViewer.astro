@@ -4,7 +4,7 @@ import ShareButton from './ShareButton.astro';
 const { lang = 'kn' } = Astro.props;
 const en = lang === 'en';
 const base = en ? '/en' : '';
-const sections = [['/story/', 'ನಮ್ಮ ಪಯಣ', 'Our story'], ['/archive/', 'ಬರಹಗಳು', 'Archive'], ['/reports/', 'ವರದಿಗಳು', 'Reports'], ['/impact/', 'ಪರಿಣಾಮ', 'Impact'], ['/contribute/', 'ಕೈಜೋಡಿಸಿ', 'Contribute']];
+const sections = [['/archive/', 'ಬರಹಗಳು', 'Archive'], ['/reports/', 'ವರದಿಗಳು', 'Reports'], ['/impact/', 'ಪರಿಣಾಮ', 'Impact'], ['/contribute/', 'ಕೈಜೋಡಿಸಿ', 'Contribute']];
 ---
 <aside class="dock" id="dock" aria-label={en ? 'All projects' : 'ಎಲ್ಲ ಯೋಜನೆಗಳು'}>
   <button type="button" class="dock-tab" id="dock-tab" aria-controls="dock-panel" aria-expanded="false">{en ? 'Projects' : 'ಯೋಜನೆಗಳು'}</button>
