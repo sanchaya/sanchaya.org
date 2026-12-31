@@ -1,0 +1,22 @@
+---
+import '../styles/media.css';
+import { coverage, awards } from '../data/media';
+const { lang = 'kn', brief = false } = Astro.props as { lang?: 'kn' | 'en'; brief?: boolean };
+const en = lang === 'en';
+const page = en ? '/en/media/' : '/media/';
+const day = new Intl.DateTimeFormat(en ? 'en-IN' : 'kn-IN-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const items = brief ? coverage.filter(c => c.featured) : coverage;
+---
+<section class:list={['media', { brief }]} aria-labelledby={brief ? 'media-h' : undefined}><div class="wrap">
+  {brief && <h2 id="media-h">{en ? 'In the news' : 'ಮಾಧ್ಯಮಗಳಲ್ಲಿ ಸಂಚಯ'}</h2>}
+  {!brief && <h2 id="awards">{en ? 'Awards and honours' : 'ಪ್ರಶಸ್ತಿ ಮತ್ತು ಮನ್ನಣೆ'}</h2>}
+  {!brief && <ul class="awards">{awards.map(a => { const t = a[lang]; return <li>
+    <p class="award-year">{a.year}</p><h3>{t.title}</h3><p class="award-to">{t.to}</p><p>{t.by}</p><p>{t.text}</p>
+    <a href={a.href}>{en ? 'Read the source' : 'ಮೂಲವನ್ನು ಓದಿ'} ↗</a></li>; })}</ul>}
+  {!brief && <h2 id="coverage">{en ? 'Media coverage' : 'ಮಾಧ್ಯಮ ವರದಿಗಳು'}</h2>}
+  <ol class="coverage">{items.map(c => <li>
+    <p class="outlet"><strong>{c.outlet[lang]}</strong><time datetime={c.date}>{day.format(new Date(c.date))}</time></p>
+    <div><h3><a href={c.href} lang={c.lang}>{c.title}</a></h3><p>{c[lang]}</p></div></li>)}</ol>
+  {brief ? <p class="media-more"><a href={page}>{en ? 'All coverage and awards' : 'ಎಲ್ಲ ವರದಿಗಳು ಮತ್ತು ಪ್ರಶಸ್ತಿಗಳು'} →</a></p>
+    : <p class="media-note">{en ? 'Some older reports open as the copy kept in our archive. Know of a report we have missed? Write to ' : 'ಕೆಲವು ಹಳೆಯ ವರದಿಗಳು ನಮ್ಮ ಸಂಗ್ರಹದಲ್ಲಿರುವ ಪ್ರತಿಯಾಗಿ ತೆರೆಯುತ್ತವೆ. ಇಲ್ಲಿಲ್ಲದ ವರದಿ ನಿಮಗೆ ಗೊತ್ತಿದ್ದರೆ ತಿಳಿಸಿ: '}<a href="mailto:info@sanchaya.org">info@sanchaya.org</a></p>}
+</div></section>
