@@ -22,8 +22,8 @@ const project = async p => {
   <div class="shot">${image ? `<img src="${await src(image)}">` : `<blockquote>${esc(p.summaryKn)}</blockquote>`}</div>`;
 };
 const cards = [
-  { name: 'kn', html: site('ಕನ್ನಡದ ನೆನಪು. ನಾಳೆಯ ತಂತ್ರಜ್ಞಾನ.', `${catalog.length} ಯೋಜನೆಗಳು, ಒಂದೇ ತಾಣದಲ್ಲಿ`) },
-  { name: 'en', html: site('Kannada’s heritage. Tomorrow’s technology.', `${catalog.length} projects, in one place`) },
+  { name: 'kn', html: site('ಕನ್ನಡಕ್ಕಾಗಿ ತಂತ್ರಜ್ಞಾನ. ಎಲ್ಲರಿಗಾಗಿ ಜ್ಞಾನ.', `${catalog.length} ಯೋಜನೆಗಳು, ಒಂದೇ ತಾಣದಲ್ಲಿ`) },
+  { name: 'en', html: site('Technology for Kannada. Knowledge for everyone.', `${catalog.length} projects, in one place`) },
   ...await Promise.all(catalog.map(async p => ({ name: p.slug, html: await project(p) }))),
 ].filter(c => !only.length || only.includes(c.name));
 
