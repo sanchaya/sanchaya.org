@@ -1,10 +1,15 @@
-// The announcements on both homepages, in order. The first one gets the wide card. Remove an entry to take it down.
+// The announcements on both homepages, in order. `wide` gives a full-width card. Remove an entry to take it down.
 import fonts from './kuvempu-fonts.json';
 export const announcements = [
   {
-    href: '/karnata-kuvempu/', specimens: Object.keys(fonts).map(name => `/kuvempu-fonts/${name.toLowerCase()}.png`),
+    href: '/karnata-kuvempu/', wide: true, specimens: Object.keys(fonts).map(name => `/kuvempu-fonts/${name.toLowerCase()}.png`),
     kn: { status: 'ಶೀಘ್ರದಲ್ಲಿ', title: 'ಕರ್ಣಾಟ ಕುವೆಂಪು ಫಾಂಟ್‌ಗಳು', text: 'ಹಂಪಿ ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಕುವೆಂಪು ತಂತ್ರಾಂಶದ ಹದಿನೈದು ಅಕ್ಷರ ವಿನ್ಯಾಸಗಳು ಯುನಿಕೋಡ್ ರೂಪದಲ್ಲಿ ಬರಲಿವೆ. ಎಲ್ಲರ ಬಳಕೆಗೂ ಮುಕ್ತವಾಗಿರಲಿವೆ.', more: 'ಹದಿನೈದನ್ನೂ ನೋಡಿ' },
     en: { status: 'Coming soon', title: 'Karnata Kuvempu fonts', text: 'Fifteen Kannada typefaces from Kannada University, Hampi’s Kuvempu software are coming in Unicode, free for everyone to use.', more: 'See all fifteen' },
+  },
+  {
+    href: '/projects/vachana-sanchaya/', wide: true, image: '/project-captures/vachana-sanchaya-new.webp',
+    kn: { status: 'ಶೀಘ್ರದಲ್ಲಿ', title: 'ಹೊಸ ವಚನ ಸಂಚಯ', text: '253 ವಚನಕಾರರ 22,839 ವಚನಗಳು, ಹೊಸ ರೂಪದಲ್ಲಿ. ವಚನಗಳನ್ನು ಹುಡುಕಿ, ಓದಿ, ಪದಗಳ ಬಳಕೆಯನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ.', more: 'ವಚನ ಸಂಚಯದ ಬಗ್ಗೆ' },
+    en: { status: 'Coming soon', title: 'The new Vachana Sanchaya', text: '22,839 vachanas by 253 vachanakaras, in a new portal. Search and read them, and study how words are used.', more: 'About Vachana Sanchaya' },
   },
   {
     href: '/projects/kannada-oduga/', image: '/project-captures/kannada-oduga-desktop.webp',
