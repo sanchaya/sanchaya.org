@@ -5,7 +5,7 @@
    "kn": {"name": "ಕರ್ಣಾಟ ಜರ್ಮನ್ ಮಿಷನ್ ಪ್ರೆಸ್", "from": "ಜರ್ಮನ್ ಮಿಷನ್ ಪ್ರೆಸ್‌ನ ಹಳೆಯ ಪುಸ್ತಕಗಳ ಅಕ್ಷರಗಳು"}, "en": {"name": "Karnata German Mission Press", "from": "Letters from the German Mission Press’s old books"}},
   {"id": "wesleyan", "page": "Karnata-Wesleyan-Mission-Press", "file": "KarnataWesleyanMissionPress.ttf", "line": "ನುಡಿದಡೆ ಸ್ಫಟಿಕದ ಸಲಾಕೆಯಂತಿರಬೇಕು",
    "kn": {"name": "ಕರ್ಣಾಟ ವೆಸ್ಲಿಯನ್ ಮಿಷನ್ ಪ್ರೆಸ್", "from": "ವೆಸ್ಲಿಯನ್ ಮಿಷನ್ ಪ್ರೆಸ್‌ನ ಹಳೆಯ ಪುಸ್ತಕಗಳ ಅಕ್ಷರಗಳು"}, "en": {"name": "Karnata Wesleyan Mission Press", "from": "Letters from the Wesleyan Mission Press’s old books"}},
-  {"id": "gtn", "page": "KarnataGTN", "file": "KarnataGTN-VariableFont.ttf", "line": "ನುಡಿದಡೆ ಲಿಂಗ ಮೆಚ್ಚಿ ಅಹುದಹುದೆನಬೇಕು",
+  {"id": "gtn", "page": "KarnataGTN", "file": "KarnataGTN-VariableFont.ttf", "line": "ನುಡಿದಡೆ ಲಿಂಗ ಮೆಚ್ಚಿ ಅಹುದಹುದನಬೇಕು",
    "kn": {"name": "ಕರ್ಣಾಟ ಜಿಟಿಎನ್", "from": "ಜಿ. ಟಿ. ನಾರಾಯಣ ರಾವ್ ಅವರ ಕೈಬರಹ"}, "en": {"name": "Karnata GTN", "from": "The handwriting of G. T. Narayana Rao"}},
   {"id": "bandipur", "page": "Karnata-Bandipur", "file": "KarnataBandipur.ttf", "line": "ನುಡಿಯೊಳಗಾಗಿ ನಡೆಯದಿದ್ದಡೆ, ಕೂಡಲಸಂಗಮದೇವನೆಂತೊಲಿವನಯ್ಯಾ",
    "kn": {"name": "ಕರ್ಣಾಟ ಬಂಡೀಪುರ", "from": "ಬಂಡೀಪುರ ಫಾಂಟ್ ಆಧರಿಸಿದ ದಪ್ಪ ಶೀರ್ಷಿಕೆ ಅಕ್ಷರಗಳು"}, "en": {"name": "Karnata Bandipur", "from": "Heavy headline letters, built on the Bandipur font"}}
