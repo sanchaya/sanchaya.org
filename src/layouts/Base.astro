@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import '../styles/project.css';
 import '../styles/support.css';
+import '../styles/announcements.css';
 import { existsSync } from 'node:fs';
 import Share from '../components/Share.astro';
 import ShareButton from '../components/ShareButton.astro';
@@ -11,7 +12,7 @@ const en = lang === 'en';
 // Link previews come from scripts/share_images.mjs; a page without its own uses the site image.
 const image = shareImage && existsSync('public' + shareImage) ? shareImage : `/share/${en ? 'en' : 'kn'}.jpg`;
 const localized = (path: string) => en ? '/en' + path : path;
-const pairs = new Set(['/','/story/','/projects/','/archive/','/reports/','/impact/','/search/','/contact/','/contribute/','/support/','/community/','/partnerships/','/literature/','/digital-archives/','/typography/','/linguistic-diversity/','/language-technology/','/research/','/open-source/','/ecosystem/']);
+const pairs = new Set(['/','/story/','/projects/','/archive/','/reports/','/impact/','/search/','/contact/','/contribute/','/support/','/community/','/partnerships/','/literature/','/digital-archives/','/typography/','/linguistic-diversity/','/language-technology/','/research/','/open-source/','/ecosystem/','/karnata-kuvempu/']);
 const knPath = en ? Astro.url.pathname.replace(/^\/en(?=\/)/,'') : Astro.url.pathname;
 const counterpart = alternatePath || (pairs.has(knPath) ? (en ? knPath : '/en'+knPath) : undefined);
 const nav = [{href:'/',kn:'ಮುಖಪುಟ',en:'Home'},{href:'/story/',kn:'ನಮ್ಮ ಪಯಣ',en:'Story'},{href:'/projects/',kn:'ಯೋಜನೆಗಳು',en:'Projects'},{href:'/archive/',kn:'ಬರಹಗಳು',en:'Archive'},{href:'/reports/',kn:'ವರದಿಗಳು',en:'Reports'}];
