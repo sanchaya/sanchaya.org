@@ -1,0 +1,24 @@
+/* Announcements on the homepages, and the Karnata Kuvempu fonts page. */
+.soon,.page-hero .soon{display:inline-block;margin:0 0 12px;padding:4px 14px;border-radius:999px;background:#f1edf7;color:var(--purple);font-weight:600;font-size:.9rem;line-height:1.6}
+.news{padding:0 0 72px}
+.news h2{font-size:clamp(1.7rem,3.4vw,2.8rem);line-height:1.4;margin:0 0 .5em}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.news-card{position:relative;display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:var(--wash)}
+.news-text{padding:32px 32px 28px;flex:1}
+.news-card h3{font-size:1.6rem;line-height:1.45;margin:0 0 8px}
+.news-card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.news-card.wide h3{font-size:clamp(1.8rem,3.2vw,2.6rem)}
+.news-text p:not(.soon){color:var(--muted);margin:0 0 16px}
+.news-text a{color:var(--blue);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.news-text a:after{content:'';position:absolute;inset:0}
+.news-text a:focus-visible{outline:0}.news-card:has(a:focus-visible){outline:3px solid var(--blue);outline-offset:4px}
+.shot{display:block;width:calc(100% - 64px);height:auto;margin:0 32px;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:14px 14px 0 0;box-shadow:0 8px 30px #2d358e1f}
+.specimens{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding:28px 32px 28px 0}
+.specimens img{height:68px;width:auto}
+.faces{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.faces li{border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.faces img{display:block;height:92px;width:auto;max-width:100%;object-fit:contain;object-position:left}
+.faces span{color:var(--muted);font-size:.95rem}
+.fonts-more{justify-content:flex-start;margin-top:36px}
+:is(.news h2,.news-card h3):lang(en){line-height:1.25}
+@media(max-width:800px){.news-grid,.news-card.wide{grid-template-columns:minmax(0,1fr)}.news-text{padding:24px 24px 20px}.shot{width:calc(100% - 48px);margin:0 24px}.specimens{justify-content:flex-start;gap:0 18px;padding:0 24px 24px}.specimens img{height:48px}}

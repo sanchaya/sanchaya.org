@@ -1,0 +1,34 @@
+---
+import { imageSize } from '../data/png-size';
+import fonts from '../data/kuvempu-fonts.json';
+const {lang='kn'}=Astro.props as {lang?:'kn'|'en'};
+const en=lang==='en';
+const t=en?{
+  soon:'Coming soon', title:'Karnata Kuvempu fonts',
+  lead:'Fifteen Kannada typefaces from Kannada University, Hampi’s Kuvempu software are coming in Unicode, free for everyone to use.',
+  all:'Fifteen typefaces, each in its own letters',
+  whyHeading:'What changes',
+  why:[
+    ['From old software to every screen','The original letters were made for Kuvempu Tantramsha, the Kannada software developed by Kannada University, Hampi. They used an older encoding that today’s apps cannot read as Kannada.'],
+    ['Real Kannada text','In Unicode, what you type can be searched, copied, shared and read aloud, on phones, computers and the web.'],
+    ['Open to everyone','The fonts will come under the SIL Open Font License. You will be able to use them in books, posters, websites and apps, and study or improve them.'],
+  ],
+  when:'The release date will be announced here.', other:'Fonts you can use today',
+}:{
+  soon:'ಶೀಘ್ರದಲ್ಲಿ', title:'ಕರ್ಣಾಟ ಕುವೆಂಪು ಫಾಂಟ್‌ಗಳು',
+  lead:'ಹಂಪಿ ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಕುವೆಂಪು ತಂತ್ರಾಂಶದ ಹದಿನೈದು ಅಕ್ಷರ ವಿನ್ಯಾಸಗಳು ಯುನಿಕೋಡ್ ರೂಪದಲ್ಲಿ ಬರಲಿವೆ. ಎಲ್ಲರ ಬಳಕೆಗೂ ಮುಕ್ತವಾಗಿರಲಿವೆ.',
+  all:'ಹದಿನೈದು ವಿನ್ಯಾಸಗಳು, ಅವುಗಳದೇ ಅಕ್ಷರಗಳಲ್ಲಿ',
+  whyHeading:'ಏನು ಬದಲಾಗುತ್ತದೆ',
+  why:[
+    ['ಹಳೆಯ ತಂತ್ರಾಂಶದಿಂದ ಎಲ್ಲ ಪರದೆಗಳಿಗೆ','ಮೂಲ ಅಕ್ಷರಗಳು ಹಂಪಿ ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಕುವೆಂಪು ತಂತ್ರಾಂಶಕ್ಕಾಗಿ ರೂಪುಗೊಂಡವು. ಅವು ಬಳಸಿದ ಹಳೆಯ ಸಂಕೇತ ವಿಧಾನವನ್ನು ಇಂದಿನ ತಂತ್ರಾಂಶಗಳು ಕನ್ನಡವೆಂದು ಗುರುತಿಸಲಾರವು.'],
+    ['ನಿಜವಾದ ಕನ್ನಡ ಪಠ್ಯ','ಯುನಿಕೋಡ್‌ನಲ್ಲಿ ಬರೆದದ್ದನ್ನು ಫೋನ್, ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಬಹುದು, ನಕಲಿಸಬಹುದು, ಹಂಚಬಹುದು, ಓದಿಸಿ ಕೇಳಬಹುದು.'],
+    ['ಎಲ್ಲರಿಗೂ ಮುಕ್ತ','ಫಾಂಟ್‌ಗಳಿಗೆ SIL ಮುಕ್ತ ಫಾಂಟ್ ಪರವಾನಗಿ ಇರಲಿದೆ. ಪುಸ್ತಕ, ಭಿತ್ತಿಪತ್ರ, ಜಾಲತಾಣ ಮತ್ತು ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಬಳಸಬಹುದು, ಅಧ್ಯಯನ ಮಾಡಿ ಉತ್ತಮಪಡಿಸಬಹುದು.'],
+  ],
+  when:'ಬಿಡುಗಡೆಯ ದಿನಾಂಕವನ್ನು ಇಲ್ಲಿ ಪ್ರಕಟಿಸುತ್ತೇವೆ.', other:'ಇಂದೇ ಬಳಸಬಹುದಾದ ಫಾಂಟ್‌ಗಳು',
+};
+const list=Object.entries(fonts).map(([name,kn])=>({name,kn,src:`/kuvempu-fonts/${name.toLowerCase()}.png`}));
+---
+<section class="page-hero wrap"><p class="soon">{t.soon}</p><h1>{t.title}</h1><p>{t.lead}</p><p><strong>{t.when}</strong></p></section>
+<section class="wrap support-block"><h2>{t.all}</h2><ul class="faces">{list.map(f=><li><img src={f.src} alt={f.kn} {...imageSize(f.src)}/><span>{en?f.name:f.kn}</span></li>)}</ul></section>
+<section class="wrap support-block"><h2>{t.whyHeading}</h2><div class="reasons">{t.why.map(([h,p])=><div><h3>{h}</h3><p>{p}</p></div>)}</div>
+  <div class="buttons fonts-more"><a class="button secondary" href="https://fonts.sanchaya.net">{t.other} ↗</a></div></section>

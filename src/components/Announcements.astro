@@ -1,0 +1,11 @@
+---
+import { announcements } from '../data/announcements';
+import { imageSize } from '../data/png-size';
+const {lang='kn'}=Astro.props as {lang?:'kn'|'en'};
+const root=lang==='en'?'/en':'';
+---
+<section class="news" aria-labelledby="news-h"><div class="wrap"><h2 id="news-h">{lang==='en'?'Announcements':'ಪ್ರಕಟಣೆಗಳು'}</h2>
+  <div class="news-grid">{announcements.map(a=>{const t=a[lang]; return <article class:list={['news-card',a.specimens&&'wide']}>
+    <div class="news-text"><p class="soon">{t.status}</p><h3>{t.title}</h3><p>{t.text}</p><a href={root+a.href}>{t.more} →</a></div>
+    {a.specimens ? <div class="specimens">{a.specimens.map(s=><img src={s} alt="" {...imageSize(s)}/>)}</div> : <img class="shot" src={a.image} alt="" loading="lazy" width="1200" height="750"/>}
+  </article>})}</div></div></section>
